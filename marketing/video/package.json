@@ -1,0 +1,21 @@
+{
+  "name": "murmur-reels",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TikTok motion-design reels for Murmur, rendered with Remotion.",
+  "scripts": {
+    "audio": "node tools/make-audio.mjs",
+    "studio": "remotion studio src/index.js",
+    "render": "node tools/render-all.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.1.1",
+    "@remotion/bundler": "4.0.539",
+    "@remotion/cli": "4.0.539",
+    "@remotion/renderer": "4.0.539",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539"
+  }
+}
