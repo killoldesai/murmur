@@ -57,7 +57,6 @@ final class AppServices {
         // the note goes back to the queue and resumes when the app is opened again.
         let backgroundTime = BackgroundTime(queue: queue)
         queue.onBusyChange = { busy in backgroundTime.setBusy(busy) }
-        IntentBridge.services = self
         #endif
         let importer = ImportQueue(context: container.mainContext, files: .standard)
         let appSettings = settings
@@ -78,6 +77,8 @@ final class AppServices {
                 try? FileManager.default.removeItem(at: url)
             }
         }
+        // Last, once every property is set: Shortcuts actions reach the app through this.
+        IntentBridge.services = self
         #endif
     }
 }
