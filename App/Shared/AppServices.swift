@@ -1,6 +1,9 @@
 import Foundation
 import SwiftData
 import AVFoundation
+#if os(iOS)
+import UIKit
+#endif
 import MurmurCore
 import MurmurWhisper
 
@@ -48,6 +51,14 @@ final class AppServices {
             try await AudioTranscoder.exportM4A(from: source, to: destination)
         }
         self.queue = queue
+        #if os(iOS)
+        // While transcribing: keep the screen from auto-locking (a locked phone suspends the app and
+        // stalls the work) and ask iOS for extra time if the person leaves. If that time runs out
+        // the note goes back to the queue and resumes when the app is opened again.
+        let backgroundTime = BackgroundTime(queue: queue)
+        queue.onBusyChange = { busy in backgroundTime.setBusy(busy) }
+        IntentBridge.services = self
+        #endif
         let importer = ImportQueue(context: container.mainContext, files: .standard)
         let appSettings = settings
         importer.defaultFolder = { appSettings.defaultFolderID }

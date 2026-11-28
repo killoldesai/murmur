@@ -22,6 +22,7 @@ struct LibraryScreen: View {
     }
 
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.scenePhase) private var scenePhase
     @State private var selectedNoteID: UUID?
     @State private var route: Route?
     @State private var path: [Note] = []
@@ -97,6 +98,13 @@ struct LibraryScreen: View {
             } else {
                 route = .modelDownload
             }
+            handlePendingAction()
+        }
+        .onChange(of: scenePhase) { _, phase in
+            guard phase == .active else { return }
+            // Work cut short while the app was in the background resumes here.
+            if deps.models.isReady { deps.queue.start() }
+            handlePendingAction()
         }
         .task {
             // Reads what the Apple ID owns (this also restores purchases on a fresh install) and
@@ -441,6 +449,13 @@ struct LibraryScreen: View {
                 open(note)
             }
         )
+    }
+
+    /// A Shortcut or the Action button asked for something while the app was closed or hidden.
+    private func handlePendingAction() {
+        guard PendingAction.take() == .startRecording, route == nil else { return }
+        Haptics.tap(deps.settings)
+        route = .recording(makeController())
     }
 
     private func makeController() -> RecordingController {

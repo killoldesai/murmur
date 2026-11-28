@@ -27,6 +27,9 @@ public final class TranscriptionQueue {
     /// Re-encodes audio from the first URL into the second (an `.m4a`). Set by the app; when it
     /// is `nil` audio is kept as recorded. Used when the audio format setting is M4A.
     @ObservationIgnored public var audioCompactor: (@Sendable (URL, URL) async throws -> Void)?
+    /// Called with `true` when the queue starts real work and `false` when it stops. The app uses
+    /// it to keep the screen awake and ask the system for extra time if the app is backgrounded.
+    @ObservationIgnored public var onBusyChange: (@MainActor (Bool) -> Void)?
     private let now: @Sendable () -> Date
     private var task: Task<Void, Never>?
 
@@ -62,9 +65,15 @@ public final class TranscriptionQueue {
     /// is available, or the task is cancelled.
     public func processQueued() async {
         requeueStale()
+        var busy = false
+        defer { if busy { onBusyChange?(false) } }
         while !Task.isCancelled {
             guard let note = nextQueuedNote() else { return }
             guard let engine = engineProvider() else { return }
+            if !busy {
+                busy = true
+                onBusyChange?(true)
+            }
             if await transcribe(note, with: engine) == false { return }
         }
     }

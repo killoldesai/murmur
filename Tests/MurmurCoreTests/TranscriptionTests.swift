@@ -270,6 +270,23 @@ final class TranscriptionQueueTests: XCTestCase {
         XCTAssertEqual(engine.receivedURLs.first, files.url(for: note.audioFileName!))
     }
 
+    func testBusyCallbackBracketsRealWork() async {
+        addNote()
+        let queue = makeQueue(FakeTranscriber())
+        var events: [Bool] = []
+        queue.onBusyChange = { events.append($0) }
+        await queue.processQueued()
+        XCTAssertEqual(events, [true, false])
+    }
+
+    func testBusyCallbackStaysQuietWithNothingToDo() async {
+        let queue = makeQueue(FakeTranscriber())
+        var events: [Bool] = []
+        queue.onBusyChange = { events.append($0) }
+        await queue.processQueued()
+        XCTAssertTrue(events.isEmpty)
+    }
+
     func testWithoutEngineNotesStayQueued() async {
         let note = addNote()
         await makeQueue(nil).processQueued()
