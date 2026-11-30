@@ -357,6 +357,9 @@ struct MacAccountSettings: View {
                 MacSettingRow(title: "Restore purchases", hint: "Uses your Apple ID.") {
                     Button("Restore") { Task { await entitlements.restore() } }
                 }
+                MacSettingRow(title: "Manage or cancel subscription", hint: "Opens your Apple ID subscriptions.") {
+                    Link("Open", destination: LegalLinks.manageSubscriptions)
+                }
                 MacSettingRow(title: "Send feedback", hint: "Opens a form on GitHub.") { Link("Open", destination: LegalLinks.feedback) }
                 MacSettingRow(title: "Privacy Policy") { Link("Open", destination: LegalLinks.privacy) }
                 MacSettingRow(title: "Terms of Use") { Link("Open", destination: LegalLinks.terms) }

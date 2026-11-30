@@ -60,6 +60,36 @@ final class SpeakerAssignerTests: XCTestCase {
     }
 }
 
+final class ReviewPromptTests: XCTestCase {
+    private var defaults: UserDefaults!
+    private var suite: String!
+
+    override func setUp() {
+        suite = "murmur-review-\(UUID().uuidString)"
+        defaults = UserDefaults(suiteName: suite)
+    }
+
+    override func tearDown() {
+        defaults.removePersistentDomain(forName: suite)
+    }
+
+    func testNeverOnTheFirstTranscript() {
+        XCTAssertFalse(ReviewPrompt.transcriptOpened(defaults: defaults))
+    }
+
+    func testAsksOnTheSecondThenWaitsMonths() {
+        let start = Date()
+        XCTAssertFalse(ReviewPrompt.transcriptOpened(now: start, defaults: defaults))
+        XCTAssertTrue(ReviewPrompt.transcriptOpened(now: start, defaults: defaults))
+        XCTAssertFalse(ReviewPrompt.transcriptOpened(now: start.addingTimeInterval(60 * 86_400), defaults: defaults))
+        XCTAssertTrue(ReviewPrompt.transcriptOpened(now: start.addingTimeInterval(121 * 86_400), defaults: defaults))
+    }
+
+    func testManageSubscriptionsLinkPointsToApple() {
+        XCTAssertEqual(LegalLinks.manageSubscriptions.host, "apps.apple.com")
+    }
+}
+
 @MainActor
 final class DetectSpeakersSettingTests: XCTestCase {
     func testDefaultsToOffAndPersists() {

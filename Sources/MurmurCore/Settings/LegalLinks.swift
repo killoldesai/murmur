@@ -9,6 +9,9 @@ public enum LegalLinks {
     /// Where "Send feedback" goes. Change it to a support address or form when you have one.
     public static let feedback = URL(string: "https://github.com/killoldesai/murmur/issues/new")!
 
+    /// Apple's page for changing or cancelling a subscription.
+    public static let manageSubscriptions = URL(string: "https://apps.apple.com/account/subscriptions")!
+
     /// What the paywall must say about auto-renewing subscriptions (App Store guideline 3.1.2).
     public static let subscriptionNotice =
         "Yearly and monthly plans renew automatically until you cancel in Settings › Apple ID › Subscriptions. Payment is charged to your Apple ID. Lifetime is a one-time purchase."

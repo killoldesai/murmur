@@ -34,6 +34,7 @@ struct NoteScreen: View {
     @State private var findReplace: FindReplaceController?
     @State private var showPaywall = false
     @State private var showWide = false
+    @State private var retranscribeChoice: TranscriptionLanguage?
 
     init(note: Note, deps: LibraryDependencies, initialTab: Tab = .transcript, showsBack: Bool = true, onDeleted: (() -> Void)? = nil, wide: Bool = false) {
         self.note = note
@@ -124,6 +125,23 @@ struct NoteScreen: View {
             TextField("Title", text: $titleDraft)
             Button("Save") { store.rename(note, to: titleDraft) }
             Button("Cancel", role: .cancel) {}
+        }
+        .confirmationDialog(
+            "Transcribe again in \(retranscribeChoice?.name ?? "this language")?",
+            isPresented: Binding(get: { retranscribeChoice != nil }, set: { if !$0 { retranscribeChoice = nil } }),
+            titleVisibility: .visible
+        ) {
+            Button("Transcribe again") {
+                guard let choice = retranscribeChoice else { return }
+                playback.stop()
+                if deps.queue.retranscribe(note, language: choice.code) {
+                    if let onDeleted { onDeleted() } else { dismiss() }
+                }
+                retranscribeChoice = nil
+            }
+            Button("Cancel", role: .cancel) { retranscribeChoice = nil }
+        } message: {
+            Text("The text is replaced, including any edits you made and speaker names. The recording stays.")
         }
         .confirmationDialog("Delete this note?", isPresented: $confirmDelete, titleVisibility: .visible) {
             Button("Delete note and audio", role: .destructive) {
@@ -305,6 +323,13 @@ struct NoteScreen: View {
                 Button("Rename", systemImage: "pencil") {
                     titleDraft = note.title
                     renaming = true
+                }
+                if audioAvailability == .here {
+                    Menu("Transcribe again", systemImage: "arrow.triangle.2.circlepath") {
+                        ForEach(TranscriptionLanguage.all) { language in
+                            Button(language.name) { retranscribeChoice = language }
+                        }
+                    }
                 }
                 Button("Delete", systemImage: "trash", role: .destructive) { confirmDelete = true }
             } label: {

@@ -64,6 +64,25 @@ public final class TranscriptionQueue {
         }
     }
 
+    /// Language code meaning "detect it" for `retranscribe`.
+    public static let autoDetect = "auto"
+    @ObservationIgnored private var languageOverrides: [UUID: String] = [:]
+
+    /// Transcribes a finished or failed note again from its recording, in the given language
+    /// (`nil` detects it). The old text, and the speaker names that belonged to it, are replaced
+    /// when the new transcript is ready. Returns `false` when the recording is no longer here.
+    @discardableResult
+    public func retranscribe(_ note: Note, language: String?) -> Bool {
+        guard note.status == .ready || note.status == .failed,
+              let name = note.audioFileName, files.exists(name) else { return false }
+        languageOverrides[note.id] = language ?? Self.autoDetect
+        note.speakerNames = []
+        note.status = .queued
+        save()
+        start()
+        return true
+    }
+
     /// Stops the current transcription. The note goes back to `.queued`.
     public func cancel() {
         task?.cancel()
@@ -112,7 +131,11 @@ public final class TranscriptionQueue {
         let totalSeconds = note.duration
 
         var cancelled = false
-        let options = TranscriptionOptions(language: settings?.language ?? language, vocabulary: dictionaryTerms())
+        var chosenLanguage = settings?.language ?? language
+        if let override = languageOverrides[noteID] {
+            chosenLanguage = override == Self.autoDetect ? nil : override
+        }
+        let options = TranscriptionOptions(language: chosenLanguage, vocabulary: dictionaryTerms())
         do {
             let output = try await engine.transcribe(
                 audioURL: files.url(for: name),
@@ -157,6 +180,8 @@ public final class TranscriptionQueue {
                 lastFailure = error.localizedDescription
             }
         }
+        // A one-off language choice (see `retranscribe`) lasts until the note is done or failed.
+        if note.status != .queued { languageOverrides[noteID] = nil }
         save()
         if note.status == .ready { await compactAudio(of: note) }
         currentNoteID = nil

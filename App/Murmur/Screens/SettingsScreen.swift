@@ -183,6 +183,10 @@ struct SettingsScreen: View {
                 .buttonStyle(.plain)
                 .disabled(entitlements.isBusy)
                 divider
+                Link(destination: LegalLinks.manageSubscriptions) {
+                    SettingsRow(systemImage: "creditcard", title: "Manage or cancel subscription")
+                }
+                divider
                 Link(destination: LegalLinks.feedback) {
                     SettingsRow(systemImage: "bubble.left", title: "Send feedback")
                 }

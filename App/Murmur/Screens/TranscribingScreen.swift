@@ -17,6 +17,10 @@ struct TranscribingScreen: View {
     let segments: [TranscriptSegment]
     let onLater: () -> Void
     let onOpen: () -> Void
+    /// The words are done and the speaker model is working out who said what.
+    var findingSpeakers = false
+    /// Why speakers were not labelled, when the person turned that on.
+    var speakerNote: String?
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var spin = false
@@ -35,7 +39,15 @@ struct TranscribingScreen: View {
 
     private var subheading: String {
         if case .failed(let message) = phase { return message }
+        if findingSpeakers { return "Working out who is speaking. This runs on your device too." }
+        if phase == .done, let speakerNote { return speakerNote }
         return "Whisper runs right on your iPhone. Nothing is uploaded, ever."
+    }
+
+    /// The line under the percentage.
+    private var statusText: String {
+        if phase == .done { return "Done" }
+        return findingSpeakers ? "Finding speakers" : etaText
     }
 
     var body: some View {
@@ -110,7 +122,7 @@ struct TranscribingScreen: View {
                         .foregroundStyle(MurmurTheme.Colors.textSecondary)
                 }
                 .foregroundStyle(MurmurTheme.Colors.textPrimary)
-                Text(phase == .done ? "Done" : etaText)
+                Text(statusText)
                     .font(.footnote)
                     .foregroundStyle(MurmurTheme.Colors.textSecondary)
             }
@@ -118,7 +130,7 @@ struct TranscribingScreen: View {
         .frame(width: size, height: size)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Transcription \(phase == .done ? 100 : percent) percent complete")
-        .accessibilityValue(phase == .done ? "Done" : etaText)
+        .accessibilityValue(statusText)
     }
 
     private var preview: some View {

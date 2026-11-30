@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import StoreKit
 import MurmurCore
 import MurmurUI
 
@@ -23,6 +24,7 @@ struct LibraryScreen: View {
 
     @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.requestReview) private var requestReview
     @State private var selectedNoteID: UUID?
     @State private var route: Route?
     @State private var path: [Note] = []
@@ -447,8 +449,20 @@ struct LibraryScreen: View {
             onOpen: {
                 route = nil
                 open(note)
-            }
+                askForRatingIfItIsAGoodMoment()
+            },
+            findingSpeakers: isCurrent && deps.queue.isFindingSpeakers,
+            speakerNote: isCurrent ? deps.queue.speakerNote : nil
         )
+    }
+
+    /// After the second finished transcript the person opens, and then only every few months.
+    private func askForRatingIfItIsAGoodMoment() {
+        guard ReviewPrompt.transcriptOpened() else { return }
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 1_500_000_000)
+            requestReview()
+        }
     }
 
     /// A Shortcut or the Action button asked for something while the app was closed or hidden.

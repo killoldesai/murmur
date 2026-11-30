@@ -393,6 +393,47 @@ final class TranscriptionQueueTests: XCTestCase {
         XCTAssertEqual(note.segments.count, 2)
     }
 
+    // MARK: Transcribe again
+
+    func testRetranscribeUsesTheChosenLanguageOnce() async {
+        let note = addNote(status: .ready)
+        note.speakerNames = ["Ana"]
+        let engine = FakeTranscriber()
+        let queue = makeQueue(engine)
+        XCTAssertTrue(queue.retranscribe(note, language: "es"))
+        XCTAssertEqual(note.status, .queued)
+        XCTAssertEqual(note.speakerNames, [])
+        await queue.processQueued()
+        XCTAssertEqual(engine.receivedOptions.first?.language, "es")
+        XCTAssertEqual(note.status, .ready)
+
+        // A later plain transcription goes back to the normal setting.
+        note.status = .queued
+        await queue.processQueued()
+        XCTAssertNil(engine.receivedOptions.last?.language)
+    }
+
+    func testRetranscribeCanForceAutoDetect() async {
+        let note = addNote(status: .ready)
+        let engine = FakeTranscriber()
+        let queue = makeQueue(engine)
+        let settings = AppSettings(defaults: UserDefaults(suiteName: "murmur-q-\(UUID().uuidString)")!)
+        settings.setLanguage("fr")
+        queue.settings = settings
+        XCTAssertTrue(queue.retranscribe(note, language: nil))
+        await queue.processQueued()
+        XCTAssertNil(engine.receivedOptions.first?.language)
+    }
+
+    func testRetranscribeNeedsTheRecording() {
+        let gone = addNote(status: .ready, withAudio: false)
+        let busy = addNote(status: .transcribing)
+        let queue = makeQueue(FakeTranscriber())
+        XCTAssertFalse(queue.retranscribe(gone, language: "en"))
+        XCTAssertFalse(queue.retranscribe(busy, language: "en"))
+        XCTAssertEqual(gone.status, .ready)
+    }
+
     // MARK: Speaker detection
 
     private func queueWithSpeakers(_ diarizer: FakeDiarizer, enabled: Bool = true, allowDownload: Bool = true) -> TranscriptionQueue {
