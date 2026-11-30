@@ -15,6 +15,10 @@ public final class TranscriptionQueue {
     /// Audio seconds transcribed per second of work for the current note (the Mac queue's speed column).
     public private(set) var speedFactor: Double?
     public private(set) var lastFailure: String?
+    /// True while the speaker model works, after the words are done.
+    public private(set) var isFindingSpeakers = false
+    /// Why the last note has no speaker labels, when the person asked for them.
+    public private(set) var speakerNote: String?
 
     public var isRunning: Bool { task != nil }
 
@@ -27,6 +31,10 @@ public final class TranscriptionQueue {
     /// Re-encodes audio from the first URL into the second (an `.m4a`). Set by the app; when it
     /// is `nil` audio is kept as recorded. Used when the audio format setting is M4A.
     @ObservationIgnored public var audioCompactor: (@Sendable (URL, URL) async throws -> Void)?
+    /// Finds who spoke when. Set by the app; with `nil` notes are never labelled.
+    @ObservationIgnored public var speakerDiarizer: SpeakerDiarizing?
+    /// Asked before the speaker model would be downloaded (for example: not on mobile data).
+    @ObservationIgnored public var allowSpeakerModelDownload: @MainActor () -> Bool = { true }
     /// Called with `true` when the queue starts real work and `false` when it stops. The app uses
     /// it to keep the screen awake and ask the system for extra time if the app is backgrounded.
     @ObservationIgnored public var onBusyChange: (@MainActor (Bool) -> Void)?
@@ -123,7 +131,10 @@ public final class TranscriptionQueue {
                 }
             }
             try Task.checkCancellation()
-            note.segments = output.segments
+            // Speakers are found before the audio can be deleted below.
+            let segments = await labelSpeakers(output.segments, audioURL: files.url(for: name), duration: note.duration)
+            try Task.checkCancellation()
+            note.segments = segments
             note.transcript = output.text
             note.language = output.language
             note.status = .ready
@@ -133,7 +144,7 @@ public final class TranscriptionQueue {
             }
             fraction = 1
             etaSeconds = 0
-            previewSegments = output.segments
+            previewSegments = segments
         } catch is CancellationError {
             cancelled = true
             note.status = .queued
@@ -150,6 +161,31 @@ public final class TranscriptionQueue {
         if note.status == .ready { await compactAudio(of: note) }
         currentNoteID = nil
         return !cancelled
+    }
+
+    /// Adds speaker labels when the person turned them on. This never fails the note: if speakers
+    /// cannot be found the transcript is kept as it is and `speakerNote` says why.
+    private func labelSpeakers(_ segments: [TranscriptSegment], audioURL: URL, duration: TimeInterval) async -> [TranscriptSegment] {
+        speakerNote = nil
+        guard settings?.detectSpeakers == true, let diarizer = speakerDiarizer, !segments.isEmpty else { return segments }
+        let length = duration > 0 ? duration : (segments.last?.end ?? 0)
+        guard length <= SpeakerAssigner.maxDuration else {
+            speakerNote = "Speakers were not detected: the recording is longer than an hour."
+            return segments
+        }
+        guard diarizer.isModelAvailable || allowSpeakerModelDownload() else {
+            speakerNote = "Speakers were not detected: connect to Wi‑Fi to download the speaker model."
+            return segments
+        }
+        isFindingSpeakers = true
+        defer { isFindingSpeakers = false }
+        do {
+            let turns = try await diarizer.diarize(audioURL: audioURL, duration: length)
+            return SpeakerAssigner.assign(segments, turns: turns)
+        } catch {
+            if !Task.isCancelled { speakerNote = "Speakers could not be detected." }
+            return segments
+        }
     }
 
     /// Replaces the recording with a much smaller `.m4a`. The original is deleted only after the

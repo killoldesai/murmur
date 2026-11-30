@@ -27,6 +27,8 @@ let package = Package(
             dependencies: [
                 "MurmurCore",
                 .product(name: "WhisperKit", package: "argmax-oss-swift"),
+                // Speaker detection. Same package as WhisperKit, so no new dependency.
+                .product(name: "SpeakerKit", package: "argmax-oss-swift"),
             ]
         ),
         .testTarget(name: "MurmurCoreTests", dependencies: ["MurmurCore"]),

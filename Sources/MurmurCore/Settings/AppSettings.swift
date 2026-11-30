@@ -34,6 +34,8 @@ public struct TranscriptionLanguage: Equatable, Identifiable, Sendable {
 @Observable
 public final class AppSettings {
     public private(set) var deleteAudioAfterTranscribing: Bool
+    /// Label who is speaking after transcribing. Off by default: it needs a one-time model download.
+    public private(set) var detectSpeakers: Bool
     public private(set) var hapticsEnabled: Bool
     /// `nil` detects the language of each recording.
     public private(set) var language: String?
@@ -61,6 +63,7 @@ public final class AppSettings {
 
     private enum Key {
         static let deleteAudio = "settings.deleteAudioAfterTranscribing"
+        static let detectSpeakers = "settings.detectSpeakers"
         static let haptics = "settings.haptics"
         static let language = "settings.language"
         static let onboarded = "settings.onboardingDone"
@@ -77,6 +80,7 @@ public final class AppSettings {
     public init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
         deleteAudioAfterTranscribing = defaults.bool(forKey: Key.deleteAudio)
+        detectSpeakers = defaults.bool(forKey: Key.detectSpeakers)
         hapticsEnabled = defaults.object(forKey: Key.haptics) as? Bool ?? true
         language = defaults.string(forKey: Key.language)
         hasCompletedOnboarding = defaults.bool(forKey: Key.onboarded)
@@ -131,6 +135,11 @@ public final class AppSettings {
     public func setDeleteAudioAfterTranscribing(_ value: Bool) {
         deleteAudioAfterTranscribing = value
         defaults.set(value, forKey: Key.deleteAudio)
+    }
+
+    public func setDetectSpeakers(_ value: Bool) {
+        detectSpeakers = value
+        defaults.set(value, forKey: Key.detectSpeakers)
     }
 
     public func setHapticsEnabled(_ value: Bool) {

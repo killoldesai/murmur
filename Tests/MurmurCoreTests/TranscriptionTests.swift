@@ -47,6 +47,26 @@ private final class FakeTranscriber: TranscriptionEngine, @unchecked Sendable {
     }
 }
 
+private final class FakeDiarizer: SpeakerDiarizing, @unchecked Sendable {
+    var turns: [SpeakerTurn]
+    var error: Error?
+    var modelAvailable = true
+    var requireAudioFile: ((URL) -> Bool)?
+    private(set) var calls = 0
+    private(set) var sawAudioFile: Bool?
+
+    init(turns: [SpeakerTurn]) { self.turns = turns }
+
+    var isModelAvailable: Bool { modelAvailable }
+
+    func diarize(audioURL: URL, duration: TimeInterval) async throws -> [SpeakerTurn] {
+        calls += 1
+        sawAudioFile = requireAudioFile?(audioURL)
+        if let error { throw error }
+        return turns
+    }
+}
+
 private struct Boom: LocalizedError {
     var errorDescription: String? { "boom" }
 }
@@ -371,6 +391,75 @@ final class TranscriptionQueueTests: XCTestCase {
         XCTAssertNil(note.audioFileName)
         XCTAssertFalse(files.exists(name))
         XCTAssertEqual(note.segments.count, 2)
+    }
+
+    // MARK: Speaker detection
+
+    private func queueWithSpeakers(_ diarizer: FakeDiarizer, enabled: Bool = true, allowDownload: Bool = true) -> TranscriptionQueue {
+        let queue = makeQueue(FakeTranscriber())
+        let settings = AppSettings(defaults: UserDefaults(suiteName: "murmur-q-\(UUID().uuidString)")!)
+        settings.setDetectSpeakers(enabled)
+        queue.settings = settings
+        queue.speakerDiarizer = diarizer
+        queue.allowSpeakerModelDownload = { allowDownload }
+        return queue
+    }
+
+    func testSpeakersAreLabelledWhenEnabled() async {
+        let note = addNote()
+        let diarizer = FakeDiarizer(turns: [
+            SpeakerTurn(start: 0, end: 2, speaker: 7),
+            SpeakerTurn(start: 2, end: 5, speaker: 3),
+        ])
+        await queueWithSpeakers(diarizer).processQueued()
+        XCTAssertEqual(note.status, .ready)
+        XCTAssertEqual(note.segments.map(\.speakerIndex), [0, 1])
+        XCTAssertEqual(diarizer.calls, 1)
+    }
+
+    func testSpeakersAreNotDetectedWhenDisabled() async {
+        let note = addNote()
+        let diarizer = FakeDiarizer(turns: [SpeakerTurn(start: 0, end: 5, speaker: 1)])
+        await queueWithSpeakers(diarizer, enabled: false).processQueued()
+        XCTAssertEqual(diarizer.calls, 0)
+        XCTAssertEqual(note.segments.map(\.speakerIndex), [nil, nil])
+    }
+
+    func testDiarizerFailureKeepsTheTranscript() async {
+        let note = addNote()
+        let diarizer = FakeDiarizer(turns: [])
+        diarizer.error = Boom()
+        let queue = queueWithSpeakers(diarizer)
+        await queue.processQueued()
+        XCTAssertEqual(note.status, .ready)
+        XCTAssertEqual(note.segments.count, 2)
+        XCTAssertEqual(queue.speakerNote, "Speakers could not be detected.")
+    }
+
+    func testModelDownloadIsSkippedOnMeteredNetwork() async {
+        let note = addNote()
+        let diarizer = FakeDiarizer(turns: [SpeakerTurn(start: 0, end: 5, speaker: 1)])
+        diarizer.modelAvailable = false
+        let queue = queueWithSpeakers(diarizer, allowDownload: false)
+        await queue.processQueued()
+        XCTAssertEqual(diarizer.calls, 0)
+        XCTAssertEqual(note.status, .ready)
+        XCTAssertNotNil(queue.speakerNote)
+    }
+
+    func testSpeakersAreFoundBeforeAudioIsDeleted() async {
+        let note = addNote()
+        let diarizer = FakeDiarizer(turns: [
+            SpeakerTurn(start: 0, end: 2, speaker: 0),
+            SpeakerTurn(start: 2, end: 5, speaker: 1),
+        ])
+        diarizer.requireAudioFile = { [files] url in files!.exists(url.lastPathComponent) }
+        let queue = queueWithSpeakers(diarizer)
+        queue.settings?.setDeleteAudioAfterTranscribing(true)
+        await queue.processQueued()
+        XCTAssertEqual(diarizer.sawAudioFile, true)
+        XCTAssertNil(note.audioFileName)
+        XCTAssertEqual(note.segments.map(\.speakerIndex), [0, 1])
     }
 
     func testAudioIsKeptByDefault() async {

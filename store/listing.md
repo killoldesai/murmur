@@ -37,7 +37,7 @@ RECORD OR IMPORT
 READ, SEARCH AND FIX
 • Tap any line to play from that moment, and follow along as it plays
 • Search every note at once, then find and replace across a transcript
-• Edit text, split and merge lines, and label who said what
+• Edit text, split and merge lines, and label who said what, by hand or automatically (optional, on device)
 • Add your own names and jargon to a custom dictionary so they are spelled your way
 
 SUMMARIES THAT STAY PRIVATE

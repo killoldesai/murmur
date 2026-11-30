@@ -41,6 +41,7 @@ struct SettingsScreen: View {
                         transcriptionRows
                     }
                     .murmurEntrance(index: 1)
+                    speakerFooter
 
                     group("Recording") {
                         recordingRows
@@ -115,6 +116,18 @@ struct SettingsScreen: View {
                     SettingsRow(systemImage: "character.book.closed", title: "Custom dictionary",
                                 value: "\(words.count) word\(words.count == 1 ? "" : "s")")
                 }
+                divider
+                SettingsRow(systemImage: "person.2", title: "Detect speakers",
+                            isOn: Binding(get: { settings.detectSpeakers },
+                                          set: { settings.setDetectSpeakers($0) }))
+    }
+
+    private var speakerFooter: some View {
+        Text(SpeakerText.hint)
+            .font(.footnote)
+            .foregroundStyle(MurmurTheme.Colors.textTertiary)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 4)
     }
 
     @ViewBuilder
@@ -184,6 +197,8 @@ struct SettingsScreen: View {
                 Link(destination: LegalLinks.terms) {
                     SettingsRow(systemImage: "doc.text", title: "Terms of Use")
                 }
+                divider
+                SettingsRow(systemImage: "person.2", title: "Speaker model", value: SpeakerText.credit)
     }
 
     // MARK: - iPad: section list beside a detail pane (design/ipad/Settings.dc.html)
@@ -310,6 +325,7 @@ struct SettingsScreen: View {
                     .clipShape(RoundedRectangle(cornerRadius: MurmurTheme.Metrics.cardRadius, style: .continuous))
                     if pane == .support { restoreStatus }
                     if pane == .icloud { syncFooter }
+                    if pane == .transcription { speakerFooter }
                 }
                 .padding(.horizontal, 48)
                 .padding(.vertical, 40)

@@ -46,6 +46,10 @@ final class AppServices {
             engineProvider: { engines.current() }
         )
         queue.settings = settings
+        // Speaker labels (off until the person turns them on). The speaker model is a one-time
+        // download, so it follows the same Wi‑Fi only choice as the speech model.
+        queue.speakerDiarizer = SpeakerKitEngine(downloadBase: base)
+        queue.allowSpeakerModelDownload = { !(models.wifiOnly && network.isMetered) }
         // Recordings are re-encoded to M4A after transcribing when the Audio format setting is M4A.
         queue.audioCompactor = { source, destination in
             try await AudioTranscoder.exportM4A(from: source, to: destination)
