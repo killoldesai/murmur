@@ -103,8 +103,10 @@ struct RootView: View {
             SplashScreen(onBegin: {})
         case "onboarding":
             OnboardingScreen(requestMicrophone: {}, onFinish: {})
+        case "onboardingLanguage":
+            OnboardingScreen(startAt: OnboardingController.languageStepIndex, requestMicrophone: {}, onFinish: {})
         case "onboardingMic":
-            OnboardingScreen(startAt: 3, requestMicrophone: {}, onFinish: {})
+            OnboardingScreen(startAt: OnboardingController.microphoneStepIndex, requestMicrophone: {}, onFinish: {})
         case "settings":
             DemoSettingsHost()
         case "shareCard":
@@ -129,7 +131,8 @@ struct HomeGate: View {
             } else {
                 OnboardingScreen(
                     requestMicrophone: { await services.requestMicrophone() },
-                    onFinish: { services.settings.completeOnboarding() }
+                    onFinish: { services.settings.completeOnboarding() },
+                    onChooseLanguage: { services.settings.setLanguage($0) }
                 )
             }
         }

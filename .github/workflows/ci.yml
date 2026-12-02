@@ -107,6 +107,7 @@ jobs:
           shot paywall 5 -screen paywall
           shot splash 5 -screen splash
           shot onboarding 5 -screen onboarding
+          shot onboarding-language 5 -screen onboardingLanguage
           shot onboarding-mic 5 -screen onboardingMic
           shot settings 5 -screen settings
           shot note-locked 5 -screen noteLocked
@@ -141,6 +142,7 @@ jobs:
             shot ipad-import 9 -screen import
             shot ipad-settings 9 -screen settings
             shot ipad-onboarding 9 -screen onboarding
+            shot ipad-onboarding-language 9 -screen onboardingLanguage
             shot ipad-paywall 9 -screen paywall
           fi
 
@@ -196,6 +198,7 @@ jobs:
           macshot dictionary -screen dictionary
           macshot account -screen account
           macshot onboarding -screen onboarding
+          macshot onboarding-language -screen onboardingLanguage
           macshot onboarding-mic -screen onboardingMic
           macshot onboarding-shortcut -screen onboardingShortcut
           macshot onboarding-model -screen onboardingModel

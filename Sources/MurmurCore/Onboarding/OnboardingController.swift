@@ -17,7 +17,7 @@ public struct OnboardingPage: Equatable, Sendable {
     }
 }
 
-/// Three feature pages, then the microphone explanation.
+/// Three feature pages, then the language choice, then the microphone explanation.
 @MainActor
 @Observable
 public final class OnboardingController {
@@ -33,20 +33,31 @@ public final class OnboardingController {
                        symbol: "text.badge.checkmark")
     ]
 
-    /// 0 to 2 are feature pages; `pages.count` is the microphone step.
+    /// 0 to 2 are feature pages; `pages.count` is the language step, then the microphone step.
     public private(set) var index: Int
+    /// What the person picked on the language step. Starts as the device language.
+    public var language: TranscriptionLanguage
+    public let suggestedLanguage: TranscriptionLanguage
 
-    public init(startAt index: Int = 0) {
-        self.index = min(max(index, 0), Self.pages.count)
+    public static var languageStepIndex: Int { pages.count }
+    public static var microphoneStepIndex: Int { pages.count + 1 }
+
+    public init(startAt index: Int = 0, suggestedLanguage: TranscriptionLanguage = .suggested()) {
+        self.index = min(max(index, 0), Self.microphoneStepIndex)
+        self.language = suggestedLanguage
+        self.suggestedLanguage = suggestedLanguage
     }
 
-    public var isMicrophoneStep: Bool { index >= Self.pages.count }
-    public var page: OnboardingPage? { isMicrophoneStep ? nil : Self.pages[index] }
+    public var isLanguageStep: Bool { index == Self.languageStepIndex }
+    public var isMicrophoneStep: Bool { index >= Self.microphoneStepIndex }
+    public var page: OnboardingPage? { index < Self.pages.count ? Self.pages[index] : nil }
+    /// The choices on the language step, the device language first.
+    public var languageChoices: [TranscriptionLanguage] { TranscriptionLanguage.ordered(suggested: suggestedLanguage) }
     /// Number of dots under the feature pages.
     public var pageCount: Int { Self.pages.count }
 
     public func next() {
-        if index < Self.pages.count { index += 1 }
+        if index < Self.microphoneStepIndex { index += 1 }
     }
 
     /// Tapping a card on the iPad jumps to that page. Ignored outside the feature pages.
@@ -55,8 +66,8 @@ public final class OnboardingController {
         index = page
     }
 
-    /// Skip jumps straight to the microphone step, which still has to be shown.
+    /// Skip jumps past the feature pages. The language and microphone steps still have to be shown.
     public func skip() {
-        index = Self.pages.count
+        index = Self.languageStepIndex
     }
 }

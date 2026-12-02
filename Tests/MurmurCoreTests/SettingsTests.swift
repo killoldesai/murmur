@@ -68,22 +68,38 @@ final class OnboardingControllerTests: XCTestCase {
         XCTAssertEqual(controller.index, 0)
         XCTAssertNotNil(controller.page)
         controller.next(); controller.next()
+        XCTAssertFalse(controller.isLanguageStep)
         XCTAssertFalse(controller.isMicrophoneStep)
         controller.next()
-        XCTAssertTrue(controller.isMicrophoneStep)
+        XCTAssertTrue(controller.isLanguageStep, "the language is asked before the microphone")
+        XCTAssertFalse(controller.isMicrophoneStep)
         XCTAssertNil(controller.page)
         controller.next()
-        XCTAssertEqual(controller.index, OnboardingController.pages.count)
+        XCTAssertTrue(controller.isMicrophoneStep)
+        XCTAssertFalse(controller.isLanguageStep)
+        controller.next()
+        XCTAssertEqual(controller.index, OnboardingController.microphoneStepIndex)
     }
 
-    func testSkipStillShowsMicrophoneStep() {
+    func testSkipStillShowsLanguageThenMicrophone() {
         let controller = OnboardingController()
         controller.skip()
+        XCTAssertTrue(controller.isLanguageStep)
+        controller.next()
         XCTAssertTrue(controller.isMicrophoneStep)
+    }
+
+    func testLanguageStartsAsTheDeviceLanguage() {
+        let german = TranscriptionLanguage.suggested(preferred: ["de-DE"])
+        let controller = OnboardingController(suggestedLanguage: german)
+        XCTAssertEqual(controller.language.code, "de")
+        XCTAssertEqual(controller.languageChoices.first?.code, "de")
+        controller.language = TranscriptionLanguage.all[0]
+        XCTAssertNil(controller.language.code)
     }
 
     func testStartIndexIsClamped() {
-        XCTAssertEqual(OnboardingController(startAt: 99).index, OnboardingController.pages.count)
+        XCTAssertEqual(OnboardingController(startAt: 99).index, OnboardingController.microphoneStepIndex)
         XCTAssertEqual(OnboardingController(startAt: -3).index, 0)
     }
 
@@ -108,5 +124,47 @@ final class LegalLinksTests: XCTestCase {
     func testSubscriptionNoticeMentionsRenewalAndCancellation() {
         XCTAssertTrue(LegalLinks.subscriptionNotice.contains("renew automatically"))
         XCTAssertTrue(LegalLinks.subscriptionNotice.contains("cancel"))
+    }
+}
+
+final class LanguageChoiceTests: XCTestCase {
+    func testDeviceLanguageIsSuggested() {
+        XCTAssertEqual(TranscriptionLanguage.suggested(preferred: ["en-US"]).code, "en")
+        XCTAssertEqual(TranscriptionLanguage.suggested(preferred: ["pt-BR"]).code, "pt")
+        XCTAssertEqual(TranscriptionLanguage.suggested(preferred: ["zh-Hans-CN"]).code, "zh")
+        XCTAssertEqual(TranscriptionLanguage.suggested(preferred: ["es_MX"]).code, "es")
+        XCTAssertEqual(TranscriptionLanguage.suggested(preferred: ["iw-IL"]).code, "he")
+    }
+
+    func testFirstSupportedPreferredLanguageWins() {
+        // The first language is not supported; the second is.
+        XCTAssertEqual(TranscriptionLanguage.suggested(preferred: ["xx-YY", "fr-CA"]).code, "fr")
+    }
+
+    func testUnsupportedOrMissingLanguageFallsBackToAutoDetect() {
+        XCTAssertNil(TranscriptionLanguage.suggested(preferred: ["xx-YY"]).code)
+        XCTAssertNil(TranscriptionLanguage.suggested(preferred: []).code)
+    }
+
+    func testOrderPutsDeviceLanguageFirstWithoutDuplicates() {
+        let polish = TranscriptionLanguage.suggested(preferred: ["pl-PL"])
+        let list = TranscriptionLanguage.ordered(suggested: polish)
+        XCTAssertEqual(list.first?.code, "pl")
+        XCTAssertEqual(list[1].code, nil, "auto-detect comes right after")
+        XCTAssertEqual(list.count, TranscriptionLanguage.all.count)
+        XCTAssertEqual(Set(list.map(\.id)).count, list.count)
+    }
+
+    func testAutoDetectKeepsTheDefaultOrder() {
+        let list = TranscriptionLanguage.ordered(suggested: TranscriptionLanguage.all[0])
+        XCTAssertEqual(list, TranscriptionLanguage.all)
+    }
+
+    func testManyWhisperLanguagesAreOffered() {
+        XCTAssertGreaterThanOrEqual(TranscriptionLanguage.all.count, 50)
+        for code in ["pl", "tr", "sv", "uk", "th", "vi", "id", "he", "el"] {
+            XCTAssertTrue(TranscriptionLanguage.all.contains { $0.code == code }, code)
+        }
+        XCTAssertFalse(TranscriptionLanguage.autoDetectHint.isEmpty)
     }
 }

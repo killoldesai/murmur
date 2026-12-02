@@ -3,13 +3,17 @@ import AVFoundation
 import MurmurCore
 import MurmurUI
 
-/// Four steps: welcome, microphone, shortcut and menu bar, model download (design/mac/Onboarding.dc.html).
+/// Five steps: welcome, language, microphone, shortcut and menu bar, model download
+/// (design/mac/Onboarding.dc.html; the language step is new).
 struct MacOnboardingView: View {
     let session: MacSession
     @State var step = 0
     @State private var micAllowed = AVAudioApplication.shared.recordPermission == .granted
 
-    private let steps = ["Welcome", "Microphone", "Shortcut", "Model"]
+    @State private var languageCode: String? = TranscriptionLanguage.suggested().code
+    private let suggestedLanguage = TranscriptionLanguage.suggested()
+
+    private let steps = ["Welcome", "Language", "Microphone", "Shortcut", "Model"]
     private var settings: AppSettings { session.deps.settings }
 
     var body: some View {
@@ -27,8 +31,9 @@ struct MacOnboardingView: View {
             Group {
                 switch step {
                 case 0: welcome
-                case 1: microphone
-                case 2: shortcut
+                case 1: language
+                case 2: microphone
+                case 3: shortcut
                 default: MacModelDownloadView(manager: session.deps.models, onContinue: finish)
                 }
             }
@@ -65,6 +70,32 @@ struct MacOnboardingView: View {
              primary: "Get started") { step = 1 }
     }
 
+    /// Asked before recording starts, because a wrong guess at the language ruins a transcript.
+    private var language: some View {
+        page(symbol: "globe", title: "What language do you speak?",
+             body: "Murmur is more accurate when it knows the language. You can change this later in Settings.",
+             extra: {
+                 VStack(spacing: 8) {
+                     Picker("Language", selection: $languageCode) {
+                         ForEach(TranscriptionLanguage.ordered(suggested: suggestedLanguage), id: \.name) { choice in
+                             Text(choice.name).tag(choice.code)
+                         }
+                     }
+                     .labelsHidden()
+                     .frame(width: 260)
+                     if languageCode == nil {
+                         Text(TranscriptionLanguage.autoDetectHint)
+                             .font(MurmurTheme.Mac.small).foregroundStyle(MurmurTheme.Colors.textSecondary)
+                             .multilineTextAlignment(.center).frame(maxWidth: 360)
+                     }
+                 }
+             },
+             primary: "Continue") {
+            settings.setLanguage(languageCode)
+            step = 2
+        }
+    }
+
     private var microphone: some View {
         page(symbol: "mic.fill", title: "Let Murmur hear you",
              body: "Murmur records from the microphone so it can transcribe. Audio never leaves your Mac.",
@@ -76,12 +107,12 @@ struct MacOnboardingView: View {
              },
              primary: "Continue") {
             if micAllowed {
-                step = 2
+                step = 3
             } else {
                 Task {
                     await session.requestMicrophone()
                     micAllowed = AVAudioApplication.shared.recordPermission == .granted
-                    step = 2
+                    step = 3
                 }
             }
         }
@@ -97,7 +128,7 @@ struct MacOnboardingView: View {
                          .toggleStyle(.checkbox).font(MurmurTheme.Mac.body).foregroundStyle(MurmurTheme.Colors.textPrimary)
                  }
              },
-             primary: "Continue") { step = 3 }
+             primary: "Continue") { step = 4 }
     }
 
     private func finish() {

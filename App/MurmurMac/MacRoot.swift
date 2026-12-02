@@ -4,7 +4,7 @@ import MurmurCore
 import MurmurUI
 
 /// Chooses what the main window shows. Launch arguments let CI screenshot specific screens:
-///   `-screen main|noteLocked|queue|drop|export|paywall|recording|menubar|settings|dictionary|account|onboarding|onboardingMic|onboardingShortcut|onboardingModel`
+///   `-screen main|noteLocked|queue|drop|export|paywall|recording|menubar|settings|dictionary|account|onboarding|onboardingLanguage|onboardingMic|onboardingShortcut|onboardingModel`
 ///   `-snapshot <file.png>`   write the window to a PNG a few seconds after launch, then quit
 /// With no `-screen` the app behaves normally.
 struct MacRoot: View {
@@ -27,7 +27,7 @@ struct MacRoot: View {
         case "settings", "dictionary", "account": view.frame(width: 600, height: 460)
         case "export": view.fixedSize()
         case "paywall": view.frame(width: 730, height: 560)
-        case "onboarding", "onboardingMic", "onboardingShortcut", "onboardingModel": view.frame(width: 900, height: 600)
+        case "onboarding", "onboardingLanguage", "onboardingMic", "onboardingShortcut", "onboardingModel": view.frame(width: 900, height: 600)
         default: view.frame(width: 1180, height: 760)
         }
     }
@@ -61,12 +61,14 @@ struct MacRoot: View {
             MacSettingsView(session: session, tab: .dictionary)
         case "account":
             MacSettingsView(session: session, tab: .account)
-        case "onboardingMic":
+        case "onboardingLanguage":
             MacOnboardingView(session: session, step: 1)
-        case "onboardingShortcut":
+        case "onboardingMic":
             MacOnboardingView(session: session, step: 2)
-        case "onboardingModel":
+        case "onboardingShortcut":
             MacOnboardingView(session: session, step: 3)
+        case "onboardingModel":
+            MacOnboardingView(session: session, step: 4)
         default:
             MacOnboardingView(session: session)
         }

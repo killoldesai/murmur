@@ -3,12 +3,15 @@ import UIKit
 import MurmurCore
 import MurmurUI
 
-/// Three feature pages, then the microphone explanation. Matches design/iphone/Onboard1-3 and Mic.
+/// Three feature pages, the language choice, then the microphone explanation.
+/// Matches design/iphone/Onboard1-3 and Mic (the language step is new).
 struct OnboardingScreen: View {
     @State private var controller: OnboardingController
     @State private var asking = false
     let requestMicrophone: () async -> Void
     let onFinish: () -> Void
+    /// Called with the Whisper code (nil for auto-detect) when the person continues from the language step.
+    let onChooseLanguage: (String?) -> Void
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.horizontalSizeClass) private var sizeClass
@@ -16,10 +19,16 @@ struct OnboardingScreen: View {
     private var isPad: Bool { UIDevice.current.userInterfaceIdiom == .pad }
     private var deviceName: String { isPad ? "iPad" : "iPhone" }
 
-    init(startAt: Int = 0, requestMicrophone: @escaping () async -> Void, onFinish: @escaping () -> Void) {
+    init(
+        startAt: Int = 0,
+        requestMicrophone: @escaping () async -> Void,
+        onFinish: @escaping () -> Void,
+        onChooseLanguage: @escaping (String?) -> Void = { _ in }
+    ) {
         _controller = State(initialValue: OnboardingController(startAt: startAt))
         self.requestMicrophone = requestMicrophone
         self.onFinish = onFinish
+        self.onChooseLanguage = onChooseLanguage
     }
 
     var body: some View {
@@ -32,6 +41,8 @@ struct OnboardingScreen: View {
                     } else {
                         featurePage(page)
                     }
+                } else if controller.isLanguageStep {
+                    languagePage
                 } else {
                     microphonePage
                 }
@@ -228,6 +239,94 @@ struct OnboardingScreen: View {
         }
         .padding(.trailing, 26)
         .accessibilityHidden(true)
+    }
+
+    // MARK: - Language step
+
+    /// Asked before recording starts, because a wrong guess at the language ruins a transcript.
+    private var languagePage: some View {
+        VStack(spacing: 0) {
+            VStack(spacing: 10) {
+                Image(systemName: "globe")
+                    .font(.system(size: 34, weight: .medium))
+                    .foregroundStyle(MurmurTheme.Colors.onAccent)
+                    .frame(width: 76, height: 76)
+                    .background(Circle().fill(MurmurTheme.Colors.accent))
+                    .accessibilityHidden(true)
+                Text("What language do you speak?")
+                    .font(MurmurTheme.Fonts.title)
+                    .foregroundStyle(MurmurTheme.Colors.textPrimary)
+                    .multilineTextAlignment(.center)
+                    .accessibilityAddTraits(.isHeader)
+                Text("Murmur is more accurate when it knows the language. You can change this later in Settings.")
+                    .font(MurmurTheme.Fonts.body)
+                    .foregroundStyle(MurmurTheme.Colors.textSecondary)
+                    .multilineTextAlignment(.center)
+            }
+            .padding(.top, 8)
+            .murmurEntrance(index: 0)
+
+            ScrollView {
+                VStack(spacing: 0) {
+                    let choices = controller.languageChoices
+                    ForEach(Array(choices.enumerated()), id: \.element.id) { position, language in
+                        languageRow(language)
+                        if position < choices.count - 1 {
+                            Rectangle().fill(MurmurTheme.Colors.border).frame(height: MurmurTheme.Metrics.borderWidth)
+                        }
+                    }
+                }
+                .murmurCard()
+                .padding(.vertical, 2)
+            }
+            .padding(.top, 18)
+            .padding(.bottom, 14)
+            .murmurEntrance(index: 1)
+
+            PrimaryButton("Continue") {
+                onChooseLanguage(controller.language.code)
+                controller.next()
+            }
+            .murmurEntrance(index: 2)
+        }
+        .padding(.horizontal, 24)
+        .padding(.top, 16)
+        .padding(.bottom, 24)
+        .frame(maxWidth: 520)
+    }
+
+    private func languageRow(_ language: TranscriptionLanguage) -> some View {
+        let selected = language == controller.language
+        let caption: String? = language.code == nil
+            ? TranscriptionLanguage.autoDetectHint
+            : (language == controller.suggestedLanguage ? "Your \(deviceName)’s language" : nil)
+        return Button { controller.language = language } label: {
+            HStack(spacing: 12) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(language.name)
+                        .font(MurmurTheme.Fonts.body.weight(selected ? .semibold : .regular))
+                        .foregroundStyle(MurmurTheme.Colors.textPrimary)
+                    if let caption {
+                        Text(caption)
+                            .font(.footnote)
+                            .foregroundStyle(MurmurTheme.Colors.textSecondary)
+                            .multilineTextAlignment(.leading)
+                    }
+                }
+                Spacer(minLength: 0)
+                Image(systemName: selected ? "checkmark.circle.fill" : "circle")
+                    .font(.title3)
+                    .foregroundStyle(selected ? MurmurTheme.Colors.accent : MurmurTheme.Colors.textTertiary)
+                    .accessibilityHidden(true)
+            }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 10)
+            .frame(minHeight: MurmurTheme.Metrics.minTapTarget + 4)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(selected ? [.isButton, .isSelected] : .isButton)
     }
 
     // MARK: - Microphone step
