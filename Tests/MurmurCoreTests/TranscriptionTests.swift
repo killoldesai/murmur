@@ -379,6 +379,53 @@ final class TranscriptionQueueTests: XCTestCase {
         XCTAssertEqual(engine.receivedOptions.first?.language, "es")
     }
 
+    // MARK: Spoken commands
+
+    private func spokenEngine(language: String) -> FakeTranscriber {
+        let engine = FakeTranscriber()
+        engine.result = .success(TranscriptionOutput(segments: [
+            TranscriptSegment(start: 0, end: 2, text: "Hello comma how are you"),
+            TranscriptSegment(start: 2, end: 4, text: "question mark"),
+            TranscriptSegment(start: 4, end: 6, text: "new paragraph"),
+            TranscriptSegment(start: 6, end: 9, text: "I am fine period"),
+        ], language: language))
+        return engine
+    }
+
+    private func settingsWithSpokenCommands(_ on: Bool) -> AppSettings {
+        let settings = AppSettings(defaults: UserDefaults(suiteName: "murmur-q-\(UUID().uuidString)")!)
+        settings.setSpokenCommands(on)
+        return settings
+    }
+
+    func testSpokenCommandsAreAppliedWhenEnabled() async {
+        let note = addNote()
+        let queue = makeQueue(spokenEngine(language: "en"))
+        queue.settings = settingsWithSpokenCommands(true)
+        await queue.processQueued()
+        XCTAssertEqual(note.status, .ready)
+        XCTAssertEqual(note.segments.map(\.text), ["Hello, how are you?\n", "I am fine."])
+        XCTAssertEqual(note.transcript, "Hello, how are you?\n\nI am fine.")
+    }
+
+    func testSpokenCommandsStayOffByDefault() async {
+        let note = addNote()
+        let queue = makeQueue(spokenEngine(language: "en"))
+        queue.settings = settingsWithSpokenCommands(false)
+        await queue.processQueued()
+        XCTAssertEqual(note.segments.count, 4)
+        XCTAssertEqual(note.segments.first?.text, "Hello comma how are you")
+    }
+
+    func testSpokenCommandsIgnoreOtherLanguages() async {
+        let note = addNote()
+        let queue = makeQueue(spokenEngine(language: "es"))
+        queue.settings = settingsWithSpokenCommands(true)
+        await queue.processQueued()
+        XCTAssertEqual(note.segments.count, 4)
+        XCTAssertEqual(note.segments.first?.text, "Hello comma how are you")
+    }
+
     func testAudioIsDeletedAfterTranscribingWhenEnabled() async {
         let note = addNote()
         let name = note.audioFileName!

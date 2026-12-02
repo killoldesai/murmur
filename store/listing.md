@@ -33,6 +33,7 @@ RECORD OR IMPORT
 • Record with one tap, with bookmarks to mark the moments that matter
 • Import from Files, or videos from Photos, and queue a whole batch
 • Send recordings from your Apple Watch and find them transcribed on your iPhone
+• Dictate punctuation: say “comma”, “period” or “new paragraph” and get the symbol (English, optional)
 
 READ, SEARCH AND FIX
 • Tap any line to play from that moment, and follow along as it plays

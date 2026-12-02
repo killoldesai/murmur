@@ -120,6 +120,10 @@ struct SettingsScreen: View {
                 SettingsRow(systemImage: "person.2", title: "Detect speakers",
                             isOn: Binding(get: { settings.detectSpeakers },
                                           set: { settings.setDetectSpeakers($0) }))
+                divider
+                SettingsRow(systemImage: "text.quote", title: "Spoken punctuation",
+                            isOn: Binding(get: { settings.spokenCommands },
+                                          set: { settings.setSpokenCommands($0) }))
                 if showsSummaryModelRow {
                     divider
                     NavigationLink {
@@ -146,7 +150,10 @@ struct SettingsScreen: View {
     }
 
     private var speakerFooter: some View {
-        Text(SpeakerText.hint)
+        VStack(alignment: .leading, spacing: 6) {
+            Text(SpeakerText.hint)
+            Text(SpokenCommands.hint)
+        }
             .font(.footnote)
             .foregroundStyle(MurmurTheme.Colors.textTertiary)
             .frame(maxWidth: .infinity, alignment: .leading)

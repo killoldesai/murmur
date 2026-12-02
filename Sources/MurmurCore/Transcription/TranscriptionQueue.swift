@@ -154,11 +154,16 @@ public final class TranscriptionQueue {
                 }
             }
             try Task.checkCancellation()
+            // Spoken punctuation first, so the speaker labels go on the final lines.
+            var spoken = output.segments
+            if settings?.spokenCommands == true, SpokenCommands.supports(language: output.language ?? chosenLanguage) {
+                spoken = SpokenCommands.apply(to: spoken)
+            }
             // Speakers are found before the audio can be deleted below.
-            let segments = await labelSpeakers(output.segments, audioURL: files.url(for: name), duration: note.duration)
+            let segments = await labelSpeakers(spoken, audioURL: files.url(for: name), duration: note.duration)
             try Task.checkCancellation()
             note.segments = segments
-            note.transcript = output.text
+            note.transcript = segments.joinedText
             note.language = output.language
             note.status = .ready
             if settings?.deleteAudioAfterTranscribing == true, !output.segments.isEmpty {

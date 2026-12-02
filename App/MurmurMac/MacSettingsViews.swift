@@ -225,6 +225,9 @@ struct MacTranscriptionSettings: View {
                 MacSettingRow(title: "Detect speakers", hint: SpeakerText.hint + " Model: " + SpeakerText.credit + ".") {
                     Toggle("", isOn: Binding(get: { settings.detectSpeakers }, set: { settings.setDetectSpeakers($0) })).labelsHidden()
                 }
+                MacSettingRow(title: "Spoken punctuation", hint: SpokenCommands.hint) {
+                    Toggle("", isOn: Binding(get: { settings.spokenCommands }, set: { settings.setSpokenCommands($0) })).labelsHidden()
+                }
                 MacSettingRow(title: "Speech model", hint: modelHint) {
                     Picker("", selection: Binding(get: { session.deps.models.selected.id }, set: { id in
                         if let model = SpeechModel.model(withID: id) { session.deps.models.select(model) }

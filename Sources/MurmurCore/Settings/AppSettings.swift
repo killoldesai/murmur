@@ -74,6 +74,9 @@ public final class AppSettings {
     public private(set) var deleteAudioAfterTranscribing: Bool
     /// Label who is speaking after transcribing. Off by default: it needs a one-time model download.
     public private(set) var detectSpeakers: Bool
+    /// Turn spoken "comma", "period", "new paragraph" and the like into punctuation and breaks
+    /// (English). Off by default: people say these words in normal speech too.
+    public private(set) var spokenCommands: Bool
     public private(set) var hapticsEnabled: Bool
     /// `nil` detects the language of each recording.
     public private(set) var language: String?
@@ -102,6 +105,7 @@ public final class AppSettings {
     private enum Key {
         static let deleteAudio = "settings.deleteAudioAfterTranscribing"
         static let detectSpeakers = "settings.detectSpeakers"
+        static let spokenCommands = "settings.spokenCommands"
         static let haptics = "settings.haptics"
         static let language = "settings.language"
         static let onboarded = "settings.onboardingDone"
@@ -119,6 +123,7 @@ public final class AppSettings {
         self.defaults = defaults
         deleteAudioAfterTranscribing = defaults.bool(forKey: Key.deleteAudio)
         detectSpeakers = defaults.bool(forKey: Key.detectSpeakers)
+        spokenCommands = defaults.bool(forKey: Key.spokenCommands)
         hapticsEnabled = defaults.object(forKey: Key.haptics) as? Bool ?? true
         language = defaults.string(forKey: Key.language)
         hasCompletedOnboarding = defaults.bool(forKey: Key.onboarded)
@@ -178,6 +183,11 @@ public final class AppSettings {
     public func setDetectSpeakers(_ value: Bool) {
         detectSpeakers = value
         defaults.set(value, forKey: Key.detectSpeakers)
+    }
+
+    public func setSpokenCommands(_ value: Bool) {
+        spokenCommands = value
+        defaults.set(value, forKey: Key.spokenCommands)
     }
 
     public func setHapticsEnabled(_ value: Bool) {
