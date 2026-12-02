@@ -7,6 +7,8 @@ import MurmurUI
 struct SummaryTab: View {
     let note: Note
     let controller: SummaryController
+    /// The optional summary model download, shown on devices without Apple Intelligence.
+    let models: SummaryModelManager
     let onGenerate: () -> Void
     let onToggle: (UUID) -> Void
     let onCopy: () -> Void
@@ -15,12 +17,20 @@ struct SummaryTab: View {
     var talkTime: [SpeakerShare] = []
 
     private var summary: NoteSummary? { NoteSummary.decode(note.summary) }
+    /// No Apple Intelligence, no downloaded model yet, and nothing to show: offer the download.
+    private var needsModel: Bool { controller.availability == .needsDownload && summary == nil }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
-                templateChips
-                if controller.isGenerating, case .generating(let message) = controller.state {
+                if needsModel {
+                    downloadCard
+                } else {
+                    templateChips
+                }
+                if needsModel {
+                    // The card above is the whole tab until the model is on the device.
+                } else if controller.isGenerating, case .generating(let message) = controller.state {
                     generating(message)
                 } else if let summary {
                     summaryCard(summary)
@@ -55,12 +65,58 @@ struct SummaryTab: View {
         }
     }
 
+    /// Offered when the device has no Apple Intelligence: one optional download.
+    private var downloadCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            switch models.state {
+            case .downloading(let fraction):
+                HStack(spacing: 16) {
+                    ProgressRing(progress: fraction, lineWidth: 6)
+                        .frame(width: 56, height: 56)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Downloading the summary model")
+                            .font(MurmurTheme.Fonts.headline)
+                            .foregroundStyle(MurmurTheme.Colors.textPrimary)
+                        Text("\(Int(fraction * 100)) percent · you can leave this screen")
+                            .font(.footnote)
+                            .foregroundStyle(MurmurTheme.Colors.textSecondary)
+                    }
+                    Spacer(minLength: 0)
+                }
+                SecondaryButton("Cancel", systemImage: "xmark") { models.cancel() }
+            case .failed(let message):
+                Text("Summaries on this device")
+                    .font(MurmurTheme.Fonts.headline)
+                    .foregroundStyle(MurmurTheme.Colors.textPrimary)
+                Text(message)
+                    .font(.footnote)
+                    .foregroundStyle(MurmurTheme.Colors.record)
+                    .accessibilityLabel("Error: \(message)")
+                PrimaryButton("Try again", systemImage: "arrow.clockwise") { models.start() }
+            case .notDownloaded, .ready:
+                Text("Summaries on this device")
+                    .font(MurmurTheme.Fonts.headline)
+                    .foregroundStyle(MurmurTheme.Colors.textPrimary)
+                Text("This device doesn’t have Apple Intelligence, so Murmur can download a small summary model instead (\(models.model.sizeText)). It runs on this device and nothing is uploaded. It’s a little slower and less polished than Apple’s.")
+                    .font(MurmurTheme.Fonts.body)
+                    .foregroundStyle(MurmurTheme.Colors.textSecondary)
+                PrimaryButton("Download (\(models.model.sizeText))", systemImage: "arrow.down.circle") { models.start() }
+                Text("Best on Wi‑Fi. Delete it any time in Settings.")
+                    .font(.footnote)
+                    .foregroundStyle(MurmurTheme.Colors.textTertiary)
+            }
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .murmurCard()
+    }
+
     private var empty: some View {
         VStack(alignment: .leading, spacing: 12) {
             Text("No summary yet")
                 .font(MurmurTheme.Fonts.headline)
                 .foregroundStyle(MurmurTheme.Colors.textPrimary)
-            Text("Pick a style, then create a summary. It’s made on this device with Apple Intelligence, so nothing is uploaded.")
+            Text("Pick a style, then create a summary. It’s made on this device, so nothing is uploaded.")
                 .font(MurmurTheme.Fonts.body)
                 .foregroundStyle(MurmurTheme.Colors.textSecondary)
             PrimaryButton("Create summary", systemImage: "sparkles", action: onGenerate)
@@ -192,7 +248,7 @@ struct SummaryTab: View {
     }
 
     private func footer(_ summary: NoteSummary) -> some View {
-        Label("Generated on-device with Apple Intelligence", systemImage: "sparkles")
+        Label(summary.sourceLine, systemImage: "sparkles")
             .font(.footnote)
             .foregroundStyle(MurmurTheme.Colors.textTertiary)
             .frame(maxWidth: .infinity)

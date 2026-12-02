@@ -120,6 +120,29 @@ struct SettingsScreen: View {
                 SettingsRow(systemImage: "person.2", title: "Detect speakers",
                             isOn: Binding(get: { settings.detectSpeakers },
                                           set: { settings.setDetectSpeakers($0) }))
+                if showsSummaryModelRow {
+                    divider
+                    NavigationLink {
+                        SummaryModelScreen(manager: deps.summaryModels)
+                    } label: {
+                        SettingsRow(systemImage: "sparkles", title: "Summary model", value: summaryModelValue)
+                    }
+                }
+    }
+
+    /// Only where Apple Intelligence is missing (or the person already downloaded the model).
+    private var showsSummaryModelRow: Bool {
+        let manager = deps.summaryModels
+        if manager.isReady || manager.isDownloading { return true }
+        return manager.isSupported && deps.summaries.availability == .needsDownload
+    }
+
+    private var summaryModelValue: String {
+        switch deps.summaryModels.state {
+        case .ready: "Downloaded"
+        case .downloading(let fraction): "\(Int(fraction * 100))%"
+        case .notDownloaded, .failed: "Not downloaded"
+        }
     }
 
     private var speakerFooter: some View {
@@ -203,6 +226,10 @@ struct SettingsScreen: View {
                 }
                 divider
                 SettingsRow(systemImage: "person.2", title: "Speaker model", value: SpeakerText.credit)
+                if deps.summaryModels.isReady {
+                    divider
+                    SettingsRow(systemImage: "sparkles", title: "Summary model", value: deps.summaryModels.model.credit)
+                }
     }
 
     // MARK: - iPad: section list beside a detail pane (design/ipad/Settings.dc.html)

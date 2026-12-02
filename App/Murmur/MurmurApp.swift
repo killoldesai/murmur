@@ -37,6 +37,7 @@ struct MurmurApp: App {
 ///   `-screen folders` / `foldersNew` / `swipe` / `libraryWatch`   folders grid, new-folder sheet, swipe row, Watch banner
 ///   `-screen import` / `export`   import queue and export sheet (demo data)
 ///   `-screen noteWide`   iPad note with the summary panel
+///   `-screen summaryDownload` / `summaryDownloading`   Summary tab on a device without Apple Intelligence
 ///   `-screen note` / `noteEdit`   note with playback running / edit transcript (demo data)
 /// With no argument the app shows the normal home screen.
 struct RootView: View {
@@ -86,6 +87,10 @@ struct RootView: View {
             DemoFindReplaceHost()
         case "summary":
             DemoNoteHost(edit: false, summaryTab: true)
+        case "summaryDownload":
+            DemoNoteHost(edit: false, summaryTab: true, summaryDownload: .offer)
+        case "summaryDownloading":
+            DemoNoteHost(edit: false, summaryTab: true, summaryDownload: .downloading)
         case "noteWide":
             DemoNoteHost(edit: false, wide: true)
         case "noteEdit":
@@ -102,6 +107,8 @@ struct RootView: View {
             OnboardingScreen(startAt: 3, requestMicrophone: {}, onFinish: {})
         case "settings":
             DemoSettingsHost()
+        case "shareCard":
+            DemoShareCardHost()
         default:
             HomeGate(services: services)
         }

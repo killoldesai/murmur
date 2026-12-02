@@ -35,6 +35,7 @@ struct NoteScreen: View {
     @State private var showPaywall = false
     @State private var showWide = false
     @State private var retranscribeChoice: TranscriptionLanguage?
+    @State private var cardFile: SharedFile?
 
     init(note: Note, deps: LibraryDependencies, initialTab: Tab = .transcript, showsBack: Bool = true, onDeleted: (() -> Void)? = nil, wide: Bool = false) {
         self.note = note
@@ -43,7 +44,7 @@ struct NoteScreen: View {
         self.onDeleted = onDeleted
         self.wide = wide
         _tab = State(initialValue: initialTab)
-        _summaryController = State(initialValue: SummaryController(service: deps.summaries))
+        _summaryController = State(initialValue: SummaryController(service: deps.summaries, models: deps.summaryModels))
         _playback = State(initialValue: PlaybackController(engine: deps.makePlayer(), segments: note.segments))
     }
 
@@ -75,6 +76,7 @@ struct NoteScreen: View {
                     SummaryTab(
                         note: note,
                         controller: summaryController,
+                        models: deps.summaryModels,
                         onGenerate: { gated { generateSummary() } },
                         onToggle: { store.toggleActionItem($0, in: note) },
                         onCopy: copySummary,
@@ -120,6 +122,10 @@ struct NoteScreen: View {
         }
         .sheet(isPresented: $showExport) {
             ExportSheet(note: note, files: deps.files) { showExport = false }
+        }
+        .sheet(item: $cardFile) { file in
+            ActivityView(items: [file.url])
+                .presentationDetents([.medium, .large])
         }
         .alert("Rename note", isPresented: $renaming) {
             TextField("Title", text: $titleDraft)
@@ -180,6 +186,7 @@ struct NoteScreen: View {
                 SummaryTab(
                     note: note,
                     controller: summaryController,
+                    models: deps.summaryModels,
                     onGenerate: { gated { generateSummary() } },
                     onToggle: { store.toggleActionItem($0, in: note) },
                     onCopy: copySummary,
@@ -234,7 +241,10 @@ struct NoteScreen: View {
     }
 
     private var showsTabs: Bool {
-        if case .available = summaryController.availability { return true }
+        switch summaryController.availability {
+        case .available, .needsDownload: return true
+        case .unavailable: break
+        }
         return NoteSummary.decode(note.summary) != nil
     }
 
@@ -388,6 +398,18 @@ struct NoteScreen: View {
         .padding(.top, 6)
     }
 
+    /// Draws one line as a picture and opens the share sheet. Only lines the person can already
+    /// read are offered, so the free limit still holds.
+    private func shareCard(_ segment: TranscriptSegment) {
+        let speaker = segment.speakerIndex.map { Speakers.name(at: $0, in: note.speakerNames) }
+        guard let url = ShareCardRenderer.makePNG(
+            quote: ShareCardText.quote(segment.text),
+            byline: ShareCardText.byline(speaker: speaker, timestamp: segment.start),
+            title: note.title
+        ) else { return }
+        cardFile = SharedFile(url: url)
+    }
+
     private var transcript: some View {
         ScrollViewReader { proxy in
             ScrollView {
@@ -410,6 +432,10 @@ struct NoteScreen: View {
                             )
                         }
                         .buttonStyle(MurmurPressStyle())
+                        .contextMenu {
+                            Button("Share as card", systemImage: "quote.bubble") { shareCard(segment) }
+                        }
+                        .accessibilityAction(named: "Share as card") { shareCard(segment) }
                         .id(segment.id)
                     }
                     if isLimited { lockedCard }

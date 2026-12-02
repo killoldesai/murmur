@@ -46,12 +46,20 @@ public struct NoteSummary: Codable, Equatable, Sendable {
     public var text: String
     public var actionItems: [ActionItem]
     public var generatedAt: Date
+    /// What wrote it, such as "Apple Intelligence" or "Qwen3 1.7B". Old summaries have none.
+    public var model: String?
 
-    public init(template: SummaryTemplate, text: String, actionItems: [ActionItem] = [], generatedAt: Date = Date()) {
+    public init(template: SummaryTemplate, text: String, actionItems: [ActionItem] = [], generatedAt: Date = Date(), model: String? = nil) {
         self.template = template
         self.text = text
         self.actionItems = actionItems
         self.generatedAt = generatedAt
+        self.model = model
+    }
+
+    /// The footer line under a summary.
+    public var sourceLine: String {
+        "Generated on-device with \(model ?? "Apple Intelligence")"
     }
 
     public func encoded() -> String {
@@ -94,21 +102,25 @@ public struct NoteSummary: Codable, Equatable, Sendable {
 
 public enum SummaryAvailability: Equatable, Sendable {
     case available
+    /// No Apple Intelligence, but the device can run the optional downloadable model.
+    case needsDownload
     /// The reason is written for the user.
     case unavailable(String)
 }
 
 public enum SummaryError: LocalizedError, Equatable {
     case unavailable
+    case needsDownload
     case emptyTranscript
     case refused
     case failed
 
     public var errorDescription: String? {
         switch self {
-        case .unavailable: "Summaries need Apple Intelligence on this device."
+        case .unavailable: "Summaries aren’t available on this device."
+        case .needsDownload: "Download the summary model first."
         case .emptyTranscript: "There’s no transcript to summarize."
-        case .refused: "Apple Intelligence declined to summarize this text."
+        case .refused: "The model declined to summarize this text."
         case .failed: "The summary couldn’t be created. Try again."
         }
     }

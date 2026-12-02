@@ -10,6 +10,7 @@ struct LibraryDependencies {
     let makeRecorder: @MainActor () -> RecorderEngine
     let makePlayer: @MainActor () -> PlayerEngine
     let summaries: SummaryService
+    let summaryModels: SummaryModelManager
     let entitlements: EntitlementController
     let settings: AppSettings
 }

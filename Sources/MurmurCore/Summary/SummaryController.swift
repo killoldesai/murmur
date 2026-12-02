@@ -16,12 +16,18 @@ public final class SummaryController {
 
     @ObservationIgnored private let service: SummaryService
     @ObservationIgnored private var task: Task<NoteSummary?, Never>?
+    /// The optional model download. Views watch it so the tab updates when the download finishes.
+    public let models: SummaryModelManager?
 
-    public init(service: SummaryService) {
+    public init(service: SummaryService, models: SummaryModelManager? = nil) {
         self.service = service
+        self.models = models
     }
 
-    public var availability: SummaryAvailability { service.availability }
+    public var availability: SummaryAvailability {
+        _ = models?.state   // reading it makes SwiftUI refresh this value when the download changes
+        return service.availability
+    }
     public var isGenerating: Bool {
         if case .generating = state { return true }
         return false
@@ -31,7 +37,12 @@ public final class SummaryController {
     /// - Returns: `nil` when it failed (see `state`) or was cancelled.
     public func generate(segments: [TranscriptSegment], speakerNames: [String]) async -> NoteSummary? {
         guard !isGenerating else { return nil }
-        if case .unavailable(let reason) = service.availability {
+        switch service.availability {
+        case .available: break
+        case .needsDownload:
+            state = .failed(SummaryError.needsDownload.errorDescription ?? "")
+            return nil
+        case .unavailable(let reason):
             state = .failed(reason)
             return nil
         }

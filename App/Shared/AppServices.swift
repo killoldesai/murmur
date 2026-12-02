@@ -12,6 +12,9 @@ import MurmurWhisper
 @MainActor
 final class AppServices {
     let models: SpeechModelManager
+    /// The optional summary model, for devices without Apple Intelligence.
+    let summaryModels: SummaryModelManager
+    let summaries: SummaryService
     let queue: TranscriptionQueue
     let importer: ImportQueue
     let entitlements: EntitlementController
@@ -37,6 +40,14 @@ final class AppServices {
             isOnExpensiveNetwork: { network.isMetered }
         )
         let engines = EngineCache(models: models)
+        let summaryLocation = SummaryModelLocation(baseDirectory: base)
+        self.summaryModels = SummaryModelManager(
+            downloader: HuggingFaceSnapshotDownloader(),
+            location: summaryLocation,
+            wifiOnly: { models.wifiOnly },
+            isOnExpensiveNetwork: { network.isMetered }
+        )
+        self.summaries = OnDeviceSummaryService(local: LocalSummary.option(location: summaryLocation))
         self.container = container
         self.models = models
         self.engines = engines
@@ -124,7 +135,8 @@ extension AppServices {
                 return AVAudioRecorderEngine()
             },
             makePlayer: { AVAudioPlayerEngine() },
-            summaries: OnDeviceSummaryService(),
+            summaries: summaries,
+            summaryModels: summaryModels,
             entitlements: entitlements,
             settings: settings
         )

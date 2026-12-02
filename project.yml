@@ -9,6 +9,14 @@ options:
 packages:
   MurmurKit:
     path: .
+  # On-device language model for summaries (MIT licence). App targets only, not MurmurKit, so
+  # `swift test` does not have to build it.
+  MLXSwiftLM:
+    url: https://github.com/ml-explore/mlx-swift-lm
+    upToNextMinorVersion: 3.33.0
+  SwiftTransformers:
+    url: https://github.com/huggingface/swift-transformers
+    from: 1.3.0
 targets:
   Murmur:
     type: application
@@ -23,6 +31,13 @@ targets:
         product: MurmurCore
       - package: MurmurKit
         product: MurmurWhisper
+      # Summaries on devices without Apple Intelligence: a small model that runs on the device.
+      - package: MLXSwiftLM
+        product: MLXLLM
+      - package: MLXSwiftLM
+        product: MLXLMCommon
+      - package: SwiftTransformers
+        product: Tokenizers
       # The Apple Watch app is delivered inside the iPhone app.
       - target: MurmurWatch
     info:
@@ -88,6 +103,13 @@ targets:
         product: MurmurCore
       - package: MurmurKit
         product: MurmurWhisper
+      # Summaries on devices without Apple Intelligence: a small model that runs on the device.
+      - package: MLXSwiftLM
+        product: MLXLLM
+      - package: MLXSwiftLM
+        product: MLXLMCommon
+      - package: SwiftTransformers
+        product: Tokenizers
     info:
       path: App/MurmurMac/Info.plist
       properties:

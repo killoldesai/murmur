@@ -122,7 +122,12 @@ struct DemoNoteHost: View {
     private let note: Note
     @State private var playback: PlaybackController
 
-    init(edit: Bool, summaryTab: Bool = false, locked: Bool = false, wide: Bool = false) {
+    /// The summary model card for devices without Apple Intelligence.
+    enum SummaryDownload { case offer, downloading }
+    private let summaryDownload: SummaryDownload?
+
+    init(edit: Bool, summaryTab: Bool = false, locked: Bool = false, wide: Bool = false, summaryDownload: SummaryDownload? = nil) {
+        self.summaryDownload = summaryDownload
         self.edit = edit
         self.summaryTab = summaryTab
         self.locked = locked
@@ -133,9 +138,22 @@ struct DemoNoteHost: View {
         player.play()
         self.container = container
         self.player = player
-        self.deps = DemoData.dependencies(container: container, player: player)
+        if summaryDownload != nil {
+            let base = FileManager.default.temporaryDirectory.appendingPathComponent("murmur-demo-summary-\(UUID().uuidString)", isDirectory: true)
+            let models = SummaryModelManager(
+                downloader: DemoSummaryModelDownloader(summaryDownload == .downloading ? .stopsHalfway : .finishes),
+                location: SummaryModelLocation(baseDirectory: base, defaults: UserDefaults(suiteName: "murmur-demo-\(UUID().uuidString)")!),
+                physicalMemory: 8_000_000_000
+            )
+            self.deps = DemoData.dependencies(
+                container: container, player: player,
+                summaries: DemoSummaryService(availability: .needsDownload), summaryModels: models
+            )
+        } else {
+            self.deps = DemoData.dependencies(container: container, player: player)
+        }
         let note = DemoData.firstReadyNote(in: container)
-        if summaryTab || wide { note.summary = DemoSummaryService.sample.encoded() }
+        if (summaryTab && summaryDownload == nil) || wide { note.summary = DemoSummaryService.sample.encoded() }
         if locked {
             // A long note: the free tier shows only the first two minutes.
             // Keep the list short so the locked card is on screen in the screenshot.
@@ -161,6 +179,10 @@ struct DemoNoteHost: View {
             }
         }
         .modelContainer(container)
+        .task {
+            // Never in init: SwiftUI can build this view twice and drop one copy.
+            if summaryDownload == .downloading { deps.summaryModels.start() }
+        }
         .task {
             // Let the fake player's clock run so the highlighted line and scrubber move.
             while !Task.isCancelled {
@@ -321,6 +343,25 @@ struct DemoPaywallHost: View {
     var body: some View {
         PaywallScreen(controller: controller, onClose: {})
             .task { await controller.loadOffers() }
+    }
+}
+
+/// The share card, scaled to fit the screen. CI shoots it with `-screen shareCard`.
+struct DemoShareCardHost: View {
+    var body: some View {
+        GeometryReader { proxy in
+            let scale = proxy.size.width / MurmurTheme.ShareCard.width
+            ShareCardView(
+                quote: ShareCardText.quote("We should ship the private version first. Nothing leaves the phone, and that is the whole point of the product."),
+                byline: ShareCardText.byline(speaker: "Priya", timestamp: 161),
+                title: "Weekly sync"
+            )
+            .scaleEffect(scale, anchor: .topLeading)
+            .frame(width: proxy.size.width, height: MurmurTheme.ShareCard.height * scale, alignment: .topLeading)
+            .frame(maxHeight: .infinity, alignment: .center)
+        }
+        .background(MurmurTheme.Colors.background.ignoresSafeArea())
+        .preferredColorScheme(.dark)
     }
 }
 

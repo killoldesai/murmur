@@ -16,7 +16,7 @@ struct MacNoteView: View {
         self.note = note
         self.session = session
         _playback = State(initialValue: PlaybackController(engine: session.deps.makePlayer(), segments: note.segments))
-        _summaryController = State(initialValue: SummaryController(service: session.deps.summaries))
+        _summaryController = State(initialValue: SummaryController(service: session.deps.summaries, models: session.deps.summaryModels))
         _title = State(initialValue: note.title)
     }
 
@@ -246,6 +246,8 @@ struct MacInspector: View {
                     }
                     smallButton("Regenerate") { generate() }
                 }
+            } else if summaryController.availability == .needsDownload, let models = summaryController.models {
+                modelDownload(models)
             } else if case .unavailable(let reason) = summaryController.availability {
                 Text(reason).font(MurmurTheme.Mac.small).foregroundStyle(MurmurTheme.Colors.textTertiary)
             } else if summaryController.isGenerating {
@@ -266,6 +268,24 @@ struct MacInspector: View {
             if case .failed(let message) = summaryController.state {
                 Text(message).font(MurmurTheme.Mac.small).foregroundStyle(MurmurTheme.Colors.record)
             }
+        }
+    }
+
+    /// No Apple Intelligence on this Mac: offer the optional summary model.
+    @ViewBuilder private func modelDownload(_ models: SummaryModelManager) -> some View {
+        switch models.state {
+        case .downloading(let fraction):
+            ProgressView(value: fraction)
+            Text("Downloading the summary model… \(Int(fraction * 100))%")
+                .font(MurmurTheme.Mac.small).foregroundStyle(MurmurTheme.Colors.textSecondary)
+            smallButton("Cancel") { models.cancel() }
+        case .failed(let message):
+            Text(message).font(MurmurTheme.Mac.small).foregroundStyle(MurmurTheme.Colors.record)
+            smallButton("Try again", filled: true) { models.start() }
+        case .notDownloaded, .ready:
+            Text("This Mac doesn’t have Apple Intelligence. Download a small summary model (\(models.model.sizeText)) to write summaries here. It runs on this Mac and nothing is uploaded.")
+                .font(MurmurTheme.Mac.small).foregroundStyle(MurmurTheme.Colors.textSecondary)
+            smallButton("Download", filled: true) { models.start() }
         }
     }
 

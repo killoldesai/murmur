@@ -90,7 +90,7 @@ enum DemoData {
         return notes.first { $0.status == .ready }!
     }
 
-    static func dependencies(container: ModelContainer, player given: DemoPlayerEngine? = nil, summaries: SummaryService? = nil, entitlements: EntitlementController? = nil) -> LibraryDependencies {
+    static func dependencies(container: ModelContainer, player given: DemoPlayerEngine? = nil, summaries: SummaryService? = nil, entitlements: EntitlementController? = nil, summaryModels: SummaryModelManager? = nil) -> LibraryDependencies {
         let player = given ?? DemoPlayerEngine(duration: 42 * 60 + 10)
         let base = FileManager.default.temporaryDirectory.appendingPathComponent("murmur-demo-lib-\(UUID().uuidString)", isDirectory: true)
         let defaults = UserDefaults(suiteName: "murmur-demo-\(UUID().uuidString)")!
@@ -111,6 +111,11 @@ enum DemoData {
             makeRecorder: { DemoRecorderEngine() },
             makePlayer: { player },
             summaries: summaries ?? DemoSummaryService(),
+            summaryModels: summaryModels ?? SummaryModelManager(
+                downloader: DemoSummaryModelDownloader(),
+                location: SummaryModelLocation(baseDirectory: base, defaults: defaults),
+                physicalMemory: 8_000_000_000
+            ),
             entitlements: entitlements ?? EntitlementController(store: DemoPurchaseStore()),
             settings: AppSettings(defaults: defaults)
         )

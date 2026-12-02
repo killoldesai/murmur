@@ -42,11 +42,12 @@ READ, SEARCH AND FIX
 
 SUMMARIES THAT STAY PRIVATE
 • Meeting, Lecture and Bullet point summaries with action items
-• Made on your device with Apple Intelligence (on supported devices)
+• Made on your device: with Apple Intelligence where available, or with a small model you can download on other devices
 
 EXPORT YOUR WAY
 • Text, Markdown, subtitles (SRT) or audio
 • Share to any app, or copy straight to the clipboard
+• Turn any line into a picture card to post
 
 ON EVERY DEVICE
 • iPhone, iPad, Mac and Apple Watch
@@ -119,7 +120,7 @@ To test:
 2. The first recording needs the speech model. Choose "Small" (about 500 MB) on the model screen and wait for the download (Wi-Fi). Large v3 Turbo is the recommended option but is larger (about 632 MB).
 3. Tap the record button, speak for 20 to 30 seconds, then stop. The note is transcribed on the device.
 4. Free notes show the first 2 minutes. To test purchases, use the sandbox products on the paywall (Settings > Murmur Pro).
-5. Summaries need a device with Apple Intelligence. On other devices the Summary tab is hidden by design.
+5. Summaries use Apple Intelligence where available. On other devices the Summary tab offers a one-time download (about 1 GB) of a small model that runs on the device; tap Download, wait, then Create summary.
 6. iCloud sync is optional (Settings > Sync with iCloud) and uses the reviewer's own iCloud account. It is off by default.
 
 Apple Watch: the watch app records and sends the audio to the iPhone, which transcribes it.

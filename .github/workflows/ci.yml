@@ -45,6 +45,12 @@ jobs:
       - name: Install XcodeGen
         run: brew install xcodegen
 
+      # On-device summaries use MLX, which compiles Metal shaders. Xcode 26 ships the Metal
+      # toolchain as a separate download, so fetch it (it is a no-op if already installed).
+      - name: Install Metal toolchain
+        continue-on-error: true
+        run: xcodebuild -downloadComponent MetalToolchain 2>&1 | tail -5
+
       - name: Generate Xcode project
         run: xcodegen generate
 
@@ -113,6 +119,9 @@ jobs:
           shot folders-new 6 -screen foldersNew
           shot swipe 5 -screen swipe
           shot library-watch 5 -screen libraryWatch
+          shot share-card 5 -screen shareCard
+          shot summary-download 5 -screen summaryDownload
+          shot summary-downloading 6 -screen summaryDownloading
 
           # iPad layouts: the same build on an iPad simulator.
           IPAD=$(xcrun simctl list devices available -j | python3 -c "

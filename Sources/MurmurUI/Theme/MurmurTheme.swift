@@ -90,6 +90,22 @@ public enum MurmurTheme {
         /// Heading under the ring (23 pt in the design).
         public static let heading = Font.title2.weight(.semibold)
     }
+
+    /// The share card picture. It is drawn at a fixed size (not Dynamic Type) because it becomes
+    /// an image: 1080 x 1350 is the 4:5 shape Instagram, Threads and X all show without cropping.
+    public enum ShareCard {
+        public static let width: CGFloat = 1080
+        public static let height: CGFloat = 1350
+        public static let padding: CGFloat = 96
+        public static let barWidth: CGFloat = 12
+        public static let markSize: CGFloat = 84
+        public static let quoteLarge = Font.system(size: 88, weight: .bold)
+        public static let quoteMedium = Font.system(size: 68, weight: .bold)
+        public static let quoteSmall = Font.system(size: 54, weight: .semibold)
+        public static let byline = Font.system(size: 40, weight: .semibold)
+        public static let detail = Font.system(size: 34, weight: .regular)
+        public static let brand = Font.system(size: 44, weight: .heavy)
+    }
 }
 
 public extension View {
