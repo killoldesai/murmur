@@ -149,7 +149,9 @@ struct MacMainView: View {
     }
 
     @ViewBuilder private func detail(in visible: [Note]) -> some View {
-        if let id = session.selectedNoteID, let note = notes.first(where: { $0.id == id }) {
+        if session.multi.count > 1 {
+            MacMultiSelectionView(session: session, visible: visible)
+        } else if let id = session.selectedNoteID, let note = notes.first(where: { $0.id == id }) {
             MacNoteView(note: note, session: session)
                 .id(note.id)
         } else {
@@ -294,8 +296,11 @@ struct MacNoteList: View {
                         ForEach(DaySections.make(from: notes)) { section in
                             Text(section.title).murmurSectionLabel().padding(.horizontal, 8).padding(.top, 10)
                             ForEach(section.notes) { note in
-                                MacNoteRow(note: note, selected: session.selectedNoteID == note.id)
-                                    .onTapGesture { session.select(note) }
+                                MacNoteRow(
+                                    note: note,
+                                    selected: session.multi.isActive ? session.multi.contains(note.id) : session.selectedNoteID == note.id
+                                )
+                                    .onTapGesture { tapped(note) }
                                     .onDrag { dragProvider(for: note) }
                                     .contextMenu { contextMenu(for: note) }
                             }
@@ -306,6 +311,18 @@ struct MacNoteList: View {
             }
         }
         .background(MurmurTheme.Colors.background)
+    }
+
+    /// Click opens a note, Command-click adds or removes one, Shift-click takes everything in between.
+    private func tapped(_ note: Note) {
+        let flags = NSEvent.modifierFlags
+        if flags.contains(.command) {
+            session.toggleMulti(note)
+        } else if flags.contains(.shift) {
+            session.extendSelection(to: note, in: notes)
+        } else {
+            session.select(note)
+        }
     }
 
     /// Dragging a note to Finder, Mail or another app hands over its transcript as a `.txt` file.
@@ -361,6 +378,54 @@ struct MacNoteRow: View {
         .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+}
+
+// MARK: - Several notes
+
+/// Shown in place of the note when two or more are ticked: save them as text files or delete them.
+struct MacMultiSelectionView: View {
+    @Bindable var session: MacSession
+    let visible: [Note]
+    @State private var confirmDelete = false
+
+    private var count: Int { session.multi.count }
+
+    var body: some View {
+        VStack(spacing: 14) {
+            Image(systemName: "square.on.square").font(.system(size: 34)).foregroundStyle(MurmurTheme.Colors.textTertiary)
+            Text("\(count) notes selected").font(MurmurTheme.Mac.title).foregroundStyle(MurmurTheme.Colors.textPrimary)
+            Text("Command-click or Shift-click to change the selection.")
+                .font(MurmurTheme.Mac.small).foregroundStyle(MurmurTheme.Colors.textTertiary)
+            HStack(spacing: 10) {
+                action("Save as text files…", "square.and.arrow.down", destructive: false) {
+                    session.saveTextFiles(from: visible)
+                }
+                action("Delete…", "trash", destructive: true) { confirmDelete = true }
+                action("Clear selection", "xmark", destructive: false) { session.multi.end() }
+            }
+            .padding(.top, 6)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .confirmationDialog(session.multi.deleteQuestion, isPresented: $confirmDelete, titleVisibility: .visible) {
+            Button("Delete notes and audio", role: .destructive) { session.deletePicked(from: visible) }
+            Button("Keep", role: .cancel) {}
+        } message: {
+            Text("The recordings and their transcripts are removed from this Mac. This can’t be undone.")
+        }
+    }
+
+    private func action(_ title: String, _ symbol: String, destructive: Bool, run: @escaping () -> Void) -> some View {
+        Button(action: run) {
+            Label(title, systemImage: symbol)
+                .font(MurmurTheme.Mac.body)
+                .foregroundStyle(destructive ? MurmurTheme.Colors.record : MurmurTheme.Colors.textPrimary)
+                .padding(.horizontal, 12)
+                .frame(height: MurmurTheme.Mac.controlHeight)
+                .background(RoundedRectangle(cornerRadius: MurmurTheme.Mac.controlRadius).fill(MurmurTheme.Colors.surface))
+                .overlay(RoundedRectangle(cornerRadius: MurmurTheme.Mac.controlRadius).strokeBorder(MurmurTheme.Colors.border))
+        }
+        .buttonStyle(.plain)
     }
 }
 

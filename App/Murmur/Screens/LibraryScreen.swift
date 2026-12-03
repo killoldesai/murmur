@@ -42,6 +42,11 @@ struct LibraryScreen: View {
     @State private var renameTarget: Note?
     @State private var renameText = ""
     @State private var deleteTarget: Note?
+    @State private var selection = NoteSelection()
+    @State private var confirmBulkDelete = false
+    @State private var sharedNotes: SharedFiles?
+    @State private var bulkMessage: String?
+    @State private var showPaywall = false
 
     private var store: LibraryStore { LibraryStore(context: modelContext, files: deps.files) }
     private var visibleNotes: [Note] {
@@ -71,7 +76,9 @@ struct LibraryScreen: View {
                     list
                 }
             }
-            .safeAreaInset(edge: .bottom, spacing: 0) { bottomBar }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if selection.isActive { selectionBar } else { bottomBar }
+            }
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: Note.self) { note in
                 NoteScreen(note: note, deps: deps)
@@ -165,6 +172,25 @@ struct LibraryScreen: View {
         } message: {
             Text("The recording and its transcript are removed from this device. This can’t be undone.")
         }
+        .confirmationDialog(selection.deleteQuestion, isPresented: $confirmBulkDelete, titleVisibility: .visible) {
+            Button("Delete notes and audio", role: .destructive) { deleteSelected() }
+            Button("Keep", role: .cancel) {}
+        } message: {
+            Text("The recordings and their transcripts are removed from this device. This can’t be undone.")
+        }
+        .sheet(item: $sharedNotes) { shared in
+            ActivityView(items: shared.urls)
+                .presentationDetents([.medium, .large])
+        }
+        .sheet(isPresented: $showPaywall) {
+            PaywallScreen(controller: deps.entitlements) { showPaywall = false }
+        }
+        .alert("Nothing to share", isPresented: Binding(get: { bulkMessage != nil }, set: { if !$0 { bulkMessage = nil } })) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(bulkMessage ?? "")
+        }
+        .onChange(of: visibleNotes.map(\.id)) { _, ids in selection.prune(keeping: ids) }
     }
 
     // MARK: - Pieces
@@ -214,6 +240,7 @@ struct LibraryScreen: View {
                             Text(section.title).murmurSectionLabel()
                             Spacer()
                             if sectionIndex == 0 {
+                                selectButton
                                 Button { showFolders = true } label: {
                                     Label("All folders", systemImage: "folder")
                                         .font(.footnote.weight(.semibold))
@@ -280,6 +307,21 @@ struct LibraryScreen: View {
             snippet: NoteSummaryText.snippet(for: note) ?? NoteSummaryText.statusText(note.status),
             tint: MurmurTheme.Colors.folder(note.folder?.colorIndex ?? 0)
         )
+        if selection.isActive {
+            Button { selection.toggle(note.id) } label: {
+                card.overlay(alignment: .topTrailing) {
+                    SelectionMark(selected: selection.contains(note.id)).padding(12)
+                }
+            }
+            .buttonStyle(MurmurPressStyle())
+            .accessibilityAddTraits(selection.contains(note.id) ? .isSelected : [])
+        } else {
+            swipeRow(for: note, card: card)
+        }
+    }
+
+    @ViewBuilder
+    private func swipeRow(for note: Note, card: NoteCard) -> some View {
         SwipeToDelete(onDelete: { deleteTarget = note }) {
             Group {
                 if note.status == .ready {
@@ -303,6 +345,81 @@ struct LibraryScreen: View {
             }
             Button("Delete", systemImage: "trash", role: .destructive) { deleteTarget = note }
         }
+    }
+
+    private var selectButton: some View {
+        Button(selection.isActive ? "Done" : "Select") {
+            if selection.isActive { selection.end() } else { selection.begin() }
+        }
+        .font(.footnote.weight(.semibold))
+        .foregroundStyle(MurmurTheme.Colors.accent)
+        .frame(minWidth: MurmurTheme.Metrics.minTapTarget, minHeight: MurmurTheme.Metrics.minTapTarget)
+        .buttonStyle(MurmurPressStyle())
+        .disabled(visibleNotes.isEmpty)
+    }
+
+    /// Replaces the record button while notes are being picked.
+    private var selectionBar: some View {
+        let ids = visibleNotes.map(\.id)
+        return HStack(spacing: 4) {
+            Button(selection.isAll(of: ids) ? "Clear" : "Select all") { selection.toggleAll(ids) }
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(MurmurTheme.Colors.accent)
+                .frame(minHeight: MurmurTheme.Metrics.minTapTarget)
+            Spacer(minLength: 8)
+            Text(selection.title)
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(MurmurTheme.Colors.textPrimary)
+                .lineLimit(1)
+            Spacer(minLength: 8)
+            Button { shareSelected() } label: {
+                Image(systemName: "square.and.arrow.up")
+                    .frame(width: MurmurTheme.Metrics.minTapTarget, height: MurmurTheme.Metrics.minTapTarget)
+            }
+            .accessibilityLabel("Share selected notes")
+            Button { confirmBulkDelete = true } label: {
+                Image(systemName: "trash")
+                    .frame(width: MurmurTheme.Metrics.minTapTarget, height: MurmurTheme.Metrics.minTapTarget)
+            }
+            .accessibilityLabel("Delete selected notes")
+        }
+        .font(.body.weight(.semibold))
+        .foregroundStyle(MurmurTheme.Colors.textPrimary)
+        .padding(.horizontal, MurmurTheme.Metrics.screenPadding)
+        .padding(.vertical, 6)
+        .background(MurmurTheme.Colors.background)
+        .overlay(alignment: .top) {
+            Rectangle().fill(MurmurTheme.Colors.border).frame(height: MurmurTheme.Metrics.borderWidth)
+        }
+        .buttonStyle(MurmurPressStyle())
+    }
+
+    /// One text file per ticked note, in the share sheet. Free users go to the paywall when a
+    /// note has locked text, the same as the Export button on a single note.
+    private func shareSelected() {
+        let picked = selection.picked(from: visibleNotes, id: \.id)
+        guard !picked.isEmpty else { return }
+        if FreeTier.anyLocked(picked, isPro: deps.entitlements.isPro) {
+            showPaywall = true
+            return
+        }
+        do {
+            let urls = try ExportService(files: deps.files).prepareTextFiles(notes: picked)
+            if urls.isEmpty {
+                bulkMessage = "Only notes with a finished transcript can be shared."
+            } else {
+                sharedNotes = SharedFiles(urls: urls)
+            }
+        } catch {
+            bulkMessage = error.localizedDescription
+        }
+    }
+
+    private func deleteSelected() {
+        let picked = selection.picked(from: notes, id: \.id)
+        if let selectedNoteID, picked.contains(where: { $0.id == selectedNoteID }) { self.selectedNoteID = nil }
+        store.delete(picked)
+        selection.end()
     }
 
     private var emptyState: some View {
@@ -489,6 +606,23 @@ struct LibraryScreen: View {
     }
 }
 
+/// The round tick at the corner of a note while several are being picked.
+private struct SelectionMark: View {
+    let selected: Bool
+
+    var body: some View {
+        ZStack {
+            Circle().fill(selected ? MurmurTheme.Colors.accent : MurmurTheme.Colors.background)
+            Circle().strokeBorder(selected ? MurmurTheme.Colors.accent : MurmurTheme.Colors.textTertiary, lineWidth: 1.5)
+            if selected {
+                Image(systemName: "checkmark").font(.caption.weight(.heavy)).foregroundStyle(MurmurTheme.Colors.onAccent)
+            }
+        }
+        .frame(width: 24, height: 24)
+        .accessibilityHidden(true)
+    }
+}
+
 /// Idle bars on the empty screen; the middle one is accent. They sway unless Reduce Motion is on.
 private struct IdleBars: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -659,6 +793,7 @@ extension LibraryScreen {
                     .accessibilityAddTraits(.isHeader)
                 Spacer()
                 Text("\(visibleNotes.count)").font(.footnote).foregroundStyle(MurmurTheme.Colors.textSecondary)
+                selectButton
             }
             Button { showSearch = true } label: {
                 Label("Search transcripts", systemImage: "magnifyingglass")
@@ -689,6 +824,7 @@ extension LibraryScreen {
                 }
                 .padding(.bottom, 16)
             }
+            if selection.isActive { selectionBar.padding(.horizontal, -16) }
             Spacer(minLength: 0)
         }
         .padding(.horizontal, 16)
@@ -699,7 +835,13 @@ extension LibraryScreen {
     private func padRow(for note: Note) -> some View {
         let selected = note.id == selectedNoteID
         Button {
-            if note.status == .ready { selectedNoteID = note.id } else { openPending(note) }
+            if selection.isActive {
+                selection.toggle(note.id)
+            } else if note.status == .ready {
+                selectedNoteID = note.id
+            } else {
+                openPending(note)
+            }
         } label: {
             NoteCard(
                 title: note.title,
@@ -710,11 +852,14 @@ extension LibraryScreen {
             .overlay(
                 RoundedRectangle(cornerRadius: MurmurTheme.Metrics.cardRadius, style: .continuous)
                     .strokeBorder(MurmurTheme.Colors.accent, lineWidth: MurmurTheme.Metrics.selectedBorderWidth)
-                    .opacity(selected ? 1 : 0)
+                    .opacity(selected && !selection.isActive ? 1 : 0)
             )
+            .overlay(alignment: .topTrailing) {
+                if selection.isActive { SelectionMark(selected: selection.contains(note.id)).padding(12) }
+            }
         }
         .buttonStyle(MurmurPressStyle())
-        .accessibilityAddTraits(selected ? .isSelected : [])
+        .accessibilityAddTraits(selected || selection.contains(note.id) ? .isSelected : [])
         .contextMenu {
             Button("Rename", systemImage: "pencil") {
                 renameText = note.title

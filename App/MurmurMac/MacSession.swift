@@ -19,8 +19,12 @@ final class MacSession {
     let store: LibraryStore
     let requestMicrophone: () async -> Void
 
-    var sidebar: SidebarItem = .all
+    var sidebar: SidebarItem = .all {
+        didSet { if sidebar != oldValue { multi.end() } }
+    }
     var selectedNoteID: UUID?
+    /// Notes ticked with Command-click or Shift-click. Two or more replace the note view.
+    var multi = NoteSelection()
     var searchText = ""
     var searchFocusTick = 0
     /// True while the search field is being typed in, so Space is not taken as Play.
@@ -65,7 +69,86 @@ final class MacSession {
     }
 
     func select(_ note: Note) {
+        multi.end()
         selectedNoteID = note.id
+    }
+
+    // MARK: Several notes (Command-click and Shift-click)
+
+    /// Command-click: adds or removes one note. The note that is open counts as the first.
+    func toggleMulti(_ note: Note) {
+        if !multi.isActive {
+            multi.begin()
+            if let id = selectedNoteID { multi.toggle(id) }
+        }
+        multi.toggle(note.id)
+        if multi.isEmpty { multi.end() }
+    }
+
+    /// Shift-click: everything between the open note and this one.
+    func extendSelection(to note: Note, in visible: [Note]) {
+        guard let anchor = selectedNoteID else {
+            select(note)
+            return
+        }
+        multi.selectRange(from: anchor, to: note.id, in: visible.map(\.id))
+    }
+
+    func pickedNotes(from visible: [Note]) -> [Note] {
+        multi.picked(from: visible, id: \.id)
+    }
+
+    func deletePicked(from visible: [Note]) {
+        let picked = pickedNotes(from: visible)
+        if let id = selectedNoteID, picked.contains(where: { $0.id == id }) { selectedNoteID = nil }
+        store.delete(picked)
+        multi.end()
+    }
+
+    /// Writes one text file per ticked note into a folder the person picks.
+    func saveTextFiles(from visible: [Note]) {
+        let picked = pickedNotes(from: visible)
+        guard !picked.isEmpty else { return }
+        if FreeTier.anyLocked(picked, isPro: deps.entitlements.isPro) {
+            showPaywall = true
+            return
+        }
+        let panel = NSOpenPanel()
+        panel.canChooseFiles = false
+        panel.canChooseDirectories = true
+        panel.canCreateDirectories = true
+        panel.prompt = "Save Here"
+        panel.message = "Choose where to save \(picked.count) text files."
+        guard panel.runModal() == .OK, let folder = panel.url else { return }
+        do {
+            let sources = try ExportService(files: deps.files).prepareTextFiles(notes: picked)
+            var saved: [URL] = []
+            for source in sources {
+                let target = Self.freeName(for: source.lastPathComponent, in: folder)
+                try FileManager.default.copyItem(at: source, to: target)
+                saved.append(target)
+            }
+            if saved.isEmpty {
+                message = "Only notes with a finished transcript can be saved."
+            } else {
+                NSWorkspace.shared.activateFileViewerSelecting(saved)
+            }
+        } catch {
+            message = error.localizedDescription
+        }
+    }
+
+    /// "Standup.txt", then "Standup 2.txt" and so on, so nothing in the folder is overwritten.
+    private static func freeName(for name: String, in folder: URL) -> URL {
+        let base = (name as NSString).deletingPathExtension
+        let ext = (name as NSString).pathExtension
+        var candidate = folder.appendingPathComponent(name)
+        var number = 2
+        while FileManager.default.fileExists(atPath: candidate.path) {
+            candidate = folder.appendingPathComponent("\(base) \(number).\(ext)")
+            number += 1
+        }
+        return candidate
     }
 
     func focusSearch() {

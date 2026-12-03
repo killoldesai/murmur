@@ -52,6 +52,14 @@ public struct ExportService {
         try write(Exporter.text(for: note, options: options), name: Exporter.fileName(for: note.title), ext: "txt")
     }
 
+    /// One `.txt` file per note, each named after its note, for sharing several notes at once.
+    /// Notes that are not ready or have no text are left out.
+    public func prepareTextFiles(notes: [Note], options: ExportOptions = ExportOptions()) throws -> [URL] {
+        try notes
+            .filter { $0.status == .ready && !$0.segments.isEmpty }
+            .map { try prepareTextFile(note: $0, options: options) }
+    }
+
     /// A `.md` file named after the note. Used by the Mac export sheet.
     public func prepareMarkdown(note: Note, options: ExportOptions) throws -> URL {
         try write(Exporter.markdown(for: note, options: options), name: Exporter.fileName(for: note.title), ext: "md")

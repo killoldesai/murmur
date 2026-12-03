@@ -130,6 +130,11 @@ public enum FreeTier {
         segments.count - visible(segments, isPro: isPro).count
     }
 
+    /// True when sharing these notes would hand out text a free user cannot read in the app.
+    public static func anyLocked(_ notes: [Note], isPro: Bool) -> Bool {
+        !isPro && notes.contains { lockedCount($0.segments, isPro: false) > 0 }
+    }
+
     public static func lockedText(duration: TimeInterval) -> String {
         let minutes = max(1, Int(((duration - freeSeconds) / 60).rounded()))
         return "About \(minutes) more minute\(minutes == 1 ? "" : "s") of this note \(minutes == 1 ? "is" : "are") locked."

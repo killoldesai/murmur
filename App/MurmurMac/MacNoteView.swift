@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import StoreKit
 import MurmurCore
 import MurmurUI
 
@@ -11,6 +12,8 @@ struct MacNoteView: View {
     @State private var summaryController: SummaryController
     @State private var title: String
     @FocusState private var titleFocused: Bool
+    @State private var retranscribeChoice: TranscriptionLanguage?
+    @Environment(\.requestReview) private var requestReview
 
     init(note: Note, session: MacSession) {
         self.note = note
@@ -23,6 +26,21 @@ struct MacNoteView: View {
     private var isPro: Bool { session.deps.entitlements.isPro }
     private var lockedCount: Int { FreeTier.lockedCount(note.segments, isPro: isPro) }
     private var highlighting: Bool { playback.isPlaying || playback.currentTime > 0 }
+
+    /// Only when the recording is still on this Mac and the note is not being worked on.
+    private var canTranscribeAgain: Bool {
+        (note.status == .ready || note.status == .failed)
+            && AudioAvailability.of(note, files: session.deps.files, syncActive: session.deps.settings.isSyncActive) == .here
+    }
+
+    /// After the second finished transcript the person sees, and then only every few months.
+    private func askForRatingIfItIsAGoodMoment() {
+        guard ReviewPrompt.transcriptOpened() else { return }
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 1_500_000_000)
+            requestReview()
+        }
+    }
 
     var body: some View {
         HStack(spacing: 0) {
@@ -49,6 +67,26 @@ struct MacNoteView: View {
             playback.start()
         }
         .onDisappear { playback.stop() }
+        // A transcript that finishes while the person is looking at it counts toward the rating prompt.
+        .onChange(of: note.status) { old, new in
+            guard new == .ready, old == .queued || old == .transcribing else { return }
+            askForRatingIfItIsAGoodMoment()
+        }
+        .confirmationDialog(
+            "Transcribe again in \(retranscribeChoice?.name ?? "this language")?",
+            isPresented: Binding(get: { retranscribeChoice != nil }, set: { if !$0 { retranscribeChoice = nil } }),
+            titleVisibility: .visible
+        ) {
+            Button("Transcribe again") {
+                guard let choice = retranscribeChoice else { return }
+                playback.stop()
+                session.deps.queue.retranscribe(note, language: choice.code)
+                retranscribeChoice = nil
+            }
+            Button("Cancel", role: .cancel) { retranscribeChoice = nil }
+        } message: {
+            Text("The text is replaced, including any edits you made and speaker names. The recording stays.")
+        }
         .background(
             Button("") { playback.toggle() }
                 .keyboardShortcut(.space, modifiers: [])
@@ -90,6 +128,25 @@ struct MacNoteView: View {
             }
             Spacer()
             toolbarButton("Export", "square.and.arrow.up") { session.requestExport(note) }
+            if canTranscribeAgain {
+                Menu {
+                    ForEach(TranscriptionLanguage.all) { language in
+                        Button(language.name) { retranscribeChoice = language }
+                    }
+                } label: {
+                    Image(systemName: "arrow.triangle.2.circlepath")
+                        .foregroundStyle(MurmurTheme.Colors.textPrimary)
+                        .frame(width: MurmurTheme.Mac.controlHeight, height: MurmurTheme.Mac.controlHeight)
+                        .background(RoundedRectangle(cornerRadius: MurmurTheme.Mac.controlRadius).fill(MurmurTheme.Colors.surface))
+                        .overlay(RoundedRectangle(cornerRadius: MurmurTheme.Mac.controlRadius).strokeBorder(MurmurTheme.Colors.border))
+                }
+                .menuStyle(.button)
+                .buttonStyle(.plain)
+                .menuIndicator(.hidden)
+                .fixedSize()
+                .help("Transcribe again in another language")
+                .accessibilityLabel("Transcribe again")
+            }
             toolbarButton("Inspector", "sidebar.right") { session.showInspector.toggle() }
         }
         .padding(.horizontal, MurmurTheme.Mac.padding)

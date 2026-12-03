@@ -241,6 +241,7 @@ struct EditTranscriptScreen: View {
     private var toolbar: some View {
         HStack(spacing: 4) {
             tool("arrow.uturn.backward", "Undo", enabled: editor.canUndo) { editor.undo() }
+            tool("arrow.uturn.forward", "Redo", enabled: editor.canRedo) { editor.redo() }
             tool(playback.isPlaying ? "pause.fill" : "play.fill", playback.isPlaying ? "Pause" : "Play", enabled: selectedSegment != nil) {
                 if let segment = selectedSegment {
                     if playback.isPlaying { playback.toggle() } else { playback.play(segment: segment) }

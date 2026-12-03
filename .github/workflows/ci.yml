@@ -19,7 +19,8 @@ permissions:
 jobs:
   build-and-test:
     runs-on: macos-latest
-    timeout-minutes: 60
+    # The iPhone and iPad screenshots alone take about 25 minutes, the Mac and watch builds 10 each.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -165,8 +166,11 @@ jobs:
           BIN="$APP/Contents/MacOS/Murmur"
           LOG=build/mac-run.log
           { echo "Mac app: $APP"; ls -la "$APP/Contents/MacOS"; codesign -dv "$APP" 2>&1 | head -5; launchctl managername; whoami; } > $LOG 2>&1
+          FAILS=0
           macshot() {  # macshot <name> <launch arguments...>
             NAME="$1"; shift
+            # Two hung launches in a row mean the rest will hang too: stop instead of waiting 20 s each.
+            if [ "$FAILS" -ge 2 ]; then echo "$NAME: skipped after two failures in a row" >> $LOG; return; fi
             rm -f "build/mac-$NAME.png"
             "$BIN" "$@" -snapshot "$PWD/build/mac-$NAME.png" > "build/mac-$NAME.log" 2>&1 &
             PID=$!
@@ -176,17 +180,23 @@ jobs:
               if [ "$i" = 12 ]; then sample $PID 2 -file "build/mac-sample-$NAME.txt" >> $LOG 2>&1 || true; fi
             done
             if kill -0 $PID 2>/dev/null; then echo "$NAME: still running after 20 s" >> $LOG; kill -9 $PID 2>/dev/null || true; else wait $PID; echo "$NAME: exit $?" >> $LOG; fi
+            if [ -f "build/mac-$NAME.png" ]; then FAILS=0; else FAILS=$((FAILS + 1)); fi
             ls -la "build/mac-$NAME.png" >> $LOG 2>&1 || echo "no snapshot for $NAME" >> $LOG
           }
           macshot main -screen main
           # The normal app (no demo arguments): does it start and keep its main thread free?
-          "$BIN" > build/mac-live.log 2>&1 &
-          LIVE=$!
-          sleep 10
-          sample $LIVE 2 -file build/mac-live-sample.txt >> $LOG 2>&1 || true
-          kill -9 $LIVE 2>/dev/null || true
+          # It runs after the screenshots: every demo launch that came after it hung in the last
+          # run (no output at all), probably because the killed full app (menu bar item, global
+          # hot key) leaves the window server in a state the next launches wait on.
+          live_check() {
+            "$BIN" > build/mac-live.log 2>&1 &
+            LIVE=$!
+            sleep 10
+            sample $LIVE 2 -file build/mac-live-sample.txt >> $LOG 2>&1 || true
+            kill -9 $LIVE 2>/dev/null || true
+          }
           # If the first screen failed, the rest would too: skip them to save CI minutes.
-          if [ ! -f build/mac-main.png ]; then echo "main failed; skipping the other Mac screens" >> $LOG; exit 0; fi
+          if [ ! -f build/mac-main.png ]; then echo "main failed; skipping the other Mac screens" >> $LOG; live_check; exit 0; fi
           macshot note-locked -screen noteLocked
           macshot queue -screen queue
           macshot drop -screen drop
@@ -202,6 +212,7 @@ jobs:
           macshot onboarding-mic -screen onboardingMic
           macshot onboarding-shortcut -screen onboardingShortcut
           macshot onboarding-model -screen onboardingModel
+          live_check
 
       - name: Build watchOS app
         run: |

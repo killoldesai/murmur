@@ -58,6 +58,15 @@ public final class LibraryStore {
         save()
     }
 
+    /// Deletes several notes and their audio with one save.
+    public func delete(_ notes: [Note]) {
+        for note in notes {
+            if let name = note.audioFileName { files.delete(name) }
+            context.delete(note)
+        }
+        save()
+    }
+
     /// With iCloud sync, deleting a note on one device leaves its audio file behind on the device
     /// that recorded it. This removes audio files that no note uses, once they are older than
     /// `age` (so a file that is still being imported or recorded is never touched).

@@ -5,6 +5,8 @@ public struct TranscriptEditor: Equatable {
     public private(set) var segments: [TranscriptSegment]
     private let original: [TranscriptSegment]
     private var history: [[TranscriptSegment]] = []
+    /// States undone and not yet redone.
+    private var future: [[TranscriptSegment]] = []
     /// Consecutive text edits to the same segment share one undo step.
     private var coalescingID: UUID?
 
@@ -14,6 +16,7 @@ public struct TranscriptEditor: Equatable {
     }
 
     public var canUndo: Bool { !history.isEmpty }
+    public var canRedo: Bool { !future.isEmpty }
     public var hasChanges: Bool { segments != original }
 
     public func index(of id: UUID) -> Int? { segments.firstIndex { $0.id == id } }
@@ -76,12 +79,22 @@ public struct TranscriptEditor: Equatable {
 
     public mutating func undo() {
         guard let previous = history.popLast() else { return }
+        future.append(segments)
         segments = previous
+        coalescingID = nil
+    }
+
+    /// Puts back the change the last undo took away. Any new edit clears what can be redone.
+    public mutating func redo() {
+        guard let next = future.popLast() else { return }
+        history.append(segments)
+        segments = next
         coalescingID = nil
     }
 
     private mutating func pushHistory() {
         history.append(segments)
+        future.removeAll()
         coalescingID = nil
     }
 }

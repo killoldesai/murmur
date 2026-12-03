@@ -65,13 +65,26 @@ public struct HuggingFaceSnapshotDownloader: SummaryModelDownloader {
             }
             guard let url = URL(string: "https://huggingface.co/\(model.id)/resolve/main/\(file.path)") else { continue }
             let base = finished
-            let delegate = ProgressDelegate { written in
-                onProgress(min(1, (Double(base) + Double(written)) / total))
+            // Bytes already received stay in a ".part" file, so a download cut off by a call, a
+            // lost connection or a quit continues from there instead of starting the file again.
+            let part = destination.appendingPathExtension("part")
+            try FileManager.default.createDirectory(
+                at: destination.deletingLastPathComponent(), withIntermediateDirectories: true
+            )
+            var have = Self.fileSize(at: part) ?? 0
+            if have > file.size {
+                try? FileManager.default.removeItem(at: part)
+                have = 0
             }
-            let (temporary, response) = try await session.download(from: url, delegate: delegate)
-            try Self.check(response)
+            if have < file.size {
+                try await PartDownload.run(
+                    url: url, part: part, offset: have, configuration: session.configuration
+                ) { written in
+                    onProgress(min(1, (Double(base) + Double(written)) / total))
+                }
+            }
             try? FileManager.default.removeItem(at: destination)
-            try FileManager.default.moveItem(at: temporary, to: destination)
+            try FileManager.default.moveItem(at: part, to: destination)
             guard Self.fileSize(at: destination) == file.size else {
                 try? FileManager.default.removeItem(at: destination)
                 throw SummaryModelDownloadError.incompleteFile(file.path)
@@ -93,24 +106,125 @@ public struct HuggingFaceSnapshotDownloader: SummaryModelDownloader {
     }
 }
 
-/// Reports the bytes received so far for one file.
-private final class ProgressDelegate: NSObject, URLSessionDownloadDelegate, @unchecked Sendable {
+/// Fetches one file into a ".part" file and continues from `offset` with a Range request. When
+/// the server ignores the range and sends the whole file, the part file starts over.
+/// Cancelling keeps what arrived, so the next attempt resumes.
+private final class PartDownload: NSObject, URLSessionDataDelegate, @unchecked Sendable {
+    private let part: URL
+    private let offset: Int64
     private let onWritten: @Sendable (Int64) -> Void
+    private var handle: FileHandle?
+    private var written: Int64
+    private var failure: Error?
+    private var continuation: CheckedContinuation<Void, Error>?
+    private var task: URLSessionDataTask?
+    private var cancelled = false
+    private let lock = NSLock()
 
-    init(_ onWritten: @escaping @Sendable (Int64) -> Void) {
+    private init(part: URL, offset: Int64, onWritten: @escaping @Sendable (Int64) -> Void) {
+        self.part = part
+        self.offset = offset
+        self.written = offset
         self.onWritten = onWritten
+    }
+
+    static func run(
+        url: URL,
+        part: URL,
+        offset: Int64,
+        configuration: URLSessionConfiguration,
+        onWritten: @escaping @Sendable (Int64) -> Void
+    ) async throws {
+        let download = PartDownload(part: part, offset: offset, onWritten: onWritten)
+        let session = URLSession(configuration: configuration, delegate: download, delegateQueue: nil)
+        defer { session.finishTasksAndInvalidate() }
+        var request = URLRequest(url: url)
+        if offset > 0 { request.setValue("bytes=\(offset)-", forHTTPHeaderField: "Range") }
+        try await download.start(request, in: session)
+    }
+
+    private func start(_ request: URLRequest, in session: URLSession) async throws {
+        try await withTaskCancellationHandler {
+            try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
+                lock.lock()
+                self.continuation = continuation
+                if cancelled {
+                    lock.unlock()
+                    continuation.resume(throwing: CancellationError())
+                    return
+                }
+                let task = session.dataTask(with: request)
+                self.task = task
+                lock.unlock()
+                task.resume()
+            }
+        } onCancel: {
+            lock.lock()
+            cancelled = true
+            let task = self.task
+            lock.unlock()
+            task?.cancel()
+        }
     }
 
     func urlSession(
         _ session: URLSession,
-        downloadTask: URLSessionDownloadTask,
-        didWriteData bytesWritten: Int64,
-        totalBytesWritten: Int64,
-        totalBytesExpectedToWrite: Int64
+        dataTask: URLSessionDataTask,
+        didReceive response: URLResponse,
+        completionHandler: @escaping (URLSession.ResponseDisposition) -> Void
     ) {
-        onWritten(totalBytesWritten)
+        guard let http = response as? HTTPURLResponse else {
+            failure = SummaryModelDownloadError.badResponse(0)
+            completionHandler(.cancel)
+            return
+        }
+        switch http.statusCode {
+        case 206: written = offset
+        case 200: written = 0
+        default:
+            failure = SummaryModelDownloadError.badResponse(http.statusCode)
+            completionHandler(.cancel)
+            return
+        }
+        do {
+            if !FileManager.default.fileExists(atPath: part.path) {
+                FileManager.default.createFile(atPath: part.path, contents: nil)
+            }
+            let handle = try FileHandle(forWritingTo: part)
+            try handle.truncate(atOffset: UInt64(written))
+            try handle.seekToEnd()
+            self.handle = handle
+            completionHandler(.allow)
+        } catch {
+            failure = error
+            completionHandler(.cancel)
+        }
     }
 
-    // The async `download` API returns the file itself; this callback is required by the protocol.
-    func urlSession(_ session: URLSession, downloadTask: URLSessionDownloadTask, didFinishDownloadingTo location: URL) {}
+    func urlSession(_ session: URLSession, dataTask: URLSessionDataTask, didReceive data: Data) {
+        do {
+            try handle?.write(contentsOf: data)
+            written += Int64(data.count)
+            onWritten(written)
+        } catch {
+            failure = error
+            dataTask.cancel()
+        }
+    }
+
+    func urlSession(_ session: URLSession, task: URLSessionTask, didCompleteWithError error: Error?) {
+        try? handle?.close()
+        handle = nil
+        lock.lock()
+        let continuation = self.continuation
+        self.continuation = nil
+        lock.unlock()
+        if let failure {
+            continuation?.resume(throwing: failure)
+        } else if let error {
+            continuation?.resume(throwing: error)
+        } else {
+            continuation?.resume()
+        }
+    }
 }

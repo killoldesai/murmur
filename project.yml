@@ -65,6 +65,9 @@ targets:
           - audio
           # CloudKit tells the app when notes change on another device.
           - remote-notification
+        # iOS 26 "continued processing": a long transcription keeps going after the app is left.
+        BGTaskSchedulerPermittedIdentifiers:
+          - com.appyzone.murmur.transcribe
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
         UISupportedInterfaceOrientations~ipad:

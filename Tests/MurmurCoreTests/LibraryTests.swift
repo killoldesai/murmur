@@ -26,6 +26,35 @@ final class TranscriptEditorTests: XCTestCase {
         XCTAssertFalse(editor.canUndo)
     }
 
+    func testRedoPutsBackWhatUndoTookAway() {
+        var (editor, ids) = make()
+        XCTAssertFalse(editor.canRedo)
+        editor.setText("Hi there.", for: ids[0])
+        editor.delete(ids[1])
+        editor.undo()
+        editor.undo()
+        XCTAssertTrue(editor.canRedo)
+        editor.redo()
+        XCTAssertEqual(editor.segments[0].text, "Hi there.")
+        XCTAssertEqual(editor.segments.count, 3)
+        editor.redo()
+        XCTAssertEqual(editor.segments.count, 2)
+        XCTAssertFalse(editor.canRedo)
+        XCTAssertTrue(editor.canUndo)
+    }
+
+    func testANewEditClearsRedo() {
+        var (editor, ids) = make()
+        editor.setText("Hi there.", for: ids[0])
+        editor.undo()
+        XCTAssertTrue(editor.canRedo)
+        editor.setSpeaker(1, for: ids[2])
+        XCTAssertFalse(editor.canRedo)
+        editor.redo()
+        XCTAssertEqual(editor.segments[0].text, "Hello there friend.")
+        XCTAssertEqual(editor.segments[2].speakerIndex, 1)
+    }
+
     func testTypingInOneSegmentIsOneUndoStep() {
         var (editor, ids) = make()
         editor.setText("H", for: ids[0])

@@ -17,3 +17,9 @@ struct SharedFile: Identifiable {
     let url: URL
     var id: URL { url }
 }
+
+/// Several files for one share sheet.
+struct SharedFiles: Identifiable {
+    let urls: [URL]
+    let id = UUID()
+}
