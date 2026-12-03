@@ -9,10 +9,10 @@ same bundle ID for iOS and Mac).
 
 | Field | Text | Limit |
 |---|---|---|
-| App name | `Murmur: Private Transcription` | 30 |
-| Subtitle | `Speech to Text, Fully Offline` | 30 |
+| App name | `Murmur: Voice to Text` | 30 |
+| Subtitle | `Private Offline Transcription` | 30 |
 | Promotional text | `Transcribe meetings, lectures and voice notes on your device with Whisper. No account, no uploads, works offline. Try Pro free for 3 days.` | 170 |
-| Keywords | `voice,transcribe,whisper,dictation,audio,notes,meeting,lecture,interview,recorder,subtitles,ai,srt` | 100 |
+| Keywords | `speech,audio,transcribe,whisper,dictate,recorder,memo,meeting,interview,notes,caption,podcast,ai,mp3` | 100 |
 | Category | Productivity (primary), Business (secondary) | |
 | Copyright | `2026 <your name or company>` | |
 | Support URL | https://murmur.netofficials.com | |
@@ -22,12 +22,24 @@ same bundle ID for iOS and Mac).
 
 Do not repeat the app name or category words in the keywords field (Apple already indexes them).
 
+ASO notes (December 2026): Apple indexes the name, subtitle and keyword field, and combines words
+across the three, so "voice to text" comes from the name, "speech to text" from `speech` plus the
+name's "text", and "audio to text" from `audio` plus the same. Each word appears once across the
+three fields (singular forms only, no spaces after commas). The old name carried "Private" and
+"Transcription", which are now in the subtitle. Reasons for the picks: "voice to text", "speech to
+text", "transcribe" and "audio to text" are the high-volume searches in this niche, while "offline"
+and "private" are the differentiators people read on the result card. Screenshot captions are
+written as search phrases too. The description is not indexed on iOS, but it sells the install,
+so the first three lines carry the promise (private, offline, 50+ languages). Changing the name or
+subtitle needs a new app version; the keyword field changes with a version too. Re-check rankings
+two to three weeks after each change before touching them again.
+
 ## Description
 
 ```
 Speech to text without sending it anywhere.
 
-Murmur transcribes meetings, lectures, interviews and voice notes. Record, or import audio and video you already have, and get an accurate transcript from Whisper running on your own device. There are no servers and no accounts. Your audio and text are never uploaded to us, and Murmur even works in airplane mode after the one-time speech model download.
+Murmur turns voice into text. It transcribes meetings, lectures, interviews and voice notes in more than 50 languages. Record, or import audio and video you already have, and get an accurate transcript from Whisper running on your own device. There are no servers and no accounts. Your audio and text are never uploaded to us, and Murmur even works in airplane mode after the one-time speech model download.
 
 RECORD OR IMPORT
 • Record with one tap, with bookmarks to mark the moments that matter
