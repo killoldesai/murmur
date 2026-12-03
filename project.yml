@@ -44,6 +44,8 @@ targets:
       path: App/Murmur/Info.plist
       properties:
         CFBundleDisplayName: Murmur
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         ITSAppUsesNonExemptEncryption: false
         UILaunchScreen: {}
         UIUserInterfaceStyle: Dark
@@ -117,6 +119,8 @@ targets:
       path: App/MurmurMac/Info.plist
       properties:
         CFBundleDisplayName: Murmur
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         ITSAppUsesNonExemptEncryption: false
         LSMinimumSystemVersion: "15.0"
         LSApplicationCategoryType: public.app-category.productivity
@@ -171,6 +175,8 @@ targets:
       path: App/MurmurWatch/Info.plist
       properties:
         CFBundleDisplayName: Murmur
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         WKApplication: true
         WKCompanionAppBundleIdentifier: com.appyzone.murmur
         NSMicrophoneUsageDescription: Murmur records your voice on your watch and sends it to your iPhone to turn into text.
@@ -203,6 +209,8 @@ targets:
       path: App/MurmurWatchWidget/Info.plist
       properties:
         CFBundleDisplayName: Murmur
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
     settings:
