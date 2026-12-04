@@ -1,0 +1,4 @@
+snapshot: waiting 4.0s, windows now: 1
+snapshot: woke up
+window Murmur visible=true frame=(0.0, 245.0, 600.0, 492.0) content=true
+snapshot: wrote /Users/runner/work/murmur/murmur/build/mac-account.png (48516 bytes)

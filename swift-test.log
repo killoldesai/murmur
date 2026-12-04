@@ -1,0 +1,600 @@
+Test Case '-[MurmurCoreTests.NoteSelectionTests testToggleAndTitle]' started.
+Test Case '-[MurmurCoreTests.NoteSelectionTests testToggleAndTitle]' passed (0.000 seconds).
+Test Suite 'NoteSelectionTests' passed at 2026-12-04 10:22:44.859.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'NoteSummaryTests' started at 2026-12-04 10:22:44.859.
+Test Case '-[MurmurCoreTests.NoteSummaryTests testEmptyIsNil]' started.
+Test Case '-[MurmurCoreTests.NoteSummaryTests testEmptyIsNil]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.NoteSummaryTests testExportUsesPlainText]' started.
+Test Case '-[MurmurCoreTests.NoteSummaryTests testExportUsesPlainText]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.NoteSummaryTests testPlainTextShowsChecklist]' started.
+Test Case '-[MurmurCoreTests.NoteSummaryTests testPlainTextShowsChecklist]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.NoteSummaryTests testPlainTextSummaryStillLoads]' started.
+Test Case '-[MurmurCoreTests.NoteSummaryTests testPlainTextSummaryStillLoads]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.NoteSummaryTests testRoundTrip]' started.
+Test Case '-[MurmurCoreTests.NoteSummaryTests testRoundTrip]' passed (0.000 seconds).
+Test Suite 'NoteSummaryTests' passed at 2026-12-04 10:22:44.861.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'OnDeviceSummaryServiceFallbackTests' started at 2026-12-04 10:22:44.861.
+Test Case '-[MurmurCoreTests.OnDeviceSummaryServiceFallbackTests testOffersTheDownloadThenWorksOnceDownloaded]' started.
+Test Case '-[MurmurCoreTests.OnDeviceSummaryServiceFallbackTests testOffersTheDownloadThenWorksOnceDownloaded]' passed (0.014 seconds).
+Test Case '-[MurmurCoreTests.OnDeviceSummaryServiceFallbackTests testOldSummariesStillSayAppleIntelligence]' started.
+Test Case '-[MurmurCoreTests.OnDeviceSummaryServiceFallbackTests testOldSummariesStillSayAppleIntelligence]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.OnDeviceSummaryServiceFallbackTests testWithoutAFallbackItStaysUnavailable]' started.
+Test Case '-[MurmurCoreTests.OnDeviceSummaryServiceFallbackTests testWithoutAFallbackItStaysUnavailable]' passed (0.001 seconds).
+Test Suite 'OnDeviceSummaryServiceFallbackTests' passed at 2026-12-04 10:22:44.876.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.015 (0.015) seconds
+Test Suite 'OnboardingControllerTests' started at 2026-12-04 10:22:44.876.
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testLanguageStartsAsTheDeviceLanguage]' started.
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testLanguageStartsAsTheDeviceLanguage]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testPageCanBeWordedForIPad]' started.
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testPageCanBeWordedForIPad]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testPagesHaveCopy]' started.
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testPagesHaveCopy]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testSelectJumpsToPageAndIgnoresOutOfRange]' started.
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testSelectJumpsToPageAndIgnoresOutOfRange]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testSkipStillShowsLanguageThenMicrophone]' started.
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testSkipStillShowsLanguageThenMicrophone]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testStartIndexIsClamped]' started.
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testStartIndexIsClamped]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testWalksThroughPagesThenMicrophone]' started.
+Test Case '-[MurmurCoreTests.OnboardingControllerTests testWalksThroughPagesThenMicrophone]' passed (0.000 seconds).
+Test Suite 'OnboardingControllerTests' passed at 2026-12-04 10:22:44.878.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'PendingActionTests' started at 2026-12-04 10:22:44.878.
+Test Case '-[MurmurCoreTests.PendingActionTests testNothingWaitingReturnsNil]' started.
+Test Case '-[MurmurCoreTests.PendingActionTests testNothingWaitingReturnsNil]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.PendingActionTests testPostedActionIsTakenOnce]' started.
+Test Case '-[MurmurCoreTests.PendingActionTests testPostedActionIsTakenOnce]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.PendingActionTests testStaleActionIsIgnoredAndCleared]' started.
+Test Case '-[MurmurCoreTests.PendingActionTests testStaleActionIsIgnoredAndCleared]' passed (0.003 seconds).
+Test Suite 'PendingActionTests' passed at 2026-12-04 10:22:44.886.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+Test Suite 'PlanTests' started at 2026-12-04 10:22:44.886.
+Test Case '-[MurmurCoreTests.PlanTests testPlaceholderOffers]' started.
+Test Case '-[MurmurCoreTests.PlanTests testPlaceholderOffers]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlanTests testProductIDsAreUnique]' started.
+Test Case '-[MurmurCoreTests.PlanTests testProductIDsAreUnique]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlanTests testYearlyWithoutTrial]' started.
+Test Case '-[MurmurCoreTests.PlanTests testYearlyWithoutTrial]' passed (0.000 seconds).
+Test Suite 'PlanTests' passed at 2026-12-04 10:22:44.887.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'PlaybackControllerTests' started at 2026-12-04 10:22:44.887.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testDemoEngineAdvances]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testDemoEngineAdvances]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testLoadFailureDisablesPlayback]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testLoadFailureDisablesPlayback]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testLoadSetsDuration]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testLoadSetsDuration]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testNoPlayingLineBeforeFirstSegment]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testNoPlayingLineBeforeFirstSegment]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testPlayingFromTheEndRestarts]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testPlayingFromTheEndRestarts]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testPlaySegmentSeeksAndPlays]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testPlaySegmentSeeksAndPlays]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testSeekClampsAndSkips]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testSeekClampsAndSkips]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testSpeedCycles]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testSpeedCycles]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testToggleAndTick]' started.
+Test Case '-[MurmurCoreTests.PlaybackControllerTests testToggleAndTick]' passed (0.000 seconds).
+Test Suite 'PlaybackControllerTests' passed at 2026-12-04 10:22:44.891.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'RealtimeFactorTests' started at 2026-12-04 10:22:44.891.
+Test Case '-[MurmurCoreTests.RealtimeFactorTests testFactorIsAudioOverElapsed]' started.
+Test Case '-[MurmurCoreTests.RealtimeFactorTests testFactorIsAudioOverElapsed]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.RealtimeFactorTests testNoFactorUntilThereIsSomethingToMeasure]' started.
+Test Case '-[MurmurCoreTests.RealtimeFactorTests testNoFactorUntilThereIsSomethingToMeasure]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.RealtimeFactorTests testText]' started.
+Test Case '-[MurmurCoreTests.RealtimeFactorTests testText]' passed (0.000 seconds).
+Test Suite 'RealtimeFactorTests' passed at 2026-12-04 10:22:44.894.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'RecordShortcutTests' started at 2026-12-04 10:22:44.894.
+Test Case '-[MurmurCoreTests.RecordShortcutTests testDefaultDisplay]' started.
+Test Case '-[MurmurCoreTests.RecordShortcutTests testDefaultDisplay]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.RecordShortcutTests testNeedsAModifier]' started.
+Test Case '-[MurmurCoreTests.RecordShortcutTests testNeedsAModifier]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.RecordShortcutTests testSettingsSaveAndIgnoreInvalid]' started.
+Test Case '-[MurmurCoreTests.RecordShortcutTests testSettingsSaveAndIgnoreInvalid]' passed (0.003 seconds).
+Test Suite 'RecordShortcutTests' passed at 2026-12-04 10:22:44.897.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'RecordingControllerTests' started at 2026-12-04 10:22:44.897.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testBookmarksAreSavedImmediately]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testBookmarksAreSavedImmediately]' passed (0.010 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testCancelDeletesNoteAndAudio]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testCancelDeletesNoteAndAudio]' passed (0.007 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testElapsedSkipsPausedTime]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testElapsedSkipsPausedTime]' passed (0.005 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testEngineFailureDiscardsTheNote]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testEngineFailureDiscardsTheNote]' passed (0.007 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testInterruptionPauses]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testInterruptionPauses]' passed (0.004 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testLevelsStayFixedLengthAndFollowTheMic]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testLevelsStayFixedLengthAndFollowTheMic]' passed (0.005 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testPermissionDeniedFailsWithoutCreatingNote]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testPermissionDeniedFailsWithoutCreatingNote]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testRecoveryQueuesNotesWithAudioAndFailsOnesWithout]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testRecoveryQueuesNotesWithAudioAndFailsOnesWithout]' passed (0.020 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testStartCreatesNoteAndStartsEngine]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testStartCreatesNoteAndStartsEngine]' passed (0.018 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testStopBeforeStartDoesNothing]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testStopBeforeStartDoesNothing]' passed (0.003 seconds).
+Test Case '-[MurmurCoreTests.RecordingControllerTests testStopQueuesNoteWithDuration]' started.
+Test Case '-[MurmurCoreTests.RecordingControllerTests testStopQueuesNoteWithDuration]' passed (0.025 seconds).
+Test Suite 'RecordingControllerTests' passed at 2026-12-04 10:22:45.006.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.107 (0.109) seconds
+Test Suite 'RecordingTimelineTests' started at 2026-12-04 10:22:45.006.
+Test Case '-[MurmurCoreTests.RecordingTimelineTests testBookmarks]' started.
+Test Case '-[MurmurCoreTests.RecordingTimelineTests testBookmarks]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.RecordingTimelineTests testElapsedAcrossPauses]' started.
+Test Case '-[MurmurCoreTests.RecordingTimelineTests testElapsedAcrossPauses]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.RecordingTimelineTests testStartAndPauseAreIdempotent]' started.
+Test Case '-[MurmurCoreTests.RecordingTimelineTests testStartAndPauseAreIdempotent]' passed (0.000 seconds).
+Test Suite 'RecordingTimelineTests' passed at 2026-12-04 10:22:45.008.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'ReviewPromptTests' started at 2026-12-04 10:22:45.008.
+Test Case '-[MurmurCoreTests.ReviewPromptTests testAsksOnTheSecondThenWaitsMonths]' started.
+Test Case '-[MurmurCoreTests.ReviewPromptTests testAsksOnTheSecondThenWaitsMonths]' passed (0.009 seconds).
+Test Case '-[MurmurCoreTests.ReviewPromptTests testManageSubscriptionsLinkPointsToApple]' started.
+Test Case '-[MurmurCoreTests.ReviewPromptTests testManageSubscriptionsLinkPointsToApple]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.ReviewPromptTests testNeverOnTheFirstTranscript]' started.
+Test Case '-[MurmurCoreTests.ReviewPromptTests testNeverOnTheFirstTranscript]' passed (0.013 seconds).
+Test Suite 'ReviewPromptTests' passed at 2026-12-04 10:22:45.031.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.023 (0.024) seconds
+Test Suite 'SearchContextTests' started at 2026-12-04 10:22:45.031.
+Test Case '-[MurmurCoreTests.SearchContextTests testEmptyQueryOrNoMatchGivesNothing]' started.
+Test Case '-[MurmurCoreTests.SearchContextTests testEmptyQueryOrNoMatchGivesNothing]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.SearchContextTests testLimitsMatches]' started.
+Test Case '-[MurmurCoreTests.SearchContextTests testLimitsMatches]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.SearchContextTests testMatchesGetNeighbourLines]' started.
+Test Case '-[MurmurCoreTests.SearchContextTests testMatchesGetNeighbourLines]' passed (0.002 seconds).
+Test Suite 'SearchContextTests' passed at 2026-12-04 10:22:45.038.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+Test Suite 'ShareCardTextTests' started at 2026-12-04 10:22:45.038.
+Test Case '-[MurmurCoreTests.ShareCardTextTests testBylineWithAndWithoutSpeaker]' started.
+Test Case '-[MurmurCoreTests.ShareCardTextTests testBylineWithAndWithoutSpeaker]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.ShareCardTextTests testFileNameIsSafe]' started.
+Test Case '-[MurmurCoreTests.ShareCardTextTests testFileNameIsSafe]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.ShareCardTextTests testLongQuoteIsCutAtAWordWithAnEllipsis]' started.
+Test Case '-[MurmurCoreTests.ShareCardTextTests testLongQuoteIsCutAtAWordWithAnEllipsis]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.ShareCardTextTests testPunctuationBeforeTheEllipsisIsDropped]' started.
+Test Case '-[MurmurCoreTests.ShareCardTextTests testPunctuationBeforeTheEllipsisIsDropped]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.ShareCardTextTests testQuoteJoinsLinesAndTrimsSpaces]' started.
+Test Case '-[MurmurCoreTests.ShareCardTextTests testQuoteJoinsLinesAndTrimsSpaces]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.ShareCardTextTests testShortQuoteIsKeptWhole]' started.
+Test Case '-[MurmurCoreTests.ShareCardTextTests testShortQuoteIsKeptWhole]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.ShareCardTextTests testSizeClassGetsSmallerAsTheQuoteGrows]' started.
+Test Case '-[MurmurCoreTests.ShareCardTextTests testSizeClassGetsSmallerAsTheQuoteGrows]' passed (0.000 seconds).
+Test Suite 'ShareCardTextTests' passed at 2026-12-04 10:22:45.044.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'SpeakerAssignerTests' started at 2026-12-04 10:22:45.044.
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testEachSegmentGetsTheSpeakerWhoTalksLongest]' started.
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testEachSegmentGetsTheSpeakerWhoTalksLongest]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testNoTurnsReturnsTheSegmentsUnchanged]' started.
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testNoTurnsReturnsTheSegmentsUnchanged]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testOneVoiceLeavesEverythingUnlabelled]' started.
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testOneVoiceLeavesEverythingUnlabelled]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testSegmentJustOutsideATurnTakesTheNearestOne]' started.
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testSegmentJustOutsideATurnTakesTheNearestOne]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testSpeakersAreNumberedInOrderOfFirstSpeech]' started.
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testSpeakersAreNumberedInOrderOfFirstSpeech]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testTextAndTimesAreNotChanged]' started.
+Test Case '-[MurmurCoreTests.SpeakerAssignerTests testTextAndTimesAreNotChanged]' passed (0.001 seconds).
+Test Suite 'SpeakerAssignerTests' passed at 2026-12-04 10:22:45.047.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'SpeakersTests' started at 2026-12-04 10:22:45.047.
+Test Case '-[MurmurCoreTests.SpeakersTests testCount]' started.
+Test Case '-[MurmurCoreTests.SpeakersTests testCount]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpeakersTests testNames]' started.
+Test Case '-[MurmurCoreTests.SpeakersTests testNames]' passed (0.000 seconds).
+Test Suite 'SpeakersTests' passed at 2026-12-04 10:22:45.047.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'SpeechModelManagerTests' started at 2026-12-04 10:22:45.047.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testCancelIgnoresLateResult]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testCancelIgnoresLateResult]' passed (0.504 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testDefaults]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testDefaults]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testDeleteRemovesModel]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testDeleteRemovesModel]' passed (0.015 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testDownloadBecomesReady]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testDownloadBecomesReady]' passed (0.033 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testFailureShowsMessageAndCanRetry]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testFailureShowsMessageAndCanRetry]' passed (0.059 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testMobileDataAllowedWhenToggleOff]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testMobileDataAllowedWhenToggleOff]' passed (0.048 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testReadyStatePersistsAcrossLaunches]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testReadyStatePersistsAcrossLaunches]' passed (0.048 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testSelectionPersistsAndIsBlockedWhileDownloading]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testSelectionPersistsAndIsBlockedWhileDownloading]' passed (0.003 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testWifiOnlyBlocksMobileData]' started.
+Test Case '-[MurmurCoreTests.SpeechModelManagerTests testWifiOnlyBlocksMobileData]' passed (0.001 seconds).
+Test Suite 'SpeechModelManagerTests' passed at 2026-12-04 10:22:45.763.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.714 (0.716) seconds
+Test Suite 'SpeechModelTests' started at 2026-12-04 10:22:45.763.
+Test Case '-[MurmurCoreTests.SpeechModelTests testByteText]' started.
+Test Case '-[MurmurCoreTests.SpeechModelTests testByteText]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelTests testChoicesAndLookup]' started.
+Test Case '-[MurmurCoreTests.SpeechModelTests testChoicesAndLookup]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelTests testETA]' started.
+Test Case '-[MurmurCoreTests.SpeechModelTests testETA]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpeechModelTests testETAText]' started.
+Test Case '-[MurmurCoreTests.SpeechModelTests testETAText]' passed (0.000 seconds).
+Test Suite 'SpeechModelTests' passed at 2026-12-04 10:22:45.765.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'SpokenCommandsSegmentTests' started at 2026-12-04 10:22:45.765.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testAllEmptyInputGivesNoSegments]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testAllEmptyInputGivesNoSegments]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testASegmentThatIsOnlyACommandIsDropped]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testASegmentThatIsOnlyACommandIsDropped]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testNewLineBetweenSegmentsNeedsNothingExtra]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testNewLineBetweenSegmentsNeedsNothingExtra]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testParagraphBetweenSegmentsMakesABlankLineWhenJoined]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testParagraphBetweenSegmentsMakesABlankLineWhenJoined]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testPunctuationSpokenFirstMovesToThePreviousSegment]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testPunctuationSpokenFirstMovesToThePreviousSegment]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testTerminalMarkMovesAndCapitalises]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testTerminalMarkMovesAndCapitalises]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testTimesAndIDsAreKept]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testTimesAndIDsAreKept]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testUnchangedSegmentsAreUntouched]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSegmentTests testUnchangedSegmentsAreUntouched]' passed (0.000 seconds).
+Test Suite 'SpokenCommandsSegmentTests' passed at 2026-12-04 10:22:45.769.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'SpokenCommandsSettingTests' started at 2026-12-04 10:22:45.769.
+Test Case '-[MurmurCoreTests.SpokenCommandsSettingTests testOffByDefaultAndPersisted]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsSettingTests testOffByDefaultAndPersisted]' passed (0.003 seconds).
+Test Suite 'SpokenCommandsSettingTests' passed at 2026-12-04 10:22:45.773.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'SpokenCommandsTextTests' started at 2026-12-04 10:22:45.773.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testCaseDoesNotMatter]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testCaseDoesNotMatter]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testNewLineAndNewParagraph]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testNewLineAndNewParagraph]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testOnlyEnglishIsSupported]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testOnlyEnglishIsSupported]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testPunctuationWhisperAlreadyAddedAroundTheWordIsNotDoubled]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testPunctuationWhisperAlreadyAddedAroundTheWordIsNotDoubled]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testPunctuationWords]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testPunctuationWords]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testQuotesAndParentheses]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testQuotesAndParentheses]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testSentenceStartsWithACapitalAfterTerminalMarks]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testSentenceStartsWithACapitalAfterTerminalMarks]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testSeveralCommandsInOneLine]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testSeveralCommandsInOneLine]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testTextWithoutCommandsIsReturnedExactly]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testTextWithoutCommandsIsReturnedExactly]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testWordsInsideOtherWordsAreLeftAlone]' started.
+Test Case '-[MurmurCoreTests.SpokenCommandsTextTests testWordsInsideOtherWordsAreLeftAlone]' passed (0.000 seconds).
+Test Suite 'SpokenCommandsTextTests' passed at 2026-12-04 10:22:45.778.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'SummarizerTests' started at 2026-12-04 10:22:45.778.
+Test Case '-[MurmurCoreTests.SummarizerTests testEmptyTranscriptThrows]' started.
+Test Case '-[MurmurCoreTests.SummarizerTests testEmptyTranscriptThrows]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummarizerTests testLongTranscriptIsSummarizedInPartsThenCombined]' started.
+Test Case '-[MurmurCoreTests.SummarizerTests testLongTranscriptIsSummarizedInPartsThenCombined]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummarizerTests testShortTranscriptUsesOneRequest]' started.
+Test Case '-[MurmurCoreTests.SummarizerTests testShortTranscriptUsesOneRequest]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummarizerTests testTemplatesUseDifferentInstructions]' started.
+Test Case '-[MurmurCoreTests.SummarizerTests testTemplatesUseDifferentInstructions]' passed (0.000 seconds).
+Test Suite 'SummarizerTests' passed at 2026-12-04 10:22:45.780.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'SummaryControllerModelTests' started at 2026-12-04 10:22:45.780.
+Test Case '-[MurmurCoreTests.SummaryControllerModelTests testControllerExposesTheManager]' started.
+Test Case '-[MurmurCoreTests.SummaryControllerModelTests testControllerExposesTheManager]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SummaryControllerModelTests testNeedsDownloadIsAnErrorNotACrash]' started.
+Test Case '-[MurmurCoreTests.SummaryControllerModelTests testNeedsDownloadIsAnErrorNotACrash]' passed (0.000 seconds).
+Test Suite 'SummaryControllerModelTests' passed at 2026-12-04 10:22:45.781.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'SummaryControllerTests' started at 2026-12-04 10:22:45.781.
+Test Case '-[MurmurCoreTests.SummaryControllerTests testEmptySegmentsFail]' started.
+Test Case '-[MurmurCoreTests.SummaryControllerTests testEmptySegmentsFail]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryControllerTests testFailureKeepsMessage]' started.
+Test Case '-[MurmurCoreTests.SummaryControllerTests testFailureKeepsMessage]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SummaryControllerTests testGenerateReturnsSummaryAndReturnsToIdle]' started.
+Test Case '-[MurmurCoreTests.SummaryControllerTests testGenerateReturnsSummaryAndReturnsToIdle]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryControllerTests testUnavailableReportsReason]' started.
+Test Case '-[MurmurCoreTests.SummaryControllerTests testUnavailableReportsReason]' passed (0.000 seconds).
+Test Suite 'SummaryControllerTests' passed at 2026-12-04 10:22:45.784.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'SummaryModelManagerTests' started at 2026-12-04 10:22:45.784.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testCancelReturnsToNotDownloaded]' started.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testCancelReturnsToNotDownloaded]' passed (0.109 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testDeleteFreesTheModel]' started.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testDeleteFreesTheModel]' passed (0.052 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testDownloadFinishesAndSurvivesRelaunch]' started.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testDownloadFinishesAndSurvivesRelaunch]' passed (0.042 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testFailureShowsMessageAndCanBeDismissed]' started.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testFailureShowsMessageAndCanBeDismissed]' passed (0.032 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testMobileDataAllowedWhenWifiOnlyIsOff]' started.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testMobileDataAllowedWhenWifiOnlyIsOff]' passed (0.051 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testMobileDataBlocksWhenWifiOnly]' started.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testMobileDataBlocksWhenWifiOnly]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testStartsNotDownloaded]' started.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testStartsNotDownloaded]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testUnsupportedDeviceNeverStarts]' started.
+Test Case '-[MurmurCoreTests.SummaryModelManagerTests testUnsupportedDeviceNeverStarts]' passed (0.001 seconds).
+Test Suite 'SummaryModelManagerTests' passed at 2026-12-04 10:22:46.075.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.290 (0.292) seconds
+Test Suite 'SummaryModelTests' started at 2026-12-04 10:22:46.075.
+Test Case '-[MurmurCoreTests.SummaryModelTests testBadListingThrows]' started.
+Test Case '-[MurmurCoreTests.SummaryModelTests testBadListingThrows]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelTests testFolderNameHasNoSlash]' started.
+Test Case '-[MurmurCoreTests.SummaryModelTests testFolderNameHasNoSlash]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelTests testMemoryGate]' started.
+Test Case '-[MurmurCoreTests.SummaryModelTests testMemoryGate]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelTests testOnlyNeededFilesAreWanted]' started.
+Test Case '-[MurmurCoreTests.SummaryModelTests testOnlyNeededFilesAreWanted]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryModelTests testRepositoryListingKeepsFilesWithSizes]' started.
+Test Case '-[MurmurCoreTests.SummaryModelTests testRepositoryListingKeepsFilesWithSizes]' passed (0.000 seconds).
+Test Suite 'SummaryModelTests' passed at 2026-12-04 10:22:46.077.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'SummaryParserTests' started at 2026-12-04 10:22:46.077.
+Test Case '-[MurmurCoreTests.SummaryParserTests testBulletTemplateIgnoresActionItems]' started.
+Test Case '-[MurmurCoreTests.SummaryParserTests testBulletTemplateIgnoresActionItems]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.SummaryParserTests testMarkersAreCaseInsensitive]' started.
+Test Case '-[MurmurCoreTests.SummaryParserTests testMarkersAreCaseInsensitive]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryParserTests testNoneMeansNoItems]' started.
+Test Case '-[MurmurCoreTests.SummaryParserTests testNoneMeansNoItems]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryParserTests testParsesSummaryAndActionItems]' started.
+Test Case '-[MurmurCoreTests.SummaryParserTests testParsesSummaryAndActionItems]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SummaryParserTests testReplyWithoutMarkersIsKeptWhole]' started.
+Test Case '-[MurmurCoreTests.SummaryParserTests testReplyWithoutMarkersIsKeptWhole]' passed (0.000 seconds).
+Test Suite 'SummaryParserTests' passed at 2026-12-04 10:22:46.080.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'SummaryStoreTests' started at 2026-12-04 10:22:46.080.
+Test Case '-[MurmurCoreTests.SummaryStoreTests testSetAndToggleActionItem]' started.
+Test Case '-[MurmurCoreTests.SummaryStoreTests testSetAndToggleActionItem]' passed (0.010 seconds).
+Test Suite 'SummaryStoreTests' passed at 2026-12-04 10:22:46.090.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.010 (0.010) seconds
+Test Suite 'SwipeRevealTests' started at 2026-12-04 10:22:46.090.
+Test Case '-[MurmurCoreTests.SwipeRevealTests testOffsetFollowsFingerAndStopsAtClosed]' started.
+Test Case '-[MurmurCoreTests.SwipeRevealTests testOffsetFollowsFingerAndStopsAtClosed]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SwipeRevealTests testOffsetResistsPastFullyOpen]' started.
+Test Case '-[MurmurCoreTests.SwipeRevealTests testOffsetResistsPastFullyOpen]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SwipeRevealTests testSettle]' started.
+Test Case '-[MurmurCoreTests.SwipeRevealTests testSettle]' passed (0.001 seconds).
+Test Suite 'SwipeRevealTests' passed at 2026-12-04 10:22:46.092.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'SyncGuardTests' started at 2026-12-04 10:22:46.092.
+Test Case '-[MurmurCoreTests.SyncGuardTests testAudioAvailability]' started.
+Test Case '-[MurmurCoreTests.SyncGuardTests testAudioAvailability]' passed (0.015 seconds).
+Test Case '-[MurmurCoreTests.SyncGuardTests testOrphanedAudioIsRemovedOnlyWhenOldAndUnused]' started.
+Test Case '-[MurmurCoreTests.SyncGuardTests testOrphanedAudioIsRemovedOnlyWhenOldAndUnused]' passed (0.012 seconds).
+Test Case '-[MurmurCoreTests.SyncGuardTests testRecoveryLeavesRemoteRecordingAlone]' started.
+Test Case '-[MurmurCoreTests.SyncGuardTests testRecoveryLeavesRemoteRecordingAlone]' passed (0.010 seconds).
+Test Case '-[MurmurCoreTests.SyncGuardTests testRecoveryWithoutSyncFailsMissingAudio]' started.
+Test Case '-[MurmurCoreTests.SyncGuardTests testRecoveryWithoutSyncFailsMissingAudio]' passed (0.010 seconds).
+Test Case '-[MurmurCoreTests.SyncGuardTests testStaleTranscribingNoteFromAnotherDeviceIsNotRequeued]' started.
+Test Case '-[MurmurCoreTests.SyncGuardTests testStaleTranscribingNoteFromAnotherDeviceIsNotRequeued]' passed (0.035 seconds).
+Test Case '-[MurmurCoreTests.SyncGuardTests testSyncedQueuedNoteFromAnotherDeviceIsLeftAlone]' started.
+Test Case '-[MurmurCoreTests.SyncGuardTests testSyncedQueuedNoteFromAnotherDeviceIsLeftAlone]' passed (0.024 seconds).
+Test Case '-[MurmurCoreTests.SyncGuardTests testWithoutSyncMissingAudioStillFails]' started.
+Test Case '-[MurmurCoreTests.SyncGuardTests testWithoutSyncMissingAudioStillFails]' passed (0.007 seconds).
+Test Suite 'SyncGuardTests' passed at 2026-12-04 10:22:46.207.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.113 (0.115) seconds
+Test Suite 'SyncStateTests' started at 2026-12-04 10:22:46.207.
+Test Case '-[MurmurCoreTests.SyncStateTests testBackupCopiesStoreAndSideFiles]' started.
+Test Case '-[MurmurCoreTests.SyncStateTests testBackupCopiesStoreAndSideFiles]' passed (0.019 seconds).
+Test Case '-[MurmurCoreTests.SyncStateTests testBackupWithNoStoreDoesNothing]' started.
+Test Case '-[MurmurCoreTests.SyncStateTests testBackupWithNoStoreDoesNothing]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SyncStateTests testDecide]' started.
+Test Case '-[MurmurCoreTests.SyncStateTests testDecide]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SyncStateTests testMessages]' started.
+Test Case '-[MurmurCoreTests.SyncStateTests testMessages]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.SyncStateTests testSettingPersistsAndTakesEffectOnRestart]' started.
+Test Case '-[MurmurCoreTests.SyncStateTests testSettingPersistsAndTakesEffectOnRestart]' passed (0.003 seconds).
+Test Suite 'SyncStateTests' passed at 2026-12-04 10:22:46.231.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.023 (0.024) seconds
+Test Suite 'TalkTimeTests' started at 2026-12-04 10:22:46.231.
+Test Case '-[MurmurCoreTests.TalkTimeTests testNoSpeakersGivesNoShares]' started.
+Test Case '-[MurmurCoreTests.TalkTimeTests testNoSpeakersGivesNoShares]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TalkTimeTests testSharesAddUpAndSortLongestFirst]' started.
+Test Case '-[MurmurCoreTests.TalkTimeTests testSharesAddUpAndSortLongestFirst]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.TalkTimeTests testUnnamedSpeakersGetDefaultNames]' started.
+Test Case '-[MurmurCoreTests.TalkTimeTests testUnnamedSpeakersGetDefaultNames]' passed (0.001 seconds).
+Test Suite 'TalkTimeTests' passed at 2026-12-04 10:22:46.233.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'TextSearchTests' started at 2026-12-04 10:22:46.233.
+Test Case '-[MurmurCoreTests.TextSearchTests testEmptyQueryFindsNothing]' started.
+Test Case '-[MurmurCoreTests.TextSearchTests testEmptyQueryFindsNothing]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.TextSearchTests testFindsIgnoringCaseAndAccents]' started.
+Test Case '-[MurmurCoreTests.TextSearchTests testFindsIgnoringCaseAndAccents]' passed (0.003 seconds).
+Test Case '-[MurmurCoreTests.TextSearchTests testOffsets]' started.
+Test Case '-[MurmurCoreTests.TextSearchTests testOffsets]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.TextSearchTests testReplacingAllDoesNotRematchReplacement]' started.
+Test Case '-[MurmurCoreTests.TextSearchTests testReplacingAllDoesNotRematchReplacement]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TextSearchTests testReplacingOneOccurrence]' started.
+Test Case '-[MurmurCoreTests.TextSearchTests testReplacingOneOccurrence]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TextSearchTests testSnippetCutsLongTextAtWordBoundaries]' started.
+Test Case '-[MurmurCoreTests.TextSearchTests testSnippetCutsLongTextAtWordBoundaries]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TextSearchTests testSnippetKeepsShortTextWhole]' started.
+Test Case '-[MurmurCoreTests.TextSearchTests testSnippetKeepsShortTextWhole]' passed (0.001 seconds).
+Test Suite 'TextSearchTests' passed at 2026-12-04 10:22:46.243.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.007 (0.010) seconds
+Test Suite 'ThemeTests' started at 2026-12-04 10:22:46.243.
+Test Case '-[MurmurUITests.ThemeTests testPaletteMatchesSpec]' started.
+Test Case '-[MurmurUITests.ThemeTests testPaletteMatchesSpec]' passed (0.001 seconds).
+Test Case '-[MurmurUITests.ThemeTests testStaggerIsWithinSpecRange]' started.
+Test Case '-[MurmurUITests.ThemeTests testStaggerIsWithinSpecRange]' passed (0.000 seconds).
+Test Case '-[MurmurUITests.ThemeTests testTapTargetMeetsMinimum]' started.
+Test Case '-[MurmurUITests.ThemeTests testTapTargetMeetsMinimum]' passed (0.000 seconds).
+Test Case '-[MurmurUITests.ThemeTests testTextIsReadableOnItsBackgrounds]' started.
+Test Case '-[MurmurUITests.ThemeTests testTextIsReadableOnItsBackgrounds]' passed (0.002 seconds).
+Test Suite 'ThemeTests' passed at 2026-12-04 10:22:46.247.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'ThinkingStripperTests' started at 2026-12-04 10:22:46.247.
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testCleaningGeneratorStripsAndRejectsEmpty]' started.
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testCleaningGeneratorStripsAndRejectsEmpty]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testPlainReplyIsUnchanged]' started.
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testPlainReplyIsUnchanged]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testRemovesCompleteBlock]' started.
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testRemovesCompleteBlock]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testRemovesLeadingTextBeforeClosingTag]' started.
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testRemovesLeadingTextBeforeClosingTag]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testUnclosedBlockLeavesNothing]' started.
+Test Case '-[MurmurCoreTests.ThinkingStripperTests testUnclosedBlockLeavesNothing]' passed (0.000 seconds).
+Test Suite 'ThinkingStripperTests' passed at 2026-12-04 10:22:46.251.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.004) seconds
+Test Suite 'TimecodeTests' started at 2026-12-04 10:22:46.251.
+Test Case '-[MurmurCoreTests.TimecodeTests testBadInputClampsToZero]' started.
+Test Case '-[MurmurCoreTests.TimecodeTests testBadInputClampsToZero]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.TimecodeTests testHoursSwitchFormat]' started.
+Test Case '-[MurmurCoreTests.TimecodeTests testHoursSwitchFormat]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TimecodeTests testMinutesAndSeconds]' started.
+Test Case '-[MurmurCoreTests.TimecodeTests testMinutesAndSeconds]' passed (0.000 seconds).
+Test Suite 'TimecodeTests' passed at 2026-12-04 10:22:46.254.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'TranscriptChunkerTests' started at 2026-12-04 10:22:46.254.
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testEmptyInputGivesNoChunks]' started.
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testEmptyInputGivesNoChunks]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testFormatterNamesSpeakersAndSkipsBlankLines]' started.
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testFormatterNamesSpeakersAndSkipsBlankLines]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testKeepsShortTranscriptInOneChunk]' started.
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testKeepsShortTranscriptInOneChunk]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testSplitsBetweenLines]' started.
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testSplitsBetweenLines]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testSplitsOverlongLineAtSpaces]' started.
+Test Case '-[MurmurCoreTests.TranscriptChunkerTests testSplitsOverlongLineAtSpaces]' passed (0.000 seconds).
+Test Suite 'TranscriptChunkerTests' passed at 2026-12-04 10:22:46.256.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'TranscriptEditorTests' started at 2026-12-04 10:22:46.256.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testANewEditClearsRedo]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testANewEditClearsRedo]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testDeleteAndUndo]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testDeleteAndUndo]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testEditingAnotherSegmentStartsNewUndoStep]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testEditingAnotherSegmentStartsNewUndoStep]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testMergeWithNext]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testMergeWithNext]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testRedoPutsBackWhatUndoTookAway]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testRedoPutsBackWhatUndoTookAway]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testSetSpeaker]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testSetSpeaker]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testSetTextAndUndo]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testSetTextAndUndo]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testSplitInterpolatesTime]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testSplitInterpolatesTime]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testSplitRejectsEdgesAndEmptyHalves]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testSplitRejectsEdgesAndEmptyHalves]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testTypingInOneSegmentIsOneUndoStep]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testTypingInOneSegmentIsOneUndoStep]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testUnknownIDIsIgnored]' started.
+Test Case '-[MurmurCoreTests.TranscriptEditorTests testUnknownIDIsIgnored]' passed (0.000 seconds).
+Test Suite 'TranscriptEditorTests' passed at 2026-12-04 10:22:46.259.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'TranscriptionQueueTests' started at 2026-12-04 10:22:46.259.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testAudioIsDeletedAfterTranscribingWhenEnabled]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testAudioIsDeletedAfterTranscribingWhenEnabled]' passed (0.028 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testAudioIsKeptByDefault]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testAudioIsKeptByDefault]' passed (0.009 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testBusyCallbackBracketsRealWork]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testBusyCallbackBracketsRealWork]' passed (0.007 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testBusyCallbackStaysQuietWithNothingToDo]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testBusyCallbackStaysQuietWithNothingToDo]' passed (0.003 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testCancellationReturnsNoteToQueueAndStops]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testCancellationReturnsNoteToQueueAndStops]' passed (0.009 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testDiarizerFailureKeepsTheTranscript]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testDiarizerFailureKeepsTheTranscript]' passed (0.014 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testDictionaryTermsArePassedAsVocabulary]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testDictionaryTermsArePassedAsVocabulary]' passed (0.009 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testEngineFailureMarksFailed]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testEngineFailureMarksFailed]' passed (0.007 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testLanguageSettingIsPassedToTheEngine]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testLanguageSettingIsPassedToTheEngine]' passed (0.012 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testMissingAudioMarksFailed]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testMissingAudioMarksFailed]' passed (0.012 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testModelDownloadIsSkippedOnMeteredNetwork]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testModelDownloadIsSkippedOnMeteredNetwork]' passed (0.013 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testOldestFirstAndOnlyQueuedNotes]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testOldestFirstAndOnlyQueuedNotes]' passed (0.023 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testQueuedNoteBecomesReady]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testQueuedNoteBecomesReady]' passed (0.008 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testRetranscribeCanForceAutoDetect]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testRetranscribeCanForceAutoDetect]' passed (0.026 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testRetranscribeNeedsTheRecording]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testRetranscribeNeedsTheRecording]' passed (0.013 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testRetranscribeUsesTheChosenLanguageOnce]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testRetranscribeUsesTheChosenLanguageOnce]' passed (0.020 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpeakersAreFoundBeforeAudioIsDeleted]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpeakersAreFoundBeforeAudioIsDeleted]' passed (0.013 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpeakersAreLabelledWhenEnabled]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpeakersAreLabelledWhenEnabled]' passed (0.014 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpeakersAreNotDetectedWhenDisabled]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpeakersAreNotDetectedWhenDisabled]' passed (0.032 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpokenCommandsAreAppliedWhenEnabled]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpokenCommandsAreAppliedWhenEnabled]' passed (0.017 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpokenCommandsIgnoreOtherLanguages]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpokenCommandsIgnoreOtherLanguages]' passed (0.012 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpokenCommandsStayOffByDefault]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testSpokenCommandsStayOffByDefault]' passed (0.011 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testStaleTranscribingNoteIsRequeuedAndFinished]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testStaleTranscribingNoteIsRequeuedAndFinished]' passed (0.015 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testStartRunsInBackground]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testStartRunsInBackground]' passed (0.023 seconds).
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testWithoutEngineNotesStayQueued]' started.
+Test Case '-[MurmurCoreTests.TranscriptionQueueTests testWithoutEngineNotesStayQueued]' passed (0.013 seconds).
+Test Suite 'TranscriptionQueueTests' passed at 2026-12-04 10:22:46.632.
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.367 (0.372) seconds
+Test Suite 'WatchInboxTests' started at 2026-12-04 10:22:46.632.
+Test Case '-[MurmurCoreTests.WatchInboxTests testFailedConversionCanBeRetried]' started.
+Test Case '-[MurmurCoreTests.WatchInboxTests testFailedConversionCanBeRetried]' passed (0.005 seconds).
+Test Case '-[MurmurCoreTests.WatchInboxTests testReceiveCreatesQueuedWatchNote]' started.
+Test Case '-[MurmurCoreTests.WatchInboxTests testReceiveCreatesQueuedWatchNote]' passed (0.011 seconds).
+Test Case '-[MurmurCoreTests.WatchInboxTests testSameIdTwiceMakesOneNote]' started.
+Test Case '-[MurmurCoreTests.WatchInboxTests testSameIdTwiceMakesOneNote]' passed (0.008 seconds).
+Test Suite 'WatchInboxTests' passed at 2026-12-04 10:22:46.657.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.024 (0.025) seconds
+Test Suite 'WatchOutboxTests' started at 2026-12-04 10:22:46.657.
+Test Case '-[MurmurCoreTests.WatchOutboxTests testAddPersistsAndReloads]' started.
+Test Case '-[MurmurCoreTests.WatchOutboxTests testAddPersistsAndReloads]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.WatchOutboxTests testChangeCallback]' started.
+Test Case '-[MurmurCoreTests.WatchOutboxTests testChangeCallback]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.WatchOutboxTests testDeleteRemovesAudio]' started.
+Test Case '-[MurmurCoreTests.WatchOutboxTests testDeleteRemovesAudio]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.WatchOutboxTests testNotesTodayAndSnapshot]' started.
+Test Case '-[MurmurCoreTests.WatchOutboxTests testNotesTodayAndSnapshot]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.WatchOutboxTests testOldDeliveredRecordingsAreTrimmed]' started.
+Test Case '-[MurmurCoreTests.WatchOutboxTests testOldDeliveredRecordingsAreTrimmed]' passed (0.007 seconds).
+Test Case '-[MurmurCoreTests.WatchOutboxTests testSnapshotSaveAndLoad]' started.
+Test Case '-[MurmurCoreTests.WatchOutboxTests testSnapshotSaveAndLoad]' passed (0.003 seconds).
+Test Case '-[MurmurCoreTests.WatchOutboxTests testWaitingCountAndDelivery]' started.
+Test Case '-[MurmurCoreTests.WatchOutboxTests testWaitingCountAndDelivery]' passed (0.002 seconds).
+Test Suite 'WatchOutboxTests' passed at 2026-12-04 10:22:46.678.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.020 (0.021) seconds
+Test Suite 'WatchRecordingControllerTests' started at 2026-12-04 10:22:46.678.
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testCancelRemovesFile]' started.
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testCancelRemovesFile]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testPauseDoesNotCountTowardsDuration]' started.
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testPauseDoesNotCountTowardsDuration]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testPermissionDenied]' started.
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testPermissionDenied]' passed (0.001 seconds).
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testRecordAndStopSavesToOutbox]' started.
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testRecordAndStopSavesToOutbox]' passed (0.002 seconds).
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testTooShortIsDiscarded]' started.
+Test Case '-[MurmurCoreTests.WatchRecordingControllerTests testTooShortIsDiscarded]' passed (0.001 seconds).
+Test Suite 'WatchRecordingControllerTests' passed at 2026-12-04 10:22:46.685.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.006 (0.007) seconds
+Test Suite 'WatchTransferTests' started at 2026-12-04 10:22:46.685.
+Test Case '-[MurmurCoreTests.WatchTransferTests testBadMetadataIsRejected]' started.
+Test Case '-[MurmurCoreTests.WatchTransferTests testBadMetadataIsRejected]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.WatchTransferTests testMetadataRoundTrip]' started.
+Test Case '-[MurmurCoreTests.WatchTransferTests testMetadataRoundTrip]' passed (0.000 seconds).
+Test Case '-[MurmurCoreTests.WatchTransferTests testMetaLine]' started.
+Test Case '-[MurmurCoreTests.WatchTransferTests testMetaLine]' passed (0.000 seconds).
+Test Suite 'WatchTransferTests' passed at 2026-12-04 10:22:46.686.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'WhisperEndToEndTests' started at 2026-12-04 10:22:46.686.
+Test Case '-[MurmurWhisperTests.WhisperEndToEndTests testTinyModelTranscribesGeneratedSpeech]' started.
+/Users/runner/work/murmur/murmur/Tests/MurmurWhisperTests/WhisperEndToEndTests.swift:12: -[MurmurWhisperTests.WhisperEndToEndTests testTinyModelTranscribesGeneratedSpeech] : Test skipped - Set MURMUR_E2E=1 to run the end-to-end transcription test.
+Test Case '-[MurmurWhisperTests.WhisperEndToEndTests testTinyModelTranscribesGeneratedSpeech]' skipped (0.001 seconds).
+Test Suite 'WhisperEndToEndTests' passed at 2026-12-04 10:22:46.687.
+	 Executed 1 test, with 1 test skipped and 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'MurmurKitPackageTests.xctest' passed at 2026-12-04 10:22:46.687.
+	 Executed 350 tests, with 1 test skipped and 0 failures (0 unexpected) in 3.129 (3.199) seconds
+Test Suite 'All tests' passed at 2026-12-04 10:22:46.688.
+	 Executed 350 tests, with 1 test skipped and 0 failures (0 unexpected) in 3.129 (3.200) seconds
+◇ Test run started.
+↳ Testing Library Version: 1902
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

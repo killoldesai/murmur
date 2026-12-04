@@ -1,0 +1,51 @@
+Mac app: DerivedDataMac/Build/Products/Debug/Murmur.app
+total 204400
+-rwxr-xr-x  1 runner  staff      16752 Dec  4 11:09 __preview.dylib
+drwxr-xr-x  5 runner  staff        160 Dec  4 11:10 .
+drwxr-xr-x  7 runner  staff        224 Dec  4 11:10 ..
+-rwxr-xr-x  1 runner  staff      40344 Dec  4 11:10 Murmur
+-rwxr-xr-x  1 runner  staff  104590592 Dec  4 11:10 Murmur.debug.dylib
+Executable=/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur
+Identifier=Murmur
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20400 size=415 flags=0x20002(adhoc,linker-signed) hashes=10+0 location=embedded
+Signature=adhoc
+Aqua
+runner
+Sampling process 97916 for 2 seconds with 1 millisecond of run time between samples
+Sampling completed, processing symbols...
+main: exit 0
+-rw-r--r--  1 runner  staff  175726 Dec  4 11:10 build/mac-main.png
+note-locked: exit 0
+-rw-r--r--  1 runner  staff  175726 Dec  4 11:10 build/mac-note-locked.png
+queue: exit 0
+-rw-r--r--  1 runner  staff  73017 Dec  4 11:11 build/mac-queue.png
+drop: exit 0
+-rw-r--r--  1 runner  staff  133086 Dec  4 11:11 build/mac-drop.png
+export: exit 0
+-rw-r--r--  1 runner  staff  41038 Dec  4 11:11 build/mac-export.png
+paywall: exit 0
+-rw-r--r--  1 runner  staff  87922 Dec  4 11:11 build/mac-paywall.png
+recording: exit 0
+-rw-r--r--  1 runner  staff  16590 Dec  4 11:11 build/mac-recording.png
+menubar: exit 0
+-rw-r--r--  1 runner  staff  37917 Dec  4 11:11 build/mac-menubar.png
+settings: exit 0
+-rw-r--r--  1 runner  staff  62737 Dec  4 11:11 build/mac-settings.png
+dictionary: exit 0
+-rw-r--r--  1 runner  staff  37334 Dec  4 11:11 build/mac-dictionary.png
+account: exit 0
+-rw-r--r--  1 runner  staff  48516 Dec  4 11:11 build/mac-account.png
+onboarding: exit 0
+-rw-r--r--  1 runner  staff  38472 Dec  4 11:12 build/mac-onboarding.png
+onboarding-language: exit 0
+-rw-r--r--  1 runner  staff  40840 Dec  4 11:12 build/mac-onboarding-language.png
+onboarding-mic: exit 0
+-rw-r--r--  1 runner  staff  35877 Dec  4 11:12 build/mac-onboarding-mic.png
+onboarding-shortcut: exit 0
+-rw-r--r--  1 runner  staff  39889 Dec  4 11:12 build/mac-onboarding-shortcut.png
+onboarding-model: exit 0
+-rw-r--r--  1 runner  staff  50278 Dec  4 11:12 build/mac-onboarding-model.png
+Sampling process 4228 for 2 seconds with 1 millisecond of run time between samples
+Sampling completed, processing symbols...
+Sample analysis of process 4228 written to file build/mac-live-sample.txt

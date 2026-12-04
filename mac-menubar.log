@@ -1,0 +1,4 @@
+snapshot: waiting 4.0s, windows now: 1
+snapshot: woke up
+window Murmur visible=true frame=(0.0, 250.0, 280.0, 487.0) content=true
+snapshot: wrote /Users/runner/work/murmur/murmur/build/mac-menubar.png (37917 bytes)

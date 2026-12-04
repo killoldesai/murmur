@@ -1,0 +1,623 @@
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.191 (26.192) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.191 (26.192) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.191 (26.194) seconds
+E2E transcript: The quick brown fox jumps over the lazy dog.
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |                                   `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/ExportImportTests.swift:167:24: warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+    |                        `- warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/ExportImportTests.swift:167:24: warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+    |                        `- warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/ExportImportTests.swift:167:24: warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+    |                        `- warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/ExportImportTests.swift:167:24: warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+    |                        `- warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/ExportImportTests.swift:167:24: warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+    |                        `- warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/ExportImportTests.swift:167:24: warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+    |                        `- warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/ExportImportTests.swift:167:24: warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+    |                        `- warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/ExportImportTests.swift:167:24: warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+    |                        `- warning: conformance of 'ExportError' to protocol 'Equatable' was already stated in the type's module 'MurmurCore'
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:18:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:22:14: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:18:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:22:14: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:18:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:22:14: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:18:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:22:14: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:18:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:22:14: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:18:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Tests/MurmurCoreTests/SummaryTests.swift:22:14: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+    |              `- warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurWhisper/SpeakerKitEngine.swift:58:28: warning: actor-isolated property 'defaults' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+   |                            `- warning: actor-isolated property 'defaults' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.018 (0.020) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.636 (0.637) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.042 (0.043) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.026 (0.027) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.018 (0.019) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.188 (0.190) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.018 (0.018) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.005 (0.007) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.060 (0.062) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.172 (0.173) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.074 (0.076) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.031 (0.032) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.013 (0.013) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.026 (0.027) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.015 (0.015) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.107 (0.109) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.023 (0.024) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.714 (0.716) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.290 (0.292) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.010 (0.010) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.113 (0.115) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.023 (0.024) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.007 (0.010) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.004) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.367 (0.372) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.024 (0.025) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.020 (0.021) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.006 (0.007) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 350 tests, with 1 test skipped and 0 failures (0 unexpected) in 3.129 (3.199) seconds
+	 Executed 350 tests, with 1 test skipped and 0 failures (0 unexpected) in 3.129 (3.200) seconds
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/../../steel/utils/integral_constant.h:105:6: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:234:6: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:314:10: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:323:10: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:330:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:441:16: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:511:14: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:521:14: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/sort.h:43:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/sort.h:49:15: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/atomic.h:106:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurWhisper/SpeakerKitEngine.swift:58:28: warning: actor-isolated property 'defaults' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+2026-12-04 11:10:23.263 appintentsmetadataprocessor[97596:253429] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/../../steel/utils/integral_constant.h:105:6: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:234:6: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:314:10: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:323:10: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:330:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:441:16: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:511:14: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:521:14: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/sort.h:43:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/sort.h:49:15: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/atomic.h:106:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedDataWatch/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Audio/AACRecorderEngine.swift:17:45: warning: 'requestRecordPermission' was deprecated in watchOS 10.0: Please use AVAudioApplication requestRecordPermissionWithCompletionHandler
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Export/ExportService.swift:46:13: warning: code after 'throw' will never be executed
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Audio/AACRecorderEngine.swift:17:45: warning: 'requestRecordPermission' was deprecated in watchOS 10.0: Please use AVAudioApplication requestRecordPermissionWithCompletionHandler
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Export/ExportService.swift:46:13: warning: code after 'throw' will never be executed
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurWhisper/SpeakerKitEngine.swift:58:28: warning: actor-isolated property 'defaults' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurWhisper/SpeakerKitEngine.swift:58:28: warning: actor-isolated property 'defaults' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/../../steel/utils/integral_constant.h:105:6: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:234:6: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:314:10: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:323:10: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:330:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:441:16: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:511:14: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/steel/attn/kernels/../../../steel/attn/kernels/steel_attention.h:521:14: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/sort.h:43:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/sort.h:49:15: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/atomic.h:106:8: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:249:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/gated_delta_update.h:258:5: warning: constexpr if is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:157:54: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:158:55: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:159:70: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:305:78: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/complex.h:309:35: warning: 'static_assert' with no message is a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:80:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/DerivedData/SourcePackages/checkouts/mlx-swift/Source/Cmlx/mlx-generated/metal/utils.h:83:3: warning: inline variables are a C++17 extension [-Wc++17-extensions]
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Audio/AACRecorderEngine.swift:17:45: warning: 'requestRecordPermission' was deprecated in watchOS 10.0: Please use AVAudioApplication requestRecordPermissionWithCompletionHandler
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Export/ExportService.swift:46:13: warning: code after 'throw' will never be executed
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Audio/AACRecorderEngine.swift:17:45: warning: 'requestRecordPermission' was deprecated in watchOS 10.0: Please use AVAudioApplication requestRecordPermissionWithCompletionHandler
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Export/ExportService.swift:46:13: warning: code after 'throw' will never be executed
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:14: warning: instance method 'lock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurCore/Entitlements/EntitlementController.swift:142:35: warning: instance method 'unlock' is unavailable from asynchronous contexts; Use async-safe scoped locking instead; this is an error in the Swift 6 language mode
+/Users/runner/work/murmur/murmur/Sources/MurmurWhisper/SpeakerKitEngine.swift:58:28: warning: actor-isolated property 'defaults' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+commit e0ff998c9544954db5e94fee7171e64228c8d5ae

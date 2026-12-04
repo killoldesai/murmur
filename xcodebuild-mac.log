@@ -1,0 +1,600 @@
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/LFM2.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/LFM2DSpark.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/LFM2MoE.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/LFM2Support.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/LFM3.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Lille130m.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Llama.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Mamba2.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Mellum.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/MiMo.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/MiMoV2Flash.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/MiniCPM.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/MiniMax.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Mistral3Text.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for MLXLLM (in target 'MLXLLM' from project 'mlx-swift-lm')
+
+SwiftCompile normal arm64 Compiling\ Mixtral.swift,\ Nanbeige.swift,\ NanoChat.swift,\ NemotronH.swift,\ NemotronLabsDiffusion.swift,\ Olmo2.swift,\ Olmo3.swift,\ OlmoE.swift,\ OpenELM.swift,\ Phi.swift,\ Phi3.swift,\ PhiMoE.swift,\ PrismHadamardQwen35.swift,\ Qwen2.swift,\ Qwen3.swift,\ Qwen35.swift,\ Qwen35MTP.swift,\ Qwen35MoE.swift,\ Qwen3MoE.swift,\ Qwen3Next.swift,\ SSM.swift,\ SmolLM3.swift,\ Starcoder2.swift,\ Qwen35TextMTPRegistration.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Mixtral.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Nanbeige.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/NanoChat.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/NemotronH.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/NemotronLabsDiffusion.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Olmo2.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Olmo3.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/OlmoE.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/OpenELM.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Phi.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Phi3.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/PhiMoE.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/PrismHadamardQwen35.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen2.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen3.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen35.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen35MTP.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen35MoE.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen3MoE.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen3Next.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/SSM.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/SmolLM3.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Starcoder2.swift /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Qwen35TextMTPRegistration.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Mixtral.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Nanbeige.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/NanoChat.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/NemotronH.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/NemotronLabsDiffusion.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Olmo2.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Olmo3.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/OlmoE.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/OpenELM.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Phi.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Phi3.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/PhiMoE.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/PrismHadamardQwen35.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen2.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen3.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen35.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen35MTP.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen35MoE.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen3MoE.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Qwen3Next.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/SSM.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/SmolLM3.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Models/Starcoder2.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm/Libraries/MLXLLM/Qwen35TextMTPRegistration.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    
+
+SwiftDriver\ Compilation\ Requirements MLXLLM normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name MLXLLM -Onone @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DFoundationModelsIntegration -DXcode -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -target arm64-apple-macos14.0 -g -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/murmur/murmur/DerivedDataMac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/SDKStatCaches.noindex/macosx26.5-25F70-688ef53f1462e2c8f657fdc38a81448fee0e6409aa6676c5e6c013d148225433.sdkstatcache -output-file-map /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftmodule -user-module-version 3.33.0 -validate-clang-modules-once -clang-build-session-file /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Session.modulevalidation -package-name mlx_swift_lm -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM_const_extract_protocols.json -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/swift-numerics/Sources/_NumericsShims/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM-Swift.h -working-directory /Users/runner/work/murmur/murmur/Murmur.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling LFM2DSparkRegistration.swift, LLMModel.swift, LLMModelFactory.swift, Lora+Data.swift, LoraTrain.swift, ModelConversion.swift, AfMoE.swift, Apertus.swift, BaichuanM1.swift, BailingMoe.swift, Bitnet.swift, Cohere.swift, DeepseekV2.swift, DeepseekV3.swift, Ernie4_5.swift, Exaone4.swift, FalconH1.swift, GLM4.swift, GLM4MOE.swift, GLM4MOELite.swift, GPTOSS.swift, Gemma.swift, Gemma2.swift, Gemma3Text.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/GeneratedModuleMaps/MLXLLM-Swift.h /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM-Swift.h (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM-Swift.h -o /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/GeneratedModuleMaps/MLXLLM-Swift.h
+
+ExtractAppIntentsMetadata (in target 'MLXLMCommon' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.wQcXnq/Metal.xctoolchain --module-name MLXLMCommon --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk --xcode-version 17F113 --platform-family macOS --deployment-target 14.0 --bundle-identifier mlx-swift-lm.MLXLMCommon --output /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLMCommon.appintents --target-triple arm64-apple-macos14.0 --binary-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLMCommon.o --dependency-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLMCommon.build/Objects-normal/arm64/MLXLMCommon_dependency_info.dat --stringsdata-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLMCommon.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLMCommon.build/Objects-normal/arm64/MLXLMCommon.SwiftFileList --metadata-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLMCommon.build/MLXLMCommon.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLMCommon.build/MLXLMCommon.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLMCommon.build/Objects-normal/arm64/MLXLMCommon.SwiftConstValuesFileList --force --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-04 11:08:42.699 appintentsmetadataprocessor[93048:242769] Starting appintentsmetadataprocessor export
+2026-12-04 11:08:42.997 appintentsmetadataprocessor[93048:242769] Extracted no relevant App Intents symbols, skipping writing output
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.swiftmodule/arm64-apple-macos.swiftmodule /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftmodule (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftmodule /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.swiftmodule/arm64-apple-macos.swiftdoc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftdoc (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftdoc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.swiftmodule/arm64-apple-macos.abi.json /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.abi.json (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.abi.json /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.swiftmodule/arm64-apple-macos.abi.json
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftsourceinfo (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftsourceinfo /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+MkDir /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/unthinned (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /bin/mkdir -p /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/thinned (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /bin/mkdir -p /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/murmur/murmur/App/MurmurMac/Assets.xcassets (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/murmur/murmur/App/MurmurMac/Assets.xcassets --compile /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_generated_info.plist --app-icon AppIcon --enable-on-demand-resources NO --development-region en --target-device mac --minimum-deployment-target 15.0 --platform macosx --bundle-identifier com.appyzone.murmur --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+SwiftDriverJobDiscovery normal arm64 Compiling Gemma3nText.swift, Gemma4.swift, Gemma4Text.swift, Granite.swift, GraniteMoeHybrid.swift, Helium.swift, Hunyuan.swift, Internlm2.swift, Jamba.swift, JinaReranker.swift, LFM2.swift, LFM2DSpark.swift, LFM2MoE.swift, LFM2Support.swift, LFM3.swift, Lille130m.swift, Llama.swift, Mamba2.swift, Mellum.swift, MiMo.swift, MiMoV2Flash.swift, MiniCPM.swift, MiniMax.swift, Mistral3Text.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+
+CompileAssetCatalogVariant thinned /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources /Users/runner/work/murmur/murmur/App/MurmurMac/Assets.xcassets (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/murmur/murmur/App/MurmurMac/Assets.xcassets --compile /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --enable-on-demand-resources NO --development-region en --target-device mac --minimum-deployment-target 15.0 --platform macosx
+/* com.apple.actool.compilation-results */
+/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/thinned/AppIcon.icns
+/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriverJobDiscovery normal arm64 Compiling Mixtral.swift, Nanbeige.swift, NanoChat.swift, NemotronH.swift, NemotronLabsDiffusion.swift, Olmo2.swift, Olmo3.swift, OlmoE.swift, OpenELM.swift, Phi.swift, Phi3.swift, PhiMoE.swift, PrismHadamardQwen35.swift, Qwen2.swift, Qwen3.swift, Qwen35.swift, Qwen35MTP.swift, Qwen35MoE.swift, Qwen3MoE.swift, Qwen3Next.swift, SSM.swift, SmolLM3.swift, Starcoder2.swift, Qwen35TextMTPRegistration.swift (in target 'MLXLLM' from project 'mlx-swift-lm')
+
+SwiftDriver\ Compilation MLXLLM normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/Murmur.xcodeproj
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name MLXLLM -Onone @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DFoundationModelsIntegration -DXcode -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -target arm64-apple-macos14.0 -g -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/murmur/murmur/DerivedDataMac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/SDKStatCaches.noindex/macosx26.5-25F70-688ef53f1462e2c8f657fdc38a81448fee0e6409aa6676c5e6c013d148225433.sdkstatcache -output-file-map /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftmodule -user-module-version 3.33.0 -validate-clang-modules-once -clang-build-session-file /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Session.modulevalidation -package-name mlx_swift_lm -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM_const_extract_protocols.json -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/swift-numerics/Sources/_NumericsShims/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM-Swift.h -working-directory /Users/runner/work/murmur/murmur/Murmur.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+RegisterExecutionPolicyException /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLMCommon.o (in target 'MLXLMCommon' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    builtin-RegisterExecutionPolicyException /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLMCommon.o
+
+Ld /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.o normal (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos14.0 -r -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -O0 -w -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -filelist /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM_lto.o -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM-linker-args.resp -o /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.o
+
+ExtractAppIntentsMetadata (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.wQcXnq/Metal.xctoolchain --module-name MLXLLM --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk --xcode-version 17F113 --platform-family macOS --deployment-target 14.0 --bundle-identifier mlx-swift-lm.MLXLLM --output /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.appintents --target-triple arm64-apple-macos14.0 --binary-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.o --dependency-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM_dependency_info.dat --stringsdata-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.SwiftFileList --metadata-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/MLXLLM.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/MLXLLM.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.SwiftConstValuesFileList --force --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-04 11:09:12.631 appintentsmetadataprocessor[94112:245366] Starting appintentsmetadataprocessor export
+2026-12-04 11:09:12.739 appintentsmetadataprocessor[94112:245366] Extracted no relevant App Intents symbols, skipping writing output
+
+RegisterExecutionPolicyException /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.o (in target 'MLXLLM' from project 'mlx-swift-lm')
+    cd /Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift-lm
+    builtin-RegisterExecutionPolicyException /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/MLXLLM.o
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources/swift-transformers_Hub.bundle /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/swift-transformers_Hub.bundle (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/swift-transformers_Hub.bundle /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources
+
+Ld /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/__preview.dylib normal (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos15.0 -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -O0 -L/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -install_name @rpath/Murmur.debug.dylib -rdynamic -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur_dependency_info.dat -o /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/__preview.dylib
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources/swift-crypto_Crypto.bundle /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/swift-crypto_Crypto.bundle (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/swift-crypto_Crypto.bundle /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources/mlx-swift_Cmlx.bundle /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/mlx-swift_Cmlx.bundle (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/mlx-swift_Cmlx.bundle /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources
+
+SwiftDriver MurmurMac normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Murmur -Onone @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.SwiftFileList -DDEBUG -Xcc -fmodule-map-file\=/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/GeneratedModuleMaps/yyjson.modulemap -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -target arm64-apple-macos15.0 -g -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/murmur/murmur/DerivedDataMac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/SDKStatCaches.noindex/macosx26.5-25F70-688ef53f1462e2c8f657fdc38a81448fee0e6409aa6676c5e6c013d148225433.sdkstatcache -output-file-map /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/MurmurMac-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/MurmurMac_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-generated-files.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-own-target-headers.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/Murmur-1d57bbe91edca00d5c5c4efdac7e190d-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-project-headers.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/swift-numerics/Sources/_NumericsShims/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/yyjson/src -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur-Swift.h -working-directory /Users/runner/work/murmur/murmur -experimental-emit-module-separately -disable-cmo
+
+LinkAssetCatalog /Users/runner/work/murmur/murmur/App/MurmurMac/Assets.xcassets (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-linkAssetCatalog --thinned /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources --plist-output /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources/Assets.car (in target 'MurmurMac' from project 'Murmur')
+note: Emplaced /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources/AppIcon.icns (in target 'MurmurMac' from project 'Murmur')
+
+ProcessInfoPlistFile /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Info.plist /Users/runner/work/murmur/murmur/App/MurmurMac/Info.plist (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-infoPlistUtility /Users/runner/work/murmur/murmur/App/MurmurMac/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/PkgInfo -expandbuildsettings -platform macosx -additionalcontentfile /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources/mlx-swift_Cmlx.bundle -scanforprivacyfile /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources/swift-crypto_Crypto.bundle -scanforprivacyfile /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources/swift-transformers_Hub.bundle -o /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_StoreKit_SwiftUI-18GDHBIA96YU2XY4V4O0XIF2C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/_NumericsShims-B3VRUH52DWQ3W2LNARD681ZKL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_stdarg-CIE7KDDX7TMRZ4CQ58O15PKZZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_stddef-DSZOZ9KQ2UBTV6O9YVGI49WRO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/SwiftShims-1S91Y9YT0XONXMRW44MMGE5SO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/DeveloperToolsSupport-6X7P8F12W2ZJK5YC6I0APXGE4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_float-8RLY3PBJPLUSTKTL5Q4NNLQRN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/ptrauth-B5JBL8MNKHIPW7Z97FLNHMBL1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_SwiftConcurrencyShims-SHDAL5DRUNU3RGYTQ47E6VKO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_stdbool-14N4CQN0XJQ6B6UJ67NHT6K25.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_AvailabilityInternal-3STISEN6T9F1197L5HS3VDACN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/ptrcheck-83NPKVYIV0M0CBFBEL23VC85G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_DarwinFoundation1-DX6ZWRCU8255YH4Z6TU4LYDKJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_limits-APQFFUGTPRFGMNJ3SOLXD126K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_DarwinFoundation2-U1FZZKF1DT77Y1CJUB3IHVPE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/ExtensionFoundation-BVNTA011DA3CNAFP024X9WCH0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_tgmath-3WYI47DWAGT43FSFQ1NV6O9UI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_stdint-DKBV5MS0QS3O4YC163DAI0O6F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/sys_types-CDQ8J5DVVGM6UEI3WTHMMA9G5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/OpenGL-6EPUSTZ5RPOKBEGQKZEUX194I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_DarwinFoundation3-E3OHM7CN9P6503KKY1YHMUMU5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_intrinsics-8FLIM86KCJBEV7VLS2OWR0OZ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/libDER-2481UE7UCOIQ01GHC665QZTR5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/yyjson-8KC2E6N6LCPV5L7GIB78DLIB8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_stdatomic-8SUHZXMTDVUXMU0QQF71Y6SBO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/_Builtin_inttypes-1324UOZ0ZHG4G8KGU5CPUZPFV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Darwin-87PZPWO9V21W7XYRDFEC6VNS1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/simd-3TJON09TFNT9NRDP3GUR2EK9K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/Cmlx-EZ0ZTOF4GB2ZJOTM17HB9T4YQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/launch-26P0XQ2ZQ5693FB3K4AIIFVGC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/libkern-3GY6KABD1B64SVCZ7XK8FT8GC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/MachO-D3N8PVCA5FA1ZCUCLZQ1P7UQ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CUPS-DRJWIW990S6IC8JFTEPE6P64E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Spatial-C6J89THOXHR1AKATDA1P0YKWY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/ObjectiveC-DZQB8K8XFGP0WIV78G99YWRQU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/os_object-DU3NW92QR7M09HSR9UTU9QBRH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/os_workgroup-6YSVJEPAGRSKYUQ30JLN18SSJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Dispatch-B20PG9KTU1BCM8QPC9CJV2KII.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreFoundation-36MZ412TB62CA57F9QUBF7WS0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/XPC-QYD969QR37O8X9ZELEVTLKJE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/dnssd-2YVQRVCSBDJHNEOH1BS4QA8YU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/os-855BRV8MHMJ4KLDB6LR5FIB9V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Security-8EXR8FL1K30FT112I5CPJ89CL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/IOKit-4QGJKCHX9ZELV51JKFQGPW72W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/ColorSync-4IKYMOLQ1QLVNKD97ROJ88QYA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreAudioTypes-CXYFZXVFNNDIOV2Q3UKTJGJ2O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CFNetwork-1POUZFVFU60D2CPT5XFLEFMKI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreGraphics-3EOFNIXY4MNOVCMQKT8YTFIUN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/DiskArbitration-3MQI0ORYERK88900PXJCZE9EI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreServices-8Z0UUMN8ZCHI49ULBM20JELEH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreText-7JO0O7T0VXJ4EUTGP4GFA2TZ5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/ImageIO-E16692AB93HTJWI7JAXFLXI72.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Foundation-A3AXRF0TTLG0V7T5KX17JB05D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreData-9X5CQC0ILUPFQ37DF3JZD1NIP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/DataDetection-6EIVT31HAKAYCUZU21UAQSR38.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreTransferable-E6FVT0DUGWCWOYDOSKD4QL56T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/LocalAuthentication-5LMF1LQJ9JGV0I1HCS427I3FK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/ServiceManagement-2UDOSQA8KG1JIXY6C0L4RZONO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/NaturalLanguage-5FIN6U24JXNPDBNQUK2Q7D9N5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Network-820B7VTSLV58Z3UUZGTNJALL6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/UniformTypeIdentifiers-92S19FWP7Z7IAOFRVZ9CCBG7O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/BackgroundAssets-94ZISYE2ELPIDKRZWTDSVZJ9W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreAudio-DCRXZ8PIPE4GJY53LM3I5O4BP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/ApplicationServices-2JD8QURWPYFZ79HQL58ADE1IO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Accessibility-CRALAO41RN6KUVC2WVIBAH1PX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Symbols-B0LB4I7YZ2FFGH0BH8Q5A3PRH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreMIDI-EUGGUBFGL7XQK00KU5GZ4Q6QF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/OSLog-651BBPL1P2O9Q02YGU73JOHGA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/IOSurface-C9MGUIQV179TD3UXR4KKNDHQR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Carbon-60W66GDMSPQ5WQSWQZV36VSVO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Metal-65WXSECUWL36ZH8JGLWB32H7M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/AudioToolbox-AYKPRJ5VKLH7DAKCA1EC38ZWZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreVideo-5UZ702N73BBTIDSMAMEQRPLMX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreMedia-9V5RQD28X44GUZAWBUDP9I2J4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreML-3SFBADQGQ679GAH6PKLLV64W5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/CoreImage-8O4ZE78HLQIK7BPRYO1L510FT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Accelerate-9NVPSSCTJWGBCZYZH6ITAVJN6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/AVFAudio-CEJD4HFHGL3CPGRC9CGN74OXS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/MediaToolbox-8QNG1BK1LSGA2TOYJCSWM697O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/QuartzCore-82VGYB85LEDUG58O899R65OO5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/SwiftUICore-ALJZDYWCOCBOCK7GBC4T96JBD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/AppKit-A7MBF9U53FQCYNOPZC96NSNZO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/AVFoundation-EZHJS5UKE9OL2C7FGKAX7F4OR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/StoreKit-DAUJ83YDTA0TN9HR4EJLRVO6B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/SwiftUI-A9MTK8KT67CFYWLIDD1QWMPWO.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Murmur (in target 'MurmurMac' from project 'Murmur')
+
+EmitSwiftModule normal arm64 (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 Compiling\ MacRecordingViews.swift,\ MacRoot.swift,\ MacSession.swift,\ MacSettingsViews.swift,\ MurmurMacApp.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacRecordingViews.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacRoot.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacSession.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacSettingsViews.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MurmurMacApp.swift /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'MurmurMac' from project 'Murmur')
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacRecordingViews.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacRoot.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacSession.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacSettingsViews.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MurmurMacApp.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 Compiling\ MacExportSheet.swift,\ MacMainView.swift,\ MacNoteView.swift,\ MacOnboardingView.swift,\ MacPaywallView.swift,\ MacQueueView.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacExportSheet.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacMainView.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacNoteView.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacOnboardingView.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacPaywallView.swift /Users/runner/work/murmur/murmur/App/MurmurMac/MacQueueView.swift (in target 'MurmurMac' from project 'Murmur')
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacExportSheet.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacMainView.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacNoteView.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacOnboardingView.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacPaywallView.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/MacQueueView.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 Compiling\ AppServices.swift,\ DemoData.swift,\ GlobalHotKey.swift,\ InputDevices.swift,\ LibraryDependencies.swift,\ LocalSummaryEngine.swift /Users/runner/work/murmur/murmur/App/Shared/AppServices.swift /Users/runner/work/murmur/murmur/App/Shared/DemoData.swift /Users/runner/work/murmur/murmur/App/MurmurMac/GlobalHotKey.swift /Users/runner/work/murmur/murmur/App/MurmurMac/InputDevices.swift /Users/runner/work/murmur/murmur/App/Shared/LibraryDependencies.swift /Users/runner/work/murmur/murmur/App/Shared/LocalSummaryEngine.swift (in target 'MurmurMac' from project 'Murmur')
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/Shared/AppServices.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/Shared/DemoData.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/GlobalHotKey.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/MurmurMac/InputDevices.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/Shared/LibraryDependencies.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftCompile normal arm64 /Users/runner/work/murmur/murmur/App/Shared/LocalSummaryEngine.swift (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Murmur (in target 'MurmurMac' from project 'Murmur')
+
+SwiftDriver\ Compilation\ Requirements MurmurMac normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Murmur -Onone @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.SwiftFileList -DDEBUG -Xcc -fmodule-map-file\=/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/GeneratedModuleMaps/yyjson.modulemap -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -target arm64-apple-macos15.0 -g -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/murmur/murmur/DerivedDataMac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/SDKStatCaches.noindex/macosx26.5-25F70-688ef53f1462e2c8f657fdc38a81448fee0e6409aa6676c5e6c013d148225433.sdkstatcache -output-file-map /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/MurmurMac-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/MurmurMac_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-generated-files.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-own-target-headers.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/Murmur-1d57bbe91edca00d5c5c4efdac7e190d-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-project-headers.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/swift-numerics/Sources/_NumericsShims/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/yyjson/src -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur-Swift.h -working-directory /Users/runner/work/murmur/murmur -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppServices.swift, DemoData.swift, GlobalHotKey.swift, InputDevices.swift, LibraryDependencies.swift, LocalSummaryEngine.swift (in target 'MurmurMac' from project 'Murmur')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/Murmur-Swift.h /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur-Swift.h (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur-Swift.h -o /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/Murmur-Swift.h
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.swiftmodule/arm64-apple-macos.swiftmodule /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftmodule (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftmodule /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.swiftmodule/arm64-apple-macos.swiftdoc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftdoc (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftdoc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.swiftmodule/arm64-apple-macos.abi.json /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.abi.json (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.abi.json /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.swiftmodule/arm64-apple-macos.abi.json
+
+Copy /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftsourceinfo (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftsourceinfo /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling MacRecordingViews.swift, MacRoot.swift, MacSession.swift, MacSettingsViews.swift, MurmurMacApp.swift, GeneratedAssetSymbols.swift (in target 'MurmurMac' from project 'Murmur')
+
+SwiftDriverJobDiscovery normal arm64 Compiling MacExportSheet.swift, MacMainView.swift, MacNoteView.swift, MacOnboardingView.swift, MacPaywallView.swift, MacQueueView.swift (in target 'MurmurMac' from project 'Murmur')
+
+SwiftDriver\ Compilation MurmurMac normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Murmur -Onone @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.SwiftFileList -DDEBUG -Xcc -fmodule-map-file\=/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/GeneratedModuleMaps/yyjson.modulemap -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -target arm64-apple-macos15.0 -g -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/murmur/murmur/DerivedDataMac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/SDKStatCaches.noindex/macosx26.5-25F70-688ef53f1462e2c8f657fdc38a81448fee0e6409aa6676c5e6c013d148225433.sdkstatcache -output-file-map /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/MurmurMac-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/murmur/murmur/DerivedDataMac/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/MurmurMac_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-generated-files.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-own-target-headers.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/Murmur-1d57bbe91edca00d5c5c4efdac7e190d-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-project-headers.hmap -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/swift-numerics/Sources/_NumericsShims/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/mlx-swift/Source/Cmlx/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/SourcePackages/checkouts/yyjson/src -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/include -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur-Swift.h -working-directory /Users/runner/work/murmur/murmur -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur.debug.dylib normal (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos15.0 -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -O0 -L/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -L/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -filelist /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.LinkFileList -install_name @rpath/Murmur.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -object_path_lto -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur-linker-args.resp -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -lc++ -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -Wl,-no_warn_duplicate_libraries -framework Foundation -framework Metal -framework Accelerate -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur.debug.dylib -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/MurmurKit.build/Debug/MurmurUI.build/Objects-normal/arm64/MurmurUI.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/MurmurKit.build/Debug/MurmurUI.build/Objects-normal/arm64/MurmurUI-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/MurmurKit.build/Debug/MurmurCore.build/Objects-normal/arm64/MurmurCore.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/MurmurKit.build/Debug/MurmurCore.build/Objects-normal/arm64/MurmurCore-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/MurmurKit.build/Debug/MurmurWhisper.build/Objects-normal/arm64/MurmurWhisper.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/MurmurKit.build/Debug/MurmurWhisper.build/Objects-normal/arm64/MurmurWhisper-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/argmax-oss-swift.build/Debug/WhisperKit.build/Objects-normal/arm64/WhisperKit.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/argmax-oss-swift.build/Debug/WhisperKit.build/Objects-normal/arm64/WhisperKit-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/argmax-oss-swift.build/Debug/ArgmaxCore.build/Objects-normal/arm64/ArgmaxCore.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/argmax-oss-swift.build/Debug/ArgmaxCore.build/Objects-normal/arm64/ArgmaxCore-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/argmax-oss-swift.build/Debug/SpeakerKit.build/Objects-normal/arm64/SpeakerKit.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/argmax-oss-swift.build/Debug/SpeakerKit.build/Objects-normal/arm64/SpeakerKit-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLLM.build/Objects-normal/arm64/MLXLLM-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift.build/Debug/MLX.build/Objects-normal/arm64/MLX.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift.build/Debug/MLX.build/Objects-normal/arm64/MLX-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-numerics.build/Debug/Numerics.build/Objects-normal/arm64/Numerics.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-numerics.build/Debug/Numerics.build/Objects-normal/arm64/Numerics-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-numerics.build/Debug/RealModule.build/Objects-normal/arm64/RealModule.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-numerics.build/Debug/RealModule.build/Objects-normal/arm64/RealModule-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-numerics.build/Debug/ComplexModule.build/Objects-normal/arm64/ComplexModule.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-numerics.build/Debug/ComplexModule.build/Objects-normal/arm64/ComplexModule-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift.build/Debug/MLXNN.build/Objects-normal/arm64/MLXNN.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift.build/Debug/MLXNN.build/Objects-normal/arm64/MLXNN-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift.build/Debug/MLXOptimizers.build/Objects-normal/arm64/MLXOptimizers.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift.build/Debug/MLXOptimizers.build/Objects-normal/arm64/MLXOptimizers-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLMCommon.build/Objects-normal/arm64/MLXLMCommon.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/mlx-swift-lm.build/Debug/MLXLMCommon.build/Objects-normal/arm64/MLXLMCommon-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-transformers.build/Debug/Tokenizers.build/Objects-normal/arm64/Tokenizers.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-transformers.build/Debug/Tokenizers.build/Objects-normal/arm64/Tokenizers-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Jinja.build/Debug/Jinja.build/Objects-normal/arm64/Jinja.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Jinja.build/Debug/Jinja.build/Objects-normal/arm64/Jinja-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-collections.build/Debug/OrderedCollections.build/Objects-normal/arm64/OrderedCollections.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-collections.build/Debug/OrderedCollections.build/Objects-normal/arm64/OrderedCollections-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-collections.build/Debug/InternalCollectionsUtilities.build/Objects-normal/arm64/InternalCollectionsUtilities.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-collections.build/Debug/InternalCollectionsUtilities.build/Objects-normal/arm64/InternalCollectionsUtilities-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-huggingface.build/Debug/HuggingFace.build/Objects-normal/arm64/HuggingFace.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-huggingface.build/Debug/HuggingFace.build/Objects-normal/arm64/HuggingFace-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/EventSource.build/Debug/EventSource.build/Objects-normal/arm64/EventSource.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/EventSource.build/Debug/EventSource.build/Objects-normal/arm64/EventSource-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-crypto.build/Debug/Crypto.build/Objects-normal/arm64/Crypto.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-crypto.build/Debug/Crypto.build/Objects-normal/arm64/Crypto-linker-args.resp -Xlinker -add_ast_path -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-transformers.build/Debug/Hub.build/Objects-normal/arm64/Hub.swiftmodule @/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/swift-transformers.build/Debug/Hub.build/Objects-normal/arm64/Hub-linker-args.resp
+
+ConstructStubExecutorLinkFileList /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-ExecutorLinkFileList-normal-arm64.txt (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    construct-stub-executor-link-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'MurmurMac' from project 'Murmur')
+
+Ld /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur normal (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos15.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -O0 -L/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/../Frameworks -rdynamic -Xlinker -no_deduplicate -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur.debug.dylib -o /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur
+
+ExtractAppIntentsMetadata (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.wQcXnq/Metal.xctoolchain --module-name Murmur --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk --xcode-version 17F113 --platform-family macOS --deployment-target 15.0 --bundle-identifier com.appyzone.murmur --output /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Resources --target-triple arm64-apple-macos15.0 --binary-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur --dependency-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur_dependency_info.dat --stringsdata-file /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.SwiftFileList --metadata-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Murmur.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/Objects-normal/arm64/Murmur.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-04 11:10:23.244 appintentsmetadataprocessor[97596:253429] Starting appintentsmetadataprocessor export
+2026-12-04 11:10:23.263 appintentsmetadataprocessor[97596:253429] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/MacOS/Murmur.debug.dylib --scan-folder /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Frameworks --scan-folder /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/PlugIns --scan-folder /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Library/SystemExtensions --scan-folder /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Extensions --platform macosx --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.wQcXnq/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Intermediates.noindex/Murmur.build/Debug/MurmurMac.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+Copying /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx/libswiftCompatibilitySpan.dylib to /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app/Contents/Frameworks/libswiftCompatibilitySpan.dylib
+
+RegisterExecutionPolicyException /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-RegisterExecutionPolicyException /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app
+
+Validate /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    builtin-validationUtility /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app -no-validate-extension -infoplist-subpath Contents/Info.plist
+
+Touch /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /usr/bin/touch -c /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app
+
+RegisterWithLaunchServices /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app (in target 'MurmurMac' from project 'Murmur')
+    cd /Users/runner/work/murmur/murmur
+    /System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister -f -R -trusted /Users/runner/work/murmur/murmur/DerivedDataMac/Build/Products/Debug/Murmur.app
+
+** BUILD SUCCEEDED **
+

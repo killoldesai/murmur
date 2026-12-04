@@ -1,0 +1,38 @@
+-- watchOS 26.2 --
+    Apple Watch Series 11 (46mm) (B47D1F6A-C292-41B0-A256-13C72BD6E4F6) (Shutdown) 
+    Apple Watch Series 11 (42mm) (5C1BED40-2E34-4F9D-BFE4-1B63F537C664) (Shutdown) 
+    Apple Watch Ultra 3 (49mm) (AEF043BF-F7D4-4AEC-85F8-21D0C543F359) (Shutdown) 
+    Apple Watch SE 3 (44mm) (2F3BA9E9-600C-4461-94E3-5EAC35CE253F) (Shutdown) 
+watch sim: D756F8F6-1BF0-404B-AF89-77BD1B4D4065
+Monitoring boot status for Apple Watch Series 11 (46mm) (D756F8F6-1BF0-404B-AF89-77BD1B4D4065).
+Device already booted, nothing to do.
+
+app: DerivedDataWatch/Build/Products/Debug-watchsimulator/MurmurWatch.app
+com.appyzone.murmur.watchkitapp: 88616
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 73CF1887-D3E3-4023-9DD5-2C4477D82871 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/murmur/murmur/build/watch-home.png
+com.appyzone.murmur.watchkitapp: 90143
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 73CF1887-D3E3-4023-9DD5-2C4477D82871 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/murmur/murmur/build/watch-recording.png
+com.appyzone.murmur.watchkitapp: 90707
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 73CF1887-D3E3-4023-9DD5-2C4477D82871 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/murmur/murmur/build/watch-saved.png
+com.appyzone.murmur.watchkitapp: 91275
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 73CF1887-D3E3-4023-9DD5-2C4477D82871 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/murmur/murmur/build/watch-recent.png
+com.appyzone.murmur.watchkitapp: 91752
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 73CF1887-D3E3-4023-9DD5-2C4477D82871 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/murmur/murmur/build/watch-playback.png
+com.appyzone.murmur.watchkitapp: 92504
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 73CF1887-D3E3-4023-9DD5-2C4477D82871 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/murmur/murmur/build/watch-locked.png
+com.appyzone.murmur.watchkitapp: 93533
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 73CF1887-D3E3-4023-9DD5-2C4477D82871 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/murmur/murmur/build/watch-complications.png
