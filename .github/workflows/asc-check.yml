@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "check; add-version (iOS version into the draft); add-purchases (group, subscriptions, Lifetime). submit sends the chosen platform's draft to App Review."
+        description: "check; add-version (iOS version into the draft); add-purchases (group, subscriptions, Lifetime). submit sends the chosen platform's draft to App Review. localize adds the listings in store/locales_all.json."
         type: choice
-        options: [check, add-version, add-purchases, submit]
+        options: [check, add-version, add-purchases, submit, localize]
         default: check
       platform:
         description: "Which version: IOS or MAC_OS"

@@ -230,3 +230,41 @@ if ACTION == "add-version":
         "appStoreVersion": {"data": {"type": "appStoreVersions", "id": ios_version["id"]}}}}})
     print(f"add version {ios_version['attributes']['versionString']} to submission {draft['id']}: HTTP {status}")
     print(errors(resp) or "  added")
+
+if ACTION == "localize":
+    section("Add store listings from store/locales_all.json to the draft " + PLATFORM + " version")
+    if not ios_version:
+        print("No editable version found.")
+        sys.exit(0)
+    data = json.load(open("store/locales_all.json", encoding="utf-8"))
+    vid = ios_version["id"]
+    existing = {l["attributes"]["locale"]: l["id"] for l in (get(f"/v1/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=200", "locs") or {}).get("data", [])}
+    app_info = None
+    for i in (get(f"/v1/apps/{APP_ID}/appInfos", "appInfos") or {}).get("data", []):
+        if (i["attributes"].get("appStoreState") or i["attributes"].get("state")) in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED"):
+            app_info = i
+    info_existing = {}
+    if app_info:
+        info_existing = {l["attributes"]["locale"]: l["id"] for l in (get(f"/v1/appInfos/{app_info['id']}/appInfoLocalizations?limit=200", "infoLocs") or {}).get("data", [])}
+    else:
+        print("No editable appInfo found: names and subtitles will be skipped.")
+    for code, d in data.items():
+        attrs = {"description": d["description"], "keywords": d["keywords"], "promotionalText": d["promo"],
+                 "whatsNew": d["whatsnew"], "supportUrl": "https://murmur.netofficials.com"}
+        if code in existing:
+            status, resp = call("PATCH", f"/v1/appStoreVersionLocalizations/{existing[code]}", {"data": {"type": "appStoreVersionLocalizations", "id": existing[code], "attributes": attrs}})
+        else:
+            status, resp = call("POST", "/v1/appStoreVersionLocalizations", {"data": {"type": "appStoreVersionLocalizations",
+                                "attributes": dict(attrs, locale=code),
+                                "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": vid}}}}})
+        print(f"{code} ({d['language']}) version text: HTTP {status}" + ("" if status < 300 else "\n" + errors(resp)))
+        if not app_info:
+            continue
+        iattrs = {"name": d["name"], "subtitle": d["subtitle"], "privacyPolicyUrl": "https://murmur.netofficials.com/privacy/"}
+        if code in info_existing:
+            status, resp = call("PATCH", f"/v1/appInfoLocalizations/{info_existing[code]}", {"data": {"type": "appInfoLocalizations", "id": info_existing[code], "attributes": iattrs}})
+        else:
+            status, resp = call("POST", "/v1/appInfoLocalizations", {"data": {"type": "appInfoLocalizations",
+                                "attributes": dict(iattrs, locale=code),
+                                "relationships": {"appInfo": {"data": {"type": "appInfos", "id": app_info["id"]}}}}})
+        print(f"{code} name and subtitle: HTTP {status}" + ("" if status < 300 else "\n" + errors(resp)))
