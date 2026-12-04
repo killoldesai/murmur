@@ -50,3 +50,9 @@ Lifetime went to Waiting for Review together.
   submit.
 - "Sign-in required" must stay unticked on each version page; Murmur has no accounts.
 - macOS 1.0 is filled in (build 1, five languages) but not submitted yet.
+
+## Version 1.1 (December 2026)
+
+- Build 18 (release run 47100410872) is attached to the iOS 1.1 draft. English listing: name `Murmur: Voice to Text`, subtitle `Private Offline Transcription`, new keywords and description (see `store/listing.md`, ASO notes).
+- Spanish (Mexico), German, French and Portuguese (Brazil) descriptions and What's New updated to match (50+ languages, spoken punctuation, speaker detection, on-device summaries on every device, picture cards). Source: `store/localized_listings.py` (`--write` regenerates `store/listing-localized.md`). Names, subtitles and keywords of those four are unchanged.
+- Not submitted until a device test pass (see the lists in `CLAUDE.md`). Re-check ASO rankings two to three weeks after release.

@@ -14,31 +14,41 @@ LOCALES = {
         name="Murmur: Transcribir Audio",
         subtitle="Voz a texto, sin conexión",
         keywords="transcripción,dictado,whisper,notas,reunión,clase,entrevista,grabadora,subtítulos,ia,srt,privado",
+        whatsnew="""• Selecciona varias notas para compartir o borrar
+• Rehacer en el editor de transcripciones
+• Las grabaciones largas siguen transcribiéndose al salir de la app (iOS 26)
+• Resúmenes en todos los dispositivos: sin Apple Intelligence puedes descargar un modelo pequeño
+• Elige tu idioma al empezar, más de 50 disponibles
+• Puntuación hablada opcional: di «coma» o «nuevo párrafo»
+• Comparte cualquier línea como imagen
+• Transcribe de nuevo en otro idioma en iPhone, iPad y Mac""",
         promo="Transcribe reuniones, clases y notas de voz en tu dispositivo con Whisper. Sin cuenta, sin subir nada, sin internet. Prueba Pro 3 días gratis.",
         description="""Convierte voz en texto sin enviarla a ningún lado.
 
 Murmur transcribe reuniones, clases, entrevistas y notas de voz. Graba o importa audio y video que ya tengas, y obtén una transcripción precisa con Whisper, que funciona directamente en tu dispositivo. Sin servidores y sin cuentas. Tu audio y tu texto nunca se suben a nuestros servidores, y Murmur funciona incluso en modo avión después de descargar una sola vez el modelo de voz.
 
-Transcribe en 13 idiomas, entre ellos español e inglés. Las pantallas de la app están en inglés por ahora.
+Transcribe en más de 50 idiomas, entre ellos español e inglés. Las pantallas de la app están en inglés por ahora.
 
 GRABA O IMPORTA
 • Graba con un toque y marca los momentos importantes
 • Importa desde Archivos, o videos desde Fotos, y transcribe varios a la vez
 • Envía grabaciones desde tu Apple Watch y encuéntralas transcritas en tu iPhone
+• Dicta la puntuación: di «coma», «punto» o «nuevo párrafo» y aparece el símbolo (solo inglés, opcional)
 
 LEE, BUSCA Y CORRIGE
 • Toca cualquier línea para reproducir desde ese momento
 • Busca en todas tus notas y usa buscar y reemplazar en una transcripción
-• Edita el texto, divide y une líneas, e indica quién habló
+• Edita el texto, divide y une líneas, e indica quién habló, a mano o de forma automática (opcional, en el dispositivo)
 • Agrega tus nombres y términos a un diccionario personal para que se escriban a tu manera
 
 RESÚMENES PRIVADOS
 • Resúmenes de reunión, clase o en viñetas, con tareas pendientes
-• Se crean en tu dispositivo con Apple Intelligence (en dispositivos compatibles)
+• Se crean en tu dispositivo: con Apple Intelligence donde exista, o con un modelo pequeño que puedes descargar en los demás dispositivos
 
 EXPORTA COMO QUIERAS
 • Texto, Markdown, subtítulos (SRT) o audio
 • Comparte con cualquier app o copia al portapapeles
+• Convierte cualquier línea en una imagen para publicar
 
 EN TODOS TUS DISPOSITIVOS
 • iPhone, iPad, Mac y Apple Watch
@@ -63,31 +73,41 @@ Política de privacidad: https://murmur.netofficials.com/privacy/""",
         name="Murmur: Sprache zu Text",
         subtitle="Transkription ohne Internet",
         keywords="diktieren,transkribieren,whisper,audio,notizen,meeting,vorlesung,interview,untertitel,ki,srt,memo",
+        whatsnew="""• Mehrere Notizen auswählen, um sie zu teilen oder zu löschen
+• Wiederholen im Transkript-Editor
+• Lange Aufnahmen werden auch nach dem Verlassen der App transkribiert (iOS 26)
+• Zusammenfassungen auf jedem Gerät: ohne Apple Intelligence lädst du ein kleines Modell
+• Sprache zu Beginn wählen, über 50 verfügbar
+• Optionale gesprochene Satzzeichen: „Komma“ oder „neuer Absatz“ sagen
+• Jede Zeile als Bildkarte teilen
+• In anderer Sprache erneut transkribieren, auf iPhone, iPad und Mac""",
         promo="Transkribiere Meetings, Vorlesungen und Sprachnotizen direkt auf deinem Gerät mit Whisper. Kein Konto, kein Upload, auch offline. Pro 3 Tage gratis testen.",
         description="""Sprache in Text umwandeln, ohne sie irgendwohin zu senden.
 
 Murmur transkribiert Meetings, Vorlesungen, Interviews und Sprachnotizen. Nimm auf oder importiere vorhandene Audio- und Videodateien und erhalte eine genaue Transkription von Whisper, das direkt auf deinem Gerät läuft. Keine Server, keine Konten. Deine Aufnahmen und Texte werden nie zu uns hochgeladen, und Murmur funktioniert nach dem einmaligen Download des Sprachmodells sogar im Flugmodus.
 
-Transkribiert in 13 Sprachen, darunter Deutsch und Englisch. Die Oberfläche der App ist derzeit auf Englisch.
+Transkribiert in über 50 Sprachen, darunter Deutsch und Englisch. Die Oberfläche der App ist derzeit auf Englisch.
 
 AUFNEHMEN ODER IMPORTIEREN
 • Mit einem Tipp aufnehmen und wichtige Momente markieren
 • Aus Dateien importieren, Videos aus Fotos, und gleich mehrere nacheinander abarbeiten
 • Aufnahmen von der Apple Watch senden und fertig transkribiert auf dem iPhone finden
+• Satzzeichen diktieren: „Komma“, „Punkt“ oder „neuer Absatz“ sagen und das Zeichen erscheint (nur Englisch, optional)
 
 LESEN, SUCHEN, KORRIGIEREN
 • Auf eine Zeile tippen und ab dieser Stelle abspielen
 • Alle Notizen durchsuchen, in einer Transkription suchen und ersetzen
-• Text bearbeiten, Zeilen teilen und zusammenführen, Sprecher benennen
+• Text bearbeiten, Zeilen teilen und zusammenführen, Sprecher benennen, von Hand oder automatisch (optional, auf dem Gerät)
 • Eigene Namen und Fachbegriffe in ein Wörterbuch aufnehmen, damit sie richtig geschrieben werden
 
 ZUSAMMENFASSUNGEN, DIE PRIVAT BLEIBEN
 • Zusammenfassungen für Meetings, Vorlesungen oder als Stichpunkte, mit Aufgaben
-• Auf deinem Gerät mit Apple Intelligence erstellt (auf unterstützten Geräten)
+• Auf deinem Gerät erstellt: mit Apple Intelligence, wo verfügbar, oder mit einem kleinen Modell, das du auf anderen Geräten laden kannst
 
 EXPORT, WIE DU ES BRAUCHST
 • Text, Markdown, Untertitel (SRT) oder Audio
 • In jede App teilen oder direkt in die Zwischenablage kopieren
+• Jede Zeile als Bildkarte zum Posten teilen
 
 AUF ALLEN GERÄTEN
 • iPhone, iPad, Mac und Apple Watch
@@ -112,31 +132,41 @@ Datenschutzerklärung: https://murmur.netofficials.com/privacy/""",
         name="Murmur: Audio en Texte",
         subtitle="Transcription hors ligne",
         keywords="dictée,vocal,whisper,notes,réunion,cours,entretien,dictaphone,sous-titres,ia,srt,privée,mémo",
+        whatsnew="""• Sélectionnez plusieurs notes pour les partager ou les supprimer
+• Rétablir dans l'éditeur de transcription
+• Les longs enregistrements continuent d'être transcrits quand vous quittez l'app (iOS 26)
+• Des résumés sur tous les appareils : sans Apple Intelligence, téléchargez un petit modèle
+• Choisissez votre langue dès le début, plus de 50 disponibles
+• Ponctuation dictée facultative : dites « virgule » ou « nouveau paragraphe »
+• Partagez n'importe quelle ligne sous forme d'image
+• Transcrivez à nouveau dans une autre langue sur iPhone, iPad et Mac""",
         promo="Transcrivez réunions, cours et notes vocales sur votre appareil avec Whisper. Sans compte, sans envoi de données, même hors ligne. Essayez Pro 3 jours gratuitement.",
         description="""Transformez la voix en texte sans l'envoyer nulle part.
 
 Murmur transcrit vos réunions, cours, entretiens et notes vocales. Enregistrez ou importez de l'audio et de la vidéo existants, et obtenez une transcription précise grâce à Whisper, qui fonctionne directement sur votre appareil. Pas de serveur, pas de compte. Votre audio et votre texte ne sont jamais envoyés chez nous, et Murmur fonctionne même en mode avion après le téléchargement unique du modèle vocal.
 
-Transcrit en 13 langues, dont le français et l'anglais. L'interface de l'app est pour l'instant en anglais.
+Transcrit en plus de 50 langues, dont le français et l'anglais. L'interface de l'app est pour l'instant en anglais.
 
 ENREGISTRER OU IMPORTER
 • Enregistrez d'une touche et repérez les moments importants
 • Importez depuis Fichiers, ou des vidéos depuis Photos, et traitez-en plusieurs à la suite
 • Envoyez des enregistrements depuis votre Apple Watch et retrouvez-les transcrits sur votre iPhone
+• Dictez la ponctuation : dites « virgule », « point » ou « nouveau paragraphe » et le symbole apparaît (anglais uniquement, facultatif)
 
 LIRE, CHERCHER, CORRIGER
 • Touchez une ligne pour lire à partir de cet instant
 • Cherchez dans toutes vos notes, puis cherchez et remplacez dans une transcription
-• Modifiez le texte, scindez et fusionnez les lignes, indiquez qui parle
+• Modifiez le texte, scindez et fusionnez les lignes, indiquez qui parle, à la main ou automatiquement (facultatif, sur l'appareil)
 • Ajoutez vos noms et termes à un dictionnaire personnel pour qu'ils soient écrits comme vous le voulez
 
 DES RÉSUMÉS QUI RESTENT PRIVÉS
 • Résumés de réunion, de cours ou en liste, avec les actions à mener
-• Créés sur votre appareil avec Apple Intelligence (sur les appareils compatibles)
+• Créés sur votre appareil : avec Apple Intelligence quand il est disponible, ou avec un petit modèle à télécharger sur les autres appareils
 
 EXPORTEZ COMME VOUS VOULEZ
 • Texte, Markdown, sous-titres (SRT) ou audio
 • Partagez vers n'importe quelle app ou copiez dans le presse-papiers
+• Transformez n'importe quelle ligne en image à publier
 
 SUR TOUS VOS APPAREILS
 • iPhone, iPad, Mac et Apple Watch
@@ -161,31 +191,41 @@ Politique de confidentialité : https://murmur.netofficials.com/privacy/""",
         name="Murmur: Áudio para Texto",
         subtitle="Transcrição offline e privada",
         keywords="transcrever,ditado,voz,whisper,notas,reunião,aula,entrevista,gravador,legendas,ia,srt,memo",
+        whatsnew="""• Selecione várias notas para compartilhar ou apagar
+• Refazer no editor de transcrição
+• Gravações longas continuam sendo transcritas depois que você sai do app (iOS 26)
+• Resumos em todos os aparelhos: sem a Apple Intelligence, baixe um modelo pequeno
+• Escolha seu idioma ao começar, mais de 50 disponíveis
+• Pontuação falada opcional: diga “vírgula” ou “novo parágrafo”
+• Compartilhe qualquer linha como imagem
+• Transcreva de novo em outro idioma no iPhone, iPad e Mac""",
         promo="Transcreva reuniões, aulas e notas de voz no seu aparelho com o Whisper. Sem conta, sem envio de dados, funciona offline. Teste o Pro por 3 dias grátis.",
         description="""Transforme voz em texto sem enviá-la para lugar nenhum.
 
 O Murmur transcreve reuniões, aulas, entrevistas e notas de voz. Grave ou importe áudios e vídeos que você já tem e receba uma transcrição precisa do Whisper, que roda direto no seu aparelho. Sem servidores e sem contas. Seu áudio e seu texto nunca são enviados para nós, e o Murmur funciona até no modo avião depois de baixar o modelo de voz uma única vez.
 
-Transcreve em 13 idiomas, incluindo português e inglês. As telas do app estão em inglês por enquanto.
+Transcreve em mais de 50 idiomas, incluindo português e inglês. As telas do app estão em inglês por enquanto.
 
 GRAVE OU IMPORTE
 • Grave com um toque e marque os momentos importantes
 • Importe de Arquivos, ou vídeos de Fotos, e transcreva vários em fila
 • Envie gravações do Apple Watch e encontre tudo transcrito no iPhone
+• Dite a pontuação: diga “vírgula”, “ponto” ou “novo parágrafo” e o símbolo aparece (só em inglês, opcional)
 
 LEIA, BUSQUE E CORRIJA
 • Toque em qualquer linha para ouvir a partir daquele ponto
 • Busque em todas as notas e use localizar e substituir em uma transcrição
-• Edite o texto, divida e junte linhas e indique quem falou
+• Edite o texto, divida e junte linhas e indique quem falou, à mão ou automaticamente (opcional, no aparelho)
 • Adicione seus nomes e termos a um dicionário pessoal para que sejam escritos do seu jeito
 
 RESUMOS QUE FICAM PRIVADOS
 • Resumos de reunião, aula ou em tópicos, com tarefas
-• Criados no seu aparelho com a Apple Intelligence (em aparelhos compatíveis)
+• Criados no seu aparelho: com a Apple Intelligence onde houver, ou com um modelo pequeno que você baixa nos outros aparelhos
 
 EXPORTE DO SEU JEITO
 • Texto, Markdown, legendas (SRT) ou áudio
 • Compartilhe com qualquer app ou copie para a área de transferência
+• Transforme qualquer linha em uma imagem para postar
 
 EM TODOS OS SEUS APARELHOS
 • iPhone, iPad, Mac e Apple Watch
@@ -208,7 +248,7 @@ Política de privacidade: https://murmur.netofficials.com/privacy/""",
     ),
 }
 
-LIMITS = dict(name=30, subtitle=30, keywords=100, promo=170, description=4000)
+LIMITS = dict(name=30, subtitle=30, keywords=100, promo=170, description=4000, whatsnew=4000)
 
 
 def words(text):
@@ -220,7 +260,7 @@ def check():
     for loc, d in LOCALES.items():
         print(loc)
         for field, limit in LIMITS.items():
-            value = d["promo" if field == "promo" else field]
+            value = d[field]
             n = len(value)
             flag = "ok " if n <= limit else "BAD"
             ok &= n <= limit
@@ -244,7 +284,7 @@ def write():
            "so each description says so. Have a native speaker review before launch.", ""]
     for loc, d in LOCALES.items():
         out += [f"## {loc}", "", f"- Name: `{d['name']}`", f"- Subtitle: `{d['subtitle']}`",
-                f"- Keywords: `{d['keywords']}`", f"- Promotional text: `{d['promo']}`", "", "```", d["description"], "```", ""]
+                f"- Keywords: `{d['keywords']}`", f"- Promotional text: `{d['promo']}`", "", "What's New (1.1):", "", "```", d["whatsnew"], "```", "", "```", d["description"], "```", ""]
     open("store/listing-localized.md", "w").write("\n".join(out))
 
 

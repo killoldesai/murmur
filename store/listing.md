@@ -88,6 +88,19 @@ Privacy Policy: https://murmur.netofficials.com/privacy/
 Welcome to Murmur. Record or import audio and get a private, on-device transcript with summaries, search and export, on iPhone, iPad, Mac and Apple Watch.
 ```
 
+## What's New (version 1.1)
+
+```
+• Select several notes at once to share or delete
+• Redo in the transcript editor
+• Long recordings keep transcribing after you leave the app (iOS 26)
+• Summaries now work on every device: devices without Apple Intelligence can download a small on-device model
+• Choose your language when you start, with more than 50 languages
+• Optional spoken punctuation: say "comma" or "new paragraph"
+• Share any line as a picture card
+• Transcribe again in another language, on iPhone, iPad and Mac
+```
+
 ## In-app purchases (product IDs must match `Plans.swift`)
 
 | Reference name | Product ID | Type | Price | Display name | Description |
